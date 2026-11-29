@@ -116,6 +116,71 @@
           ]
         }
       ]
+    },
+    {
+      "id": "plkawr",
+      "name": "Nový blok",
+      "goal": "",
+      "weeks": [
+        {
+          "id": "iwynst",
+          "name": "Týden 1",
+          "note": "",
+          "days": [
+            {
+              "id": "kh2bg5",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "0d31tj",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            }
+          ]
+        },
+        {
+          "id": "9c8nad",
+          "name": "Týden 1 (kopie)",
+          "note": "",
+          "days": [
+            {
+              "id": "qhglcr",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "gfxh9k",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            }
+          ]
+        },
+        {
+          "id": "mwtf9s",
+          "name": "Týden 2",
+          "note": "",
+          "days": []
+        },
+        {
+          "id": "9sm1h9",
+          "name": "Týden 3",
+          "note": "",
+          "days": []
+        }
+      ]
     }
   ]
 }
