@@ -1,0 +1,57 @@
+{
+  "blocks": [
+    {
+      "id": "b1",
+      "name": "Blok 1 – Základ",
+      "goal": "Technika, objem a základní vytrvalost",
+      "weeks": [
+        {
+          "id": "w1",
+          "name": "Týden 1",
+          "note": "Lehčí váhy, ladíme techniku.",
+          "days": [
+            {
+              "id": "d1", "name": "Posilovna – tlaky", "type": "gym", "date": "", "done": false,
+              "exercises": [
+                { "name": "Bench press", "sets": 4, "reps": "8", "plan": 60, "real": "" },
+                { "name": "Tlaky s jednoručkami", "sets": 3, "reps": "10", "plan": 20, "real": "" },
+                { "name": "Dřepy", "sets": 4, "reps": "8", "plan": 70, "real": "" }
+              ]
+            },
+            {
+              "id": "d2", "name": "Trenažér – vytrvalost", "type": "bike", "date": "", "done": false,
+              "text": "60 min stabilně v zóně 2, kadence 85–95.",
+              "duration": 60, "target": "65 % FTP"
+            },
+            {
+              "id": "d3", "name": "Posilovna – tahy a nohy", "type": "gym", "date": "", "done": false,
+              "exercises": [
+                { "name": "Mrtvý tah", "sets": 3, "reps": "6", "plan": 90, "real": "" },
+                { "name": "Přítahy v předklonu", "sets": 4, "reps": "8", "plan": 50, "real": "" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2",
+          "name": "Týden 2",
+          "note": "Přidáváme 2,5 kg u hlavních cviků.",
+          "days": [
+            {
+              "id": "d4", "name": "Posilovna – tlaky", "type": "gym", "date": "", "done": false,
+              "exercises": [
+                { "name": "Bench press", "sets": 4, "reps": "8", "plan": 62.5, "real": "" },
+                { "name": "Dřepy", "sets": 4, "reps": "8", "plan": 72.5, "real": "" }
+              ]
+            },
+            {
+              "id": "d5", "name": "Trenažér – intervaly", "type": "bike", "date": "", "done": false,
+              "text": "Zahřátí 15 min, 4× 5 min @ 95 % FTP, pauza 4 min, vyjetí 10 min.",
+              "duration": 70, "target": "95 % FTP"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
