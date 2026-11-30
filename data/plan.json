@@ -9,6 +9,30 @@
           "id": "wi37rq",
           "name": "Týden 1",
           "note": "",
+          "days": [
+            {
+              "id": "pzb357",
+              "name": "Nový den",
+              "type": "bike",
+              "date": "",
+              "done": true,
+              "exercises": [],
+              "text": "5x5 na 550W",
+              "duration": 60,
+              "target": "250"
+            }
+          ]
+        },
+        {
+          "id": "m16zh4",
+          "name": "Týden 2",
+          "note": "",
+          "days": []
+        },
+        {
+          "id": "lfy3xv",
+          "name": "Týden 3",
+          "note": "",
           "days": []
         }
       ]
