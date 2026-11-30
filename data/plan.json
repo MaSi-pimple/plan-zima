@@ -4,8 +4,127 @@
       "id": "b1",
       "name": "Blok 1 – Základ",
       "goal": "Technika, objem a základní vytrvalost",
-      "weeks": []
+      "weeks": [
+        {
+          "id": "cab956d8",
+          "name": "Týden 1",
+          "note": "",
+          "days": [
+            {
+              "id": "0443e0a1",
+              "name": "Pondělí – posilovna (tlaky)",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": [
+                {
+                  "name": "Bench press",
+                  "sets": 4,
+                  "reps": "8",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Tlaky s jednoručkami na šikmé lavici",
+                  "sets": 3,
+                  "reps": "10",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Tlaky nad hlavou",
+                  "sets": 3,
+                  "reps": "8",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Dipy / triceps na kladce",
+                  "sets": 3,
+                  "reps": "10-12",
+                  "plan": "",
+                  "real": ""
+                }
+              ]
+            },
+            {
+              "id": "93fbe928",
+              "name": "Pátek – posilovna (nohy)",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": [
+                {
+                  "name": "Dřepy",
+                  "sets": 4,
+                  "reps": "8",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Rumunský mrtvý tah",
+                  "sets": 3,
+                  "reps": "8",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Výpady",
+                  "sets": 3,
+                  "reps": "10",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Lýtka",
+                  "sets": 3,
+                  "reps": "12-15",
+                  "plan": "",
+                  "real": ""
+                }
+              ]
+            },
+            {
+              "id": "f19891ce",
+              "name": "Neděle – posilovna (tahy)",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": [
+                {
+                  "name": "Mrtvý tah",
+                  "sets": 3,
+                  "reps": "6",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Přítahy v předklonu",
+                  "sets": 4,
+                  "reps": "8",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Stahování kladky",
+                  "sets": 3,
+                  "reps": "10",
+                  "plan": "",
+                  "real": ""
+                },
+                {
+                  "name": "Bicepsový zdvih",
+                  "sets": 3,
+                  "reps": "10-12",
+                  "plan": "",
+                  "real": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
-  "rev": 1796042762150
+  "rev": 1796042861602
 }
