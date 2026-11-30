@@ -32,7 +32,7 @@ async function load() {
 }
 
 /* ---------- vykreslení ---------- */
-function render() {
+function renderApp() {
   if (!S.blocks.length) { $('#app').innerHTML = '<button class="pill add" data-a="addBlock">+ První blok</button>'; return; }
   cur.b = Math.min(cur.b, S.blocks.length - 1); cur.w = Math.min(cur.w, B().weeks.length - 1);
   const bp = `blocks.${cur.b}`, wp = `${bp}.weeks.${cur.w}`;
@@ -43,13 +43,48 @@ function render() {
     <button class="pill" data-a="delBlock">Smazat blok</button></div>
   ${inp(bp + '.goal', 'Cíl bloku (volitelné)')}
   <h2>Týdny</h2>
-  <div class="row">${B().weeks.map((w, i) => `<button class="pill ${i == cur.w ? 'on' : ''}" data-a="selW" data-i="${i}">${esc(w.name)}</button>`).join('')}
+  <div class="row">${B().weeks.map((w, i) => `<button class="pill ${i == cur.w ? 'on' : ''}" data-a="selW" data-i="${i}">${esc(w.name)}<small> ${rng(w)}</small></button>`).join('')}
     <button class="pill add" data-a="addWeek">+ Týden</button></div>
   ${W() ? `<div class="bar">${inp(wp + '.name', 'Název týdne', 'text', 'title')}
     <button class="pill" data-a="dupWeek">Kopírovat</button><button class="pill" data-a="delWeek">Smazat</button></div>
-  <h2>Dny</h2>${W().days.map(dayHTML).join('')}
+  <h2>Dny</h2><div id="cal" class="cal"></div>
   <button class="pill add" data-a="addDay">+ Den</button>` : ''}`;
 }
+
+/* ---------- kalendář ---------- */
+const DOW = ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'];
+const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fi = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dow = d => (d.getDay() + 6) % 7, add = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const fd = d => `${d.getDate()}. ${d.getMonth() + 1}.`, TODAY = fi(new Date());
+let open = null;
+const dates = w => w.days.map(d => d.date).filter(Boolean).sort();
+const rng = w => { const t = dates(w); return t.length ? `${fd(pd(t[0]))}–${fd(pd(t[t.length - 1]))}` : ''; };
+const sum = d => d.type === 'gym'
+  ? `${(d.exercises || []).length} cviků · ${(d.exercises || []).reduce((n, e) => n + (+e.sets || 0), 0)} sérií`
+  : `${d.duration || '?'} min${d.target ? ' · ' + d.target : ''}`;
+const itemHTML = ({ d, i }) => `<button class="it ${d.type === 'gym' ? 'gym' : 'bike'} ${d.done ? 'done' : ''}" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span>${d.done ? '<i>✓</i>' : ''}</button>`;
+function renderCal() {
+  const el = $('#cal'); if (!el || !W()) return;
+  const all = W().days.map((d, i) => ({ d, i })), dated = all.filter(x => x.d.date), und = all.filter(x => !x.d.date);
+  let h = '';
+  if (dated.length) {
+    const t = dates(W()), a = pd(t[0]), z = pd(t[t.length - 1]), mon = add(a, -dow(a)), n = Math.floor((z - mon) / 864e5 / 7 + 1) * 7;
+    for (let k = 0; k < n; k++) {
+      const dt = add(mon, k), s = fi(dt), it = dated.filter(x => x.d.date === s);
+      h += `<div class="cell ${it.length ? '' : 'empty'} ${s === TODAY ? 'today' : ''}"><div class="dt"><b>${dt.getDate()}</b><span>${DOW[k % 7]} ${dt.getMonth() + 1}.</span></div>
+        <div class="its">${it.map(itemHTML).join('')}</div><button class="addh" data-a="addDayOn" data-date="${s}" aria-label="Přidat den">+</button></div>`;
+    }
+  }
+  if (und.length) h += `<div class="cell nodate"><div class="dt"><span>Bez data</span></div><div class="its">${und.map(itemHTML).join('')}</div></div>`;
+  el.innerHTML = h || '<p class="mut">Zatím žádné dny. Přidej první.</p>';
+}
+function renderDay() {
+  const dlg = $('#day');
+  if (open == null || !W() || !D(open)) { open = null; if (dlg.open) dlg.close(); return; }
+  $('#dayBody').innerHTML = dayHTML(D(open), open);
+}
+function render() { renderApp(); renderCal(); renderDay(); }
 
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
@@ -68,7 +103,7 @@ function dayHTML(d, i) {
     ${inp(P + '.name', 'Název dne', 'text', 'title')}
     <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${gym ? '' : 'selected'}>Trenažér</option></select>
     <button class="x" data-a="delDay" data-i="${i}">✕</button></header>
-    <div class="meta">${inp(P + '.date', '', 'date')}</div>
+    <div class="meta">${fld(P + '.date', 'Datum', 'date')}</div>
     ${body}
     ${s ? `<div class="strava"><b>${esc(s.name)}</b> (${esc(s.type)})<br>${(s.distance / 1000).toFixed(1)} km · ${Math.round(s.moving_time / 60)} min${s.average_watts ? ' · ' + Math.round(s.average_watts) + ' W' : ''}${s.average_heartrate ? ' · ' + Math.round(s.average_heartrate) + ' bpm' : ''}</div>` : ''}
     <div class="acts"><button class="pill" data-a="strava" data-i="${i}">${s ? 'Změnit aktivitu' : 'Přiřadit ze Stravy'}</button>
@@ -81,13 +116,17 @@ document.addEventListener('change', e => {
   const el = e.target, p = el.dataset.p; if (!p) return;
   const t = el.dataset.t;
   set(p, t === 'check' ? el.checked : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
-  if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
+  if (el.closest('#day')) { renderCal(); if (t === 'check' || t === 'select' || /\.date$/.test(p)) renderDay(); }
+  else if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a, i = +b.dataset.i, j = +b.dataset.j;
   const A = {
     close: () => $('#dlg').close(),
+    openDay: () => { open = i; renderDay(); $('#day').showModal(); return 'skip'; },
+    closeDay: () => { open = null; $('#day').close(); return 'skip'; },
+    addDayOn: () => { W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: b.dataset.date, done: false, exercises: [] }); open = W().days.length - 1; save(); renderCal(); renderDay(); $('#day').showModal(); return 'skip'; },
     copy: () => { navigator.clipboard.writeText(D(i).icu || '').then(() => toast('Zkopírováno')); return 'skip'; },
     importJson: () => { try { const j = JSON.parse($('#imp').value); if (!Array.isArray(j.blocks)) throw 'chybí blocks'; S = j; save(); $('#dlg').close(); toast('Plán importován'); } catch (e) { toast('JSON: ' + e); return 'skip'; } },
     selB: () => { cur = { b: i, w: 0 }; render(); },
@@ -99,8 +138,8 @@ document.addEventListener('click', e => {
       c.days.forEach(d => { d.id = uid(); d.done = false; delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => x.real = ''); });
       B().weeks.splice(cur.w + 1, 0, c); cur.w++; },
     delWeek: () => { if (confirm('Smazat týden?')) { B().weeks.splice(cur.w, 1); cur.w = 0; } },
-    addDay: () => W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: '', done: false, exercises: [] }),
-    delDay: () => { if (confirm('Smazat den?')) W().days.splice(i, 1); },
+    addDay: () => { const l = dates(W()).pop(); W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: l ? fi(add(pd(l), 1)) : '', done: false, exercises: [] }); },
+    delDay: () => { if (confirm('Smazat den?')) { W().days.splice(i, 1); open = null; $('#day').close(); } },
     addEx: () => (D(i).exercises ||= []).push({ name: '', sets: 3, reps: '8', plan: '', real: '' }),
     delEx: () => D(i).exercises.splice(j, 1),
     unlink: () => { delete D(i).strava; },
@@ -170,4 +209,5 @@ function settings() {
 }
 function saveCfg() { const o = {}; FIELDS.forEach(([k]) => { const el = $('#f_' + k); if (el) o[k] = el.value.trim(); }); setCfg(o); }
 
+$('#day').addEventListener('close', () => { open = null; });
 load();
