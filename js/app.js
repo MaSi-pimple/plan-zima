@@ -6,7 +6,7 @@ const cfg = () => JSON.parse(localStorage.getItem(CK) || '{}');
 const setCfg = o => localStorage.setItem(CK, JSON.stringify({ ...cfg(), ...o }));
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = p => p.split('.').reduce((o, k) => o?.[k], S);
-const save = () => localStorage.setItem(LS, JSON.stringify(S));
+const save = () => { localStorage.setItem(LS, JSON.stringify(S)); localStorage.setItem('tr_dirty', '1'); };
 const set = (p, v) => { const a = p.split('.'), k = a.pop(); a.reduce((o, k) => o[k], S)[k] = v; save(); };
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); };
 const modal = h => { $('#dlgBody').innerHTML = h; $('#dlg').showModal(); };
@@ -16,8 +16,13 @@ const inp = (p, ph = '', t = 'text', c = '') =>
 
 /* ---------- načtení ---------- */
 async function load() {
-  const l = localStorage.getItem(LS);
-  S = l ? JSON.parse(l) : await (await fetch('data/plan.json')).json();
+  let L = null, R = null;
+  try { L = JSON.parse(localStorage.getItem(LS)); } catch {}
+  try { R = await (await fetch('data/plan.json', { cache: 'no-store' })).json(); } catch {}
+  S = L || R || { blocks: [] };
+  if (L && R && (R.rev || 0) > (L.rev || 0) && (!localStorage.getItem('tr_dirty') || confirm('V repu je novější plán. Přepsat neuložené lokální změny?'))) {
+    S = R; localStorage.setItem(LS, JSON.stringify(R)); localStorage.setItem('tr_dirty', ''); toast('Načten novější plán z repa');
+  }
   const code = new URLSearchParams(location.search).get('code');
   if (code) try {
     setCfg({ st: await post('/token', { code }) });
@@ -42,34 +47,33 @@ function render() {
     <button class="pill add" data-a="addWeek">+ Týden</button></div>
   ${W() ? `<div class="bar">${inp(wp + '.name', 'Název týdne', 'text', 'title')}
     <button class="pill" data-a="dupWeek">Kopírovat</button><button class="pill" data-a="delWeek">Smazat</button></div>
-  ${inp(wp + '.note', 'Poznámka k týdnu')}
   <h2>Dny</h2>${W().days.map(dayHTML).join('')}
   <button class="pill add" data-a="addDay">+ Den</button>` : ''}`;
 }
 
+const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
-  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym';
-  const body = gym ? `
-    <div class="ex head"><span>Cvik</span><span>Série</span><span>Opak.</span><span>Plán kg</span><span>Skut. kg</span><span></span></div>
-    ${(d.exercises || []).map((e, j) => { const Q = `${P}.exercises.${j}`; return `<div class="ex">
-      ${inp(Q + '.name', 'Cvik')}${inp(Q + '.sets', '', 'number')}${inp(Q + '.reps', '', 'text')}${inp(Q + '.plan', '', 'number')}${inp(Q + '.real', '', 'number', 'real')}
-      <span><button class="mini" data-a="hist" data-i="${i}" data-j="${j}">Historie</button><button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></span></div>`; }).join('')}
+  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', s = d.strava;
+  const body = gym ? `${(d.exercises || []).map((e, j) => { const Q = `${P}.exercises.${j}`; return `<div class="exb">
+      <div class="exn">${inp(Q + '.name', 'Název cviku', 'text', 'title')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>
+      <div class="ex">${fld(Q + '.sets', 'Série', 'number')}${fld(Q + '.reps', 'Opak.', 'text')}${fld(Q + '.plan', 'Plán kg', 'number')}${fld(Q + '.real', 'Skut. kg', 'number', 'real')}</div>
+      <button class="mini" data-a="hist" data-i="${i}" data-j="${j}">Historie vah</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
-    : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku (např. 5×4 min @ 105 % FTP, pauza 3 min)">${esc(d.text)}</textarea>
-    <div class="meta">${inp(P + '.duration', 'Délka (min)', 'number')}${inp(P + '.target', 'Cíl (W / % FTP)')}</div>`;
-  const s = d.strava;
-  return `<article class="card ${d.done ? 'done' : ''}"><header>
+    : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku">${esc(d.text)}</textarea>
+    <div class="meta">${inp(P + '.duration', 'Délka (min)', 'number')}${inp(P + '.target', 'Cíl (W / % FTP)')}</div>
+    <label class="f"><small>Intervals.icu workout text</small><textarea class="mono" data-p="${P}.icu" data-t="text" placeholder="Warmup&#10;- 10m 55%&#10;&#10;4x&#10;- 5m 95%&#10;- 4m 50%">${esc(d.icu)}</textarea></label>
+    <div class="acts"><button class="pill" data-a="copy" data-i="${i}">Kopírovat pro intervals.icu</button></div>`;
+  return `<article class="card ${gym ? 'gym' : 'bike'} ${d.done ? 'done' : ''}"><header>
     <label class="chk"><input type="checkbox" data-p="${P}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label>
     ${inp(P + '.name', 'Název dne', 'text', 'title')}
-    <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${gym ? '' : 'selected'}>Trenažer</option></select>
+    <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${gym ? '' : 'selected'}>Trenažér</option></select>
     <button class="x" data-a="delDay" data-i="${i}">✕</button></header>
     <div class="meta">${inp(P + '.date', '', 'date')}</div>
     ${body}
     ${s ? `<div class="strava"><b>${esc(s.name)}</b> (${esc(s.type)})<br>${(s.distance / 1000).toFixed(1)} km · ${Math.round(s.moving_time / 60)} min${s.average_watts ? ' · ' + Math.round(s.average_watts) + ' W' : ''}${s.average_heartrate ? ' · ' + Math.round(s.average_heartrate) + ' bpm' : ''}</div>` : ''}
     <div class="acts"><button class="pill" data-a="strava" data-i="${i}">${s ? 'Změnit aktivitu' : 'Přiřadit ze Stravy'}</button>
-      ${s ? `<button class="pill" data-a="unlink" data-i="${i}">Odebrat</button>` : ''}
-      <button class="pill" data-a="analyze" data-i="${i}">Vyhodnotit s Claudem</button></div>
-    ${d.analysis ? `<div class="ai">${esc(d.analysis)}</div>` : ''}</article>`;
+      ${s ? `<button class="pill" data-a="unlink" data-i="${i}">Odebrat</button>` : ''}</div>
+    ${d.analysis ? `<div class="ai"><b>Hodnocení trenéra</b><br>${esc(d.analysis)}</div>` : ''}</article>`;
 }
 
 /* ---------- události ---------- */
@@ -84,6 +88,8 @@ document.addEventListener('click', e => {
   const a = b.dataset.a, i = +b.dataset.i, j = +b.dataset.j;
   const A = {
     close: () => $('#dlg').close(),
+    copy: () => { navigator.clipboard.writeText(D(i).icu || '').then(() => toast('Zkopírováno')); return 'skip'; },
+    importJson: () => { try { const j = JSON.parse($('#imp').value); if (!Array.isArray(j.blocks)) throw 'chybí blocks'; S = j; save(); $('#dlg').close(); toast('Plán importován'); } catch (e) { toast('JSON: ' + e); return 'skip'; } },
     selB: () => { cur = { b: i, w: 0 }; render(); },
     selW: () => { cur.w = i; render(); },
     addBlock: () => { S.blocks.push({ id: uid(), name: 'Nový blok', goal: '', weeks: [{ id: uid(), name: 'Týden 1', note: '', days: [] }] }); cur = { b: S.blocks.length - 1, w: 0 }; },
@@ -100,7 +106,6 @@ document.addEventListener('click', e => {
     unlink: () => { delete D(i).strava; },
     hist: () => { history_(D(i).exercises[j].name); return 'skip'; },
     strava: () => { pickStrava(i); return 'skip'; },
-    analyze: () => { analyze(i); return 'skip'; },
     settings: () => { settings(); return 'skip'; },
     ghSave: () => { ghSave(); return 'skip'; },
     pick: () => { D(+b.dataset.d).strava = JSON.parse(decodeURIComponent(b.dataset.act)); D(+b.dataset.d).done = true; $('#dlg').close(); },
@@ -145,40 +150,22 @@ async function pickStrava(d) {
   } catch (e) { toast('Strava: ' + e); }
 }
 
-/* ---------- Claude ---------- */
-async function analyze(i) {
-  const c = cfg(); if (!c.key) return toast('Vlož API klíč v ⚙');
-  const { analysis, ...day } = D(i);
-  toast('Claude analyzuje…');
-  try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-api-key': c.key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' },
-      body: JSON.stringify({
-        model: c.model || 'claude-sonnet-5-5', max_tokens: 800,
-        system: 'Jsi stručný osobní trenér. Odpovídej česky. Porovnej plánovaný trénink se skutečným (u posilovny plán kg vs. skutečné kg, u kola plán vs. data ze Stravy). Uveď: 1) co se splnilo, 2) odchylky, 3) konkrétní doporučení na příští trénink. Max 150 slov.',
-        messages: [{ role: 'user', content: JSON.stringify(day) }]
-      })
-    });
-    const j = await r.json(); if (!r.ok) throw j.error?.message || r.status;
-    D(i).analysis = j.content.map(x => x.text || '').join(''); save(); render();
-  } catch (e) { toast('Claude: ' + e); }
-}
-
 /* ---------- GitHub + nastavení ---------- */
 async function ghSave() {
   const c = cfg(); if (!c.repo || !c.gh) return toast('Nastav repo a GitHub token v ⚙');
   const u = `https://api.github.com/repos/${c.repo}/contents/data/plan.json`, h = { Authorization: 'Bearer ' + c.gh, Accept: 'application/vnd.github+json' };
+  S.rev = Date.now(); save();
   const g = await fetch(u, { headers: h }).then(r => r.json());
   const r = await fetch(u, { method: 'PUT', headers: h, body: JSON.stringify({ message: 'Aktualizace plánu', sha: g.sha, content: btoa(unescape(encodeURIComponent(JSON.stringify(S, null, 2)))) }) });
+  if (r.ok) localStorage.setItem('tr_dirty', '');
   toast(r.ok ? 'Uloženo do GitHubu' : 'Chyba GitHubu ' + r.status);
 }
-const FIELDS = [['key', 'Anthropic API klíč'], ['model', 'Model (výchozí claude-sonnet-5-5)'], ['proxy', 'URL Strava proxy (Cloudflare Worker)'], ['cid', 'Strava Client ID'], ['repo', 'GitHub repo (uživatel/repo)'], ['gh', 'GitHub token (Contents: write)']];
+const FIELDS = [['proxy', 'URL Strava proxy (Cloudflare Worker)'], ['cid', 'Strava Client ID'], ['repo', 'GitHub repo (uživatel/repo)'], ['gh', 'GitHub token (Contents: write)']];
 function settings() {
   const c = cfg();
   modal(`<h3>Nastavení</h3><small>Klíče zůstávají jen v tomto prohlížeči.</small>` +
     FIELDS.map(([k, l]) => `<label>${l}</label><input id="f_${k}" type="${k === 'key' || k === 'gh' ? 'password' : 'text'}" value="${esc(c[k])}">`).join('') +
-    `<div class="acts"><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
+    `<label>Vložit JSON plánu (od Clauda)</label><textarea id="imp" placeholder="{ ... }"></textarea><div class="acts"><button class="pill" data-a="importJson">Importovat</button><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
     <button class="pill" data-a="export">Export JSON</button><button class="pill" data-a="reload">Obnovit z plan.json</button></div>`);
 }
 function saveCfg() { const o = {}; FIELDS.forEach(([k]) => { const el = $('#f_' + k); if (el) o[k] = el.value.trim(); }); setCfg(o); }
