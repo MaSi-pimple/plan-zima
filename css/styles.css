@@ -63,3 +63,24 @@ dialog .pill.close{margin-top:14px}
   main{padding:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* glow-glass + úpravy */
+.card{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 10px 32px rgba(8,10,30,.3),inset 0 1px 0 rgba(255,255,255,.28),0 0 30px -6px var(--glow,rgba(10,132,255,.5));
+  backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%)}
+.card.gym{--glow:rgba(10,132,255,.55)}
+.card.bike{--glow:rgba(255,159,10,.5)}
+.card.done{--glow:rgba(50,215,75,.55);border-color:rgba(50,215,75,.55)}
+input,textarea,select{font-size:16px}
+select{flex:none;width:auto;min-width:120px;-webkit-appearance:none;appearance:none;padding:8px 14px;text-overflow:clip}
+.card>header{flex-wrap:wrap}
+.card>header input.title{flex:1 1 140px;min-width:0}
+.exb{padding:10px 0;border-top:1px solid var(--line)}
+.exn{display:flex;gap:6px;align-items:center}
+.exn input{flex:1;font-size:17px}
+.ex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 2px}
+.f{display:block;min-width:0;margin-bottom:8px}
+.f small{display:block;color:var(--mut);font-size:12px;margin:0 0 3px 2px}
+.ex .f{margin:0}
+.ex input{text-align:center;padding:9px 4px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;min-height:120px}
