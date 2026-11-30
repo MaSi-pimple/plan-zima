@@ -8,13 +8,12 @@
         {
           "id": "cab956d8",
           "name": "Týden 1",
-          "note": "",
           "days": [
             {
               "id": "0443e0a1",
               "name": "Pondělí – posilovna (tlaky)",
               "type": "gym",
-              "date": "",
+              "date": "2026-11-30",
               "done": false,
               "exercises": [
                 {
@@ -51,7 +50,7 @@
               "id": "93fbe928",
               "name": "Pátek – posilovna (nohy)",
               "type": "gym",
-              "date": "",
+              "date": "2026-12-04",
               "done": false,
               "exercises": [
                 {
@@ -88,7 +87,7 @@
               "id": "f19891ce",
               "name": "Neděle – posilovna (tahy)",
               "type": "gym",
-              "date": "",
+              "date": "2026-12-06",
               "done": false,
               "exercises": [
                 {
@@ -126,5 +125,5 @@
       ]
     }
   ],
-  "rev": 1796042861602
+  "rev": 1796064439786
 }
