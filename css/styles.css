@@ -84,3 +84,32 @@ select{flex:none;width:auto;min-width:120px;-webkit-appearance:none;appearance:n
 .ex .f{margin:0}
 .ex input{text-align:center;padding:9px 4px}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;min-height:120px}
+
+/* kalendář */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.cell{display:flex;flex-direction:column;gap:6px;min-height:112px;padding:8px;border-radius:16px;border:1px solid var(--line);
+  background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.03));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cell.empty{opacity:.5}.cell.nodate{grid-column:1/-1}
+.cell.today{border-color:var(--acc);box-shadow:0 0 20px -4px var(--acc)}
+.dt{display:flex;align-items:baseline;gap:6px}.dt b{font-size:20px;letter-spacing:-.02em}.dt span{font-size:12px;color:var(--mut)}
+.its{display:flex;flex-direction:column;gap:6px;flex:1}
+.it{position:relative;text-align:left;display:flex;flex-direction:column;gap:2px;padding:7px 9px;border-radius:12px;background:rgba(255,255,255,.09);
+  border:1px solid var(--line);border-left:3px solid var(--acc);box-shadow:0 0 16px -6px var(--acc)}
+.it.bike{border-left-color:var(--warn);box-shadow:0 0 16px -6px var(--warn)}
+.it.done{border-left-color:var(--ok);box-shadow:0 0 16px -6px var(--ok)}
+.it .nm{font-size:13px;font-weight:600;line-height:1.2;padding-right:14px}
+.it .sm{font-size:11px;color:var(--mut)}
+.it i{position:absolute;right:7px;top:5px;font-style:normal;color:var(--ok);font-weight:700}
+.addh{align-self:flex-end;background:none;color:var(--mut);font-size:18px;line-height:1;padding:0 4px;opacity:.45}
+.cell:hover .addh{opacity:1}
+.row .pill small{color:var(--mut);margin-left:4px}.row .pill.on small{color:rgba(255,255,255,.8)}
+.mut{color:var(--mut)}.meta .f{flex:1}
+#day{width:min(640px,96vw);max-height:92vh;overflow:auto;padding:14px}
+#day .card{margin:0 0 10px}
+@media(max-width:759px){
+  .cal{grid-template-columns:1fr}
+  .cell{flex-direction:row;align-items:center;min-height:0}
+  .cell.empty{display:none}
+  .cell .dt{flex-direction:column;align-items:center;gap:0;min-width:48px}
+  .addh{display:none}
+}
