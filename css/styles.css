@@ -213,3 +213,6 @@ dialog,#day{padding:0;overflow:auto}
 
 /* PC: řady záložek se zalamují, nepřetékají */
 @media(min-width:701px){.row{flex-wrap:wrap;overflow-x:visible;row-gap:8px}}
+
+.xg{font-size:12px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:12px 0 2px}
+.wu{min-height:0}
