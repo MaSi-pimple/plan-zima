@@ -107,83 +107,8 @@
       ]
     }
   ],
-  "rev": 1796155552287,
+  "rev": 1796155557194,
   "exercises": [
-    {
-      "id": "8d0ec0",
-      "name": "Rumunský mrtvý tah",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "bc09af",
-      "name": "Výpady bez zátěže",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "f93855",
-      "name": "Leg curl (hamstring)",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "810397",
-      "name": "Lýtka",
-      "sets": 3,
-      "reps": "12-15",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "d61f7d",
-      "name": "Woodchop s gumou",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "5381ed",
-      "name": "Bench press",
-      "sets": 4,
-      "reps": "8",
-      "kg": 60,
-      "history": [
-        {
-          "date": "2026-12-07",
-          "kg": 60,
-          "day": "tjivli"
-        },
-        {
-          "date": "2026-12-01",
-          "kg": 65,
-          "day": "ngllrr"
-        }
-      ]
-    },
-    {
-      "id": "063b89",
-      "name": "Tlaky s jednoručkami na šikmé lavici",
-      "sets": 3,
-      "reps": "10",
-      "kg": 25,
-      "history": []
-    },
-    {
-      "id": "a21686",
-      "name": "Tlaky nad hlavou",
-      "sets": 3,
-      "reps": "8",
-      "kg": 50,
-      "history": []
-    },
     {
       "id": "12d317",
       "name": "Dipy / triceps na kladce",
