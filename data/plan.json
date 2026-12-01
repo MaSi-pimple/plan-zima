@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155607183,
+  "rev": 1796155612182,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -143,6 +143,22 @@
     },
     {
       "id": "k4v0sk",
+      "name": "Face pulls",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "btymj1",
+      "name": "Nový cvik",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "fiup97",
       "name": "Nový cvik",
       "sets": 3,
       "reps": "8",
