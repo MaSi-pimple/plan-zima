@@ -205,3 +205,8 @@ dialog,#day{padding:0;overflow:auto}
 .it.rest{border-left-color:#a78bfa;box-shadow:0 0 16px -6px #a78bfa}
 .it.rest.done{border-left-color:var(--ok);box-shadow:0 0 16px -6px var(--ok)}
 .card.rest .acts,.card.rest .strava{display:none}
+
+/* splněný týden */
+.pill.ok{background:rgba(50,215,75,.2);border-color:rgba(50,215,75,.6)}
+.pill.ok.on{background:var(--ok);border-color:var(--ok);color:#0e2a15}
+.pill.ok small,.pill.ok.on small{color:inherit;opacity:.8}
