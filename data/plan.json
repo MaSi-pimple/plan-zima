@@ -106,14 +106,19 @@
               "type": "gym",
               "date": "",
               "done": false,
-              "exercises": []
+              "exercises": [
+                {
+                  "ex": "5381ed",
+                  "real": ""
+                }
+              ]
             }
           ]
         }
       ]
     }
   ],
-  "rev": 1796154843025,
+  "rev": 1796154848022,
   "exercises": [
     {
       "id": "5381ed",
