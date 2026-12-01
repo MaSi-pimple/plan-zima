@@ -107,64 +107,8 @@
       ]
     }
   ],
-  "rev": 1796155562381,
+  "rev": 1796155567194,
   "exercises": [
-    {
-      "id": "bemje0",
-      "name": "Bench press",
-      "sets": 4,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "e3aayq",
-      "name": "Tlaky s jednoručkami na šikmé lavici",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "s0sxyu",
-      "name": "Tlaky nad hlavou",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "n1tmsw",
-      "name": "Dipy / triceps na kladce",
-      "sets": 3,
-      "reps": "10-12",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "q46gnx",
-      "name": "Dřepy",
-      "sets": 4,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "zzs84z",
-      "name": "Rumunský mrtvý tah",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "dumkzd",
-      "name": "Výpady",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
     {
       "id": "38yztg",
       "name": "Lýtka",
