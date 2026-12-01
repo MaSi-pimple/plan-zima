@@ -15,7 +15,7 @@
               "name": "Posilovna A",
               "type": "gym",
               "date": "2026-11-02",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "pxyuwc",
@@ -1048,7 +1048,7 @@
       ]
     }
   ],
-  "rev": 1796157202243,
+  "rev": 1796157207237,
   "exercises": [
     {
       "id": "pxyuwc",
