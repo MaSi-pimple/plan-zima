@@ -57,17 +57,7 @@
                   "grp": "Trup"
                 }
               ],
-              "warmup": "5 min veslo + mobilita ramen",
-              "strava": {
-                "id": 20825618086,
-                "name": "Ranní posilování",
-                "type": "WeightTraining",
-                "distance": 0,
-                "moving_time": 4221,
-                "average_heartrate": 120.9,
-                "total_elevation_gain": 0,
-                "start_date": "2026-11-02T06:13:12Z"
-              }
+              "warmup": "5 min veslo + mobilita ramen"
             },
             {
               "id": "a009f41b",
@@ -1048,7 +1038,7 @@
       ]
     }
   ],
-  "rev": 1796157207237,
+  "rev": 1796157212244,
   "exercises": [
     {
       "id": "pxyuwc",
