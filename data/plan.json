@@ -729,7 +729,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-12-08",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -740,7 +740,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-12-09",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -751,7 +751,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-10",
-              "done": false,
+              "done": true,
               "text": ""
             },
             {
@@ -759,27 +759,32 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-12-11",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "fiup97",
-                  "real": ""
+                  "real": "",
+                  "plan": 60
                 },
                 {
                   "ex": "jo1ial",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "y1ybpg",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "sropb3",
-                  "real": ""
+                  "real": "",
+                  "plan": 20
                 },
                 {
                   "ex": "bznq3k",
-                  "real": ""
+                  "real": "",
+                  "plan": 30
                 }
               ]
             },
@@ -788,7 +793,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-12-12",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -799,23 +804,27 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-12-13",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "fp8tie",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "tjtys6",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "ilnqt5",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "x9n9zi",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 }
               ]
             }
@@ -837,7 +846,7 @@
       ]
     }
   ],
-  "rev": 1796156675335,
+  "rev": 1796156680332,
   "exercises": [
     {
       "id": "pxyuwc",
