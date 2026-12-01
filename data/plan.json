@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155827180,
+  "rev": 1796155832190,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -199,7 +199,7 @@
     },
     {
       "id": "fp8tie",
-      "name": "Nový cvik",
+      "name": "Dead bug",
       "sets": 3,
       "reps": "8",
       "kg": "",
