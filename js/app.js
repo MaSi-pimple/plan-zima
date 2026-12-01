@@ -7,13 +7,14 @@ const setCfg = o => localStorage.setItem(CK, JSON.stringify({ ...cfg(), ...o }))
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = p => p.split('.').reduce((o, k) => o?.[k], S);
 let ver = 0;
+const parseKg = s => { s = String(s).trim(); return s === '' ? '' : /^-?\d+([.,]\d+)?$/.test(s) ? +s.replace(',', '.') : s; };
 const save = () => { localStorage.setItem(LS, JSON.stringify(S)); localStorage.setItem('tr_dirty', '1'); ver++; };
 const set = (p, v) => { const a = p.split('.'), k = a.pop(); a.reduce((o, k) => o[k], S)[k] = v; save(); };
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); };
 const modal = h => { $('#dlgBody').innerHTML = h; $('#dlg').showModal(); };
 const B = () => S.blocks[cur.b], W = () => B()?.weeks[cur.w], D = i => W().days[i];
 const inp = (p, ph = '', t = 'text', c = '') =>
-  `<input class="${c}" data-p="${p}" data-t="${t}" type="${t === 'check' ? 'text' : t}" ${t === 'number' ? 'inputmode="decimal" step="any"' : ''} placeholder="${ph}" value="${esc(get(p))}">`;
+  `<input class="${c}" data-p="${p}" data-t="${t}" type="${t === 'check' || t === 'kg' ? 'text' : t}" ${t === 'number' ? 'inputmode="decimal" step="any"' : ''} placeholder="${ph}" value="${esc(get(p))}">`;
 
 /* ---------- načtení ---------- */
 async function load() {
@@ -61,10 +62,10 @@ const fd = d => `${d.getDate()}. ${d.getMonth() + 1}.`, TODAY = fi(new Date());
 let open = null;
 const dates = w => w.days.map(d => d.date).filter(Boolean).sort();
 const rng = w => { const t = dates(w); return t.length ? `${fd(pd(t[0]))}–${fd(pd(t[t.length - 1]))}` : ''; };
-const sum = d => d.type === 'gym'
+const sum = d => d.type === 'rest' ? (d.text || 'Odpočinek') : d.type === 'gym'
   ? `${(d.exercises || []).length} cviků · ${(d.exercises || []).reduce((n, e) => n + (+exOf(e).sets || 0), 0)} sérií`
   : `${d.duration || '?'} min${d.target ? ' · ' + d.target : ''}`;
-const itemHTML = ({ d, i }) => `<div class="it ${d.type === 'gym' ? 'gym' : 'bike'} ${d.done ? 'done' : ''}"><button class="ib" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span></button><label class="chk" aria-label="Splněno"><input type="checkbox" data-p="blocks.${cur.b}.weeks.${cur.w}.days.${i}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label></div>`;
+const itemHTML = ({ d, i }) => `<div class="it ${d.type || 'gym'} ${d.done ? 'done' : ''}"><button class="ib" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span></button><label class="chk" aria-label="Splněno"><input type="checkbox" data-p="blocks.${cur.b}.weeks.${cur.w}.days.${i}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label></div>`;
 function renderCal() {
   const el = $('#cal'); if (!el || !W()) return;
   const all = W().days.map((d, i) => ({ d, i })), dated = all.filter(x => x.d.date), und = all.filter(x => !x.d.date);
@@ -121,7 +122,7 @@ function onReal(day, j, val) {
 }
 const weightsHTML = () => `<div class="card"><h3 class="ct">Cviky a plánované váhy</h3>
   <div class="xr h w"><span>Cvik</span><span>Série</span><span>Opak.</span><span>Plán kg</span><span></span></div>
-  ${S.exercises.map((c, k) => { const P = `exercises.${k}`; return `<div class="xr w">${inp(P + '.name', 'Cvik')}${inp(P + '.sets', '', 'number')}${inp(P + '.reps')}${inp(P + '.kg', '', 'number')}<button class="x" data-a="delCat" data-k="${k}">✕</button></div>`; }).join('')}
+  ${S.exercises.map((c, k) => { const P = `exercises.${k}`; return `<div class="xr w">${inp(P + '.name', 'Cvik')}${inp(P + '.sets', '', 'number')}${inp(P + '.reps')}${inp(P + '.kg', '', 'kg')}<button class="x" data-a="delCat" data-k="${k}">✕</button></div>`; }).join('')}
   <div class="acts"><button class="pill add" data-a="addCat">+ Cvik</button></div></div>
   <div class="card"><div class="bar"><h3 class="ct">Vývoj vah</h3><select id="chartSel"><option value="">Všechny cviky</option>${S.exercises.map(c => `<option value="${esc(c.id)}" ${c.id === chartSel ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
   <div id="chart"></div><div id="hist" class="hist"></div></div>`;
@@ -150,18 +151,19 @@ function renderChart() {
 
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
-  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', s = d.strava;
+  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', rest = d.type === 'rest', s = d.strava;
   const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán kg</span><span>Skut. kg</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), pk = e.plan != null ? e.plan : c.kg; return `<div class="xr"><span class="xn">${esc(c.name)}<button class="lnk" data-a="hist" data-ex="${esc(c.id)}">historie</button></span><span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>${inp(`${P}.exercises.${j}.real`, 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
+    : rest ? `<textarea data-p="${P}.text" data-t="text" placeholder="Poznámka (spánek, strečink, …)">${esc(d.text)}</textarea>`
     : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku">${esc(d.text)}</textarea>
     <div class="meta">${inp(P + '.duration', 'Délka (min)', 'number')}${inp(P + '.target', 'Cíl (W / % FTP)')}</div>
     <label class="f"><small>Intervals.icu workout text</small><textarea class="mono" data-p="${P}.icu" data-t="text" placeholder="Warmup&#10;- 10m 55%&#10;&#10;4x&#10;- 5m 95%&#10;- 4m 50%">${esc(d.icu)}</textarea></label>
     <div class="acts"><button class="pill" data-a="copy" data-i="${i}">Kopírovat pro intervals.icu</button></div>`;
-  return `<article class="card ${gym ? 'gym' : 'bike'} ${d.done ? 'done' : ''}"><header>
+  return `<article class="card ${d.type || 'gym'} ${d.done ? 'done' : ''}"><header>
     <label class="chk"><input type="checkbox" data-p="${P}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label>
     ${inp(P + '.name', 'Název dne', 'text', 'title')}
-    <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${gym ? '' : 'selected'}>Trenažér</option></select>
-    <button class="xc" data-a="closeDay" aria-label="Zavřít">✕</button></header>
+    <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${d.type === 'bike' ? 'selected' : ''}>Trenažér</option><option value="rest" ${rest ? 'selected' : ''}>Rest day</option></select>
+    </header>
     <div class="meta">${fld(P + '.date', 'Datum', 'date')}</div>
     ${body}
     ${s ? `<div class="strava"><b>${esc(s.name)}</b> (${esc(s.type)})<br>${(s.distance / 1000).toFixed(1)} km · ${Math.round(s.moving_time / 60)} min${s.average_watts ? ' · ' + Math.round(s.average_watts) + ' W' : ''}${s.average_heartrate ? ' · ' + Math.round(s.average_heartrate) + ' bpm' : ''}</div>` : ''}
@@ -177,7 +179,7 @@ document.addEventListener('change', e => {
   const p = el.dataset.p; if (!p) return;
   const t = el.dataset.t, m = p.match(/^(.*days\.\d+)\.exercises\.(\d+)\.real$/);
   if (m) { onReal(get(m[1]), +m[2], el.value); renderCal(); return; }
-  set(p, t === 'check' ? el.checked : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
+  set(p, t === 'check' ? el.checked : t === 'kg' ? parseKg(el.value) : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
   if (t === 'check' && el.checked) freeze(get(p.replace(/\.done$/, '')));
   if (el.closest('#day')) { renderCal(); if (t === 'check' || t === 'select' || /\.date$/.test(p)) renderDay(); }
   else if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
@@ -201,13 +203,13 @@ document.addEventListener('click', e => {
     addBlock: () => { S.blocks.push({ id: uid(), name: 'Nový blok', goal: '', weeks: [{ id: uid(), name: 'Týden 1', note: '', days: [] }] }); cur = { b: S.blocks.length - 1, w: 0 }; },
     delBlock: () => { if (confirm('Smazat celý blok?')) { S.blocks.splice(cur.b, 1); cur = { b: 0, w: 0 }; } },
     addWeek: () => { B().weeks.push({ id: uid(), name: 'Týden ' + (B().weeks.length + 1), note: '', days: [] }); cur.w = B().weeks.length - 1; },
-    dupWeek: () => { const c = JSON.parse(JSON.stringify(W())); c.id = uid(); c.name += ' (kopie)';
-      c.days.forEach(d => { d.id = uid(); d.done = false; delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => { x.real = ''; delete x.plan; }); });
+    dupWeek: () => { const c = JSON.parse(JSON.stringify(W())); c.id = uid(); c.name = /\d+\s*$/.test(c.name) ? c.name.replace(/(\d+)(\s*)$/, (m, n, sp) => (+n + 1) + sp) : c.name + ' (další)';
+      c.days.forEach(d => { d.id = uid(); d.done = false; if (d.date) d.date = fi(add(pd(d.date), 7)); delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => { x.real = ''; delete x.plan; }); });
       B().weeks.splice(cur.w + 1, 0, c); cur.w++; },
     delWeek: () => { if (confirm('Smazat týden?')) { B().weeks.splice(cur.w, 1); cur.w = 0; } },
     addDay: () => { const l = dates(W()).pop(); W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: l ? fi(add(pd(l), 1)) : '', done: false, exercises: [] }); },
     delDay: () => { if (open != null && confirm('Smazat den?')) { W().days.splice(open, 1); open = null; $('#day').close(); } },
-    addEx: () => { modal('<h3>Přidat cvik</h3>' + S.exercises.map(c => `<button class="li" data-a="addExPick" data-d="${i}" data-ex="${esc(c.id)}"><span>${esc(c.name)}</span><span>${esc(c.sets)}×${esc(c.reps)} · ${c.kg === '' ? '–' : c.kg + ' kg'}</span></button>`).join('') + `<button class="li" data-a="addExNew" data-d="${i}"><span>+ Nový cvik…</span></button>`); return 'skip'; },
+    addEx: () => { modal('<h3>Přidat cvik</h3>' + S.exercises.map(c => `<button class="li" data-a="addExPick" data-d="${i}" data-ex="${esc(c.id)}"><span>${esc(c.name)}</span><span>${esc(c.sets)}×${esc(c.reps)} · ${typeof c.kg === 'number' ? c.kg + ' kg' : (c.kg || '–')}</span></button>`).join('') + `<button class="li" data-a="addExNew" data-d="${i}"><span>+ Nový cvik…</span></button>`); return 'skip'; },
     addExPick: () => { (D(+b.dataset.d).exercises ||= []).push({ ex: b.dataset.ex, real: '' }); $('#dlg').close(); },
     addExNew: () => { const n = prompt('Název cviku'); if (!n) return 'skip'; const c = { id: uid(), name: n.trim(), sets: 3, reps: '8', kg: '', history: [] }; S.exercises.push(c); (D(+b.dataset.d).exercises ||= []).push({ ex: c.id, real: '' }); $('#dlg').close(); },
     delEx: () => D(i).exercises.splice(j, 1),
@@ -343,5 +345,9 @@ async function tick(force) {
 setInterval(tick, 5000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
 
-$('#day').addEventListener('close', () => { open = null; });
+['#day', '#dlg'].forEach(s => { const dl = $(s);
+  dl.addEventListener('click', e => { if (e.target === dl) { if (document.activeElement) document.activeElement.blur(); dl.close(); } });
+  dl.addEventListener('cancel', () => { if (document.activeElement) document.activeElement.blur(); });
+});
+$('#day').addEventListener('close', () => { open = null; renderCal(); });
 load();
