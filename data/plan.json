@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155877193,
+  "rev": 1796155882188,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -201,7 +201,7 @@
       "id": "fp8tie",
       "name": "Dead bug",
       "sets": 3,
-      "reps": "8",
+      "reps": "10",
       "kg": "",
       "history": []
     },
