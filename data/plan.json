@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155832190,
+  "rev": 1796155837180,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -207,6 +207,22 @@
     },
     {
       "id": "tjtys6",
+      "name": "Boční plank",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "ilnqt5",
+      "name": "Nový cvik",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "x9n9zi",
       "name": "Nový cvik",
       "sets": 3,
       "reps": "8",
