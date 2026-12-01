@@ -114,14 +114,14 @@
       ]
     }
   ],
-  "rev": 1796154736558,
+  "rev": 1796154788025,
   "exercises": [
     {
       "id": "5381ed",
       "name": "Bench press",
       "sets": 4,
       "reps": "8",
-      "kg": "",
+      "kg": 55,
       "history": []
     },
     {
@@ -129,7 +129,7 @@
       "name": "Tlaky s jednoručkami na šikmé lavici",
       "sets": 3,
       "reps": "10",
-      "kg": "",
+      "kg": 25,
       "history": []
     },
     {
@@ -137,7 +137,7 @@
       "name": "Tlaky nad hlavou",
       "sets": 3,
       "reps": "8",
-      "kg": "",
+      "kg": 50,
       "history": []
     },
     {
