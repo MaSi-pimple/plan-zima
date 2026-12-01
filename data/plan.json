@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155772179,
+  "rev": 1796155777186,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -161,7 +161,7 @@
       "id": "fiup97",
       "name": "Dřep s osou",
       "sets": 4,
-      "reps": "8",
+      "reps": "5",
       "kg": "",
       "history": []
     },
@@ -199,6 +199,14 @@
     },
     {
       "id": "fp8tie",
+      "name": "Nový cvik",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "tjtys6",
       "name": "Nový cvik",
       "sets": 3,
       "reps": "8",
