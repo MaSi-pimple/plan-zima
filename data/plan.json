@@ -203,7 +203,7 @@
               "name": "Posilovna A",
               "type": "gym",
               "date": "2026-11-09",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "pxyuwc",
@@ -261,7 +261,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-10",
-              "done": true,
+              "done": false,
               "text": "",
               "duration": "",
               "target": "",
@@ -272,7 +272,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-11",
-              "done": true,
+              "done": false,
               "text": "",
               "duration": "",
               "target": "",
@@ -283,7 +283,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-11-12",
-              "done": true,
+              "done": false,
               "text": ""
             },
             {
@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157497042,
+  "rev": 1796157501873,
   "exercises": [
     {
       "id": "pxyuwc",
