@@ -283,7 +283,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-11-12",
-              "done": true,
+              "done": false,
               "text": ""
             },
             {
@@ -291,7 +291,7 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-11-13",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "fiup97",
@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157610341,
+  "rev": 1796157615341,
   "exercises": [
     {
       "id": "pxyuwc",
