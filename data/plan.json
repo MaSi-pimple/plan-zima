@@ -10,35 +10,6 @@
           "name": "Týden 1",
           "days": [
             {
-              "id": "0443e0a1",
-              "name": "Pondělí – posilovna (tlaky)",
-              "type": "gym",
-              "date": "2026-11-30",
-              "done": true,
-              "exercises": [
-                {
-                  "ex": "5381ed",
-                  "real": "",
-                  "plan": "–"
-                },
-                {
-                  "ex": "063b89",
-                  "real": "",
-                  "plan": "–"
-                },
-                {
-                  "ex": "a21686",
-                  "real": "",
-                  "plan": "–"
-                },
-                {
-                  "ex": "12d317",
-                  "real": "",
-                  "plan": "–"
-                }
-              ]
-            },
-            {
               "id": "93fbe928",
               "name": "Pátek – posilovna (nohy)",
               "type": "gym",
@@ -114,7 +85,7 @@
       ]
     }
   ],
-  "rev": 1796154793021,
+  "rev": 1796154803728,
   "exercises": [
     {
       "id": "5381ed",
