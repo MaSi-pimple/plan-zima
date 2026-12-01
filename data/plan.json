@@ -260,7 +260,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-11",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -271,7 +271,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-11-12",
-              "done": false,
+              "done": true,
               "text": ""
             },
             {
@@ -279,42 +279,50 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-11-13",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "fiup97",
-                  "real": ""
+                  "real": "",
+                  "plan": 60
                 },
                 {
                   "ex": "jo1ial",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "y1ybpg",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "sropb3",
-                  "real": ""
+                  "real": "",
+                  "plan": 20
                 },
                 {
                   "ex": "bznq3k",
-                  "real": ""
+                  "real": "",
+                  "plan": 30
                 },
                 {
                   "ex": "fp8tie",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "tjtys6",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "wc7080",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 }
               ],
               "warmup": "5 min veslo, aktivace hýždí"
@@ -1056,7 +1064,7 @@
       ]
     }
   ],
-  "rev": 1796157434788,
+  "rev": 1796157439793,
   "exercises": [
     {
       "id": "pxyuwc",
