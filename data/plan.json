@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155722185,
+  "rev": 1796155732189,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -138,7 +138,7 @@
       "name": "Veslování na stroji",
       "sets": 3,
       "reps": "10",
-      "kg": "",
+      "kg": 40,
       "history": []
     },
     {
