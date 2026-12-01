@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155672179,
+  "rev": 1796155677193,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -146,7 +146,7 @@
       "name": "Face pulls",
       "sets": 3,
       "reps": "15",
-      "kg": "",
+      "kg": 12,
       "history": []
     },
     {
