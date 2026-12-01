@@ -1038,7 +1038,7 @@
       ]
     }
   ],
-  "rev": 1796157102238,
+  "rev": 1796157112238,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1109,7 +1109,7 @@
       "name": "A2 · Výpady bez zátěže (superset s A1)",
       "sets": 3,
       "reps": "8 / strana",
-      "kg": "",
+      "kg": "-",
       "history": []
     },
     {
