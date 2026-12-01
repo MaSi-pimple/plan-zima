@@ -106,42 +106,11 @@
               "exercises": []
             }
           ]
-        },
-        {
-          "id": "qgms2o",
-          "name": "Týden 2",
-          "note": "",
-          "days": [
-            {
-              "id": "ssjemh",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "ykgvor",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "qw4305",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "",
-              "done": false,
-              "exercises": []
-            }
-          ]
         }
       ]
     }
   ],
-  "rev": 1796154636401,
+  "rev": 1796154638017,
   "exercises": [
     {
       "id": "5381ed",
