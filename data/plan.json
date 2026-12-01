@@ -4,55 +4,7 @@
       "id": "b1",
       "name": "Blok 1 – Základ",
       "goal": "Technika, objem a základní vytrvalost",
-      "weeks": [
-        {
-          "id": "mpekwp",
-          "name": "Týden 1",
-          "note": "",
-          "days": [
-            {
-              "id": "guyym4",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-11-02",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "cqfm1p",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-11-03",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "p0ppnx",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-11-04",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "9v8jik",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "q304e4",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "",
-              "done": false,
-              "exercises": []
-            }
-          ]
-        }
-      ]
+      "weeks": []
     },
     {
       "id": "8zwtpk",
@@ -68,7 +20,7 @@
       ]
     }
   ],
-  "rev": 1796156521763,
+  "rev": 1796156542754,
   "exercises": [
     {
       "id": "pxyuwc",
