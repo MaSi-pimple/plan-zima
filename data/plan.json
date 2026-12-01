@@ -12,7 +12,7 @@
             {
               "id": "93fbe928",
               "name": "Pátek – posilovna (nohy)",
-              "type": "gym",
+              "type": "bike",
               "date": "2026-12-04",
               "done": false,
               "exercises": [
@@ -162,7 +162,7 @@
       ]
     }
   ],
-  "rev": 1796155048021,
+  "rev": 1796155103023,
   "exercises": [
     {
       "id": "5381ed",
