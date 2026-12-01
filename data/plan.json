@@ -119,12 +119,26 @@
           "id": "oori10",
           "name": "Týden 3",
           "note": "",
-          "days": []
+          "days": [
+            {
+              "id": "ngllrr",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": [
+                {
+                  "ex": "5381ed",
+                  "real": ""
+                }
+              ]
+            }
+          ]
         }
       ]
     }
   ],
-  "rev": 1796154853016,
+  "rev": 1796154858028,
   "exercises": [
     {
       "id": "5381ed",
