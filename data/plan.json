@@ -804,7 +804,7 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-12-13",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "fp8tie",
@@ -846,7 +846,7 @@
       ]
     }
   ],
-  "rev": 1796156735326,
+  "rev": 1796156740334,
   "exercises": [
     {
       "id": "pxyuwc",
