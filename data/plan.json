@@ -1038,7 +1038,7 @@
       ]
     }
   ],
-  "rev": 1796157167233,
+  "rev": 1796157172239,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1166,14 +1166,6 @@
       "sets": 3,
       "reps": "10 / strana",
       "kg": "-",
-      "history": []
-    },
-    {
-      "id": "c4cxrp",
-      "name": "Nový cvik",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
       "history": []
     }
   ]
