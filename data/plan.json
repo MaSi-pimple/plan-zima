@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155677193,
+  "rev": 1796155682188,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -153,8 +153,8 @@
       "id": "btymj1",
       "name": "Boční zdvihy",
       "sets": 3,
-      "reps": "8",
-      "kg": "",
+      "reps": "12",
+      "kg": 4,
       "history": []
     },
     {
