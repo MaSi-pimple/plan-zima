@@ -14,7 +14,7 @@
               "id": "guyym4",
               "name": "Nový den",
               "type": "gym",
-              "date": "",
+              "date": "2026-11-02",
               "done": false,
               "exercises": []
             },
@@ -68,7 +68,7 @@
       ]
     }
   ],
-  "rev": 1796156012183,
+  "rev": 1796156032184,
   "exercises": [
     {
       "id": "pxyuwc",
