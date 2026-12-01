@@ -83,13 +83,34 @@
                   "real": ""
                 }
               ]
+            },
+            {
+              "id": "tjivli",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-07",
+              "done": false,
+              "exercises": [
+                {
+                  "real": "",
+                  "ex": "gv08yk"
+                }
+              ]
+            },
+            {
+              "id": "sjd7hy",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-01",
+              "done": false,
+              "exercises": []
             }
           ]
         }
       ]
     }
   ],
-  "rev": 1796153958725,
+  "rev": 1796154588017,
   "exercises": [
     {
       "id": "5381ed",
@@ -184,6 +205,110 @@
       "name": "Bicepsový zdvih",
       "sets": 3,
       "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bemje0",
+      "name": "Bench press",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "e3aayq",
+      "name": "Tlaky s jednoručkami na šikmé lavici",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "s0sxyu",
+      "name": "Tlaky nad hlavou",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "n1tmsw",
+      "name": "Dipy / triceps na kladce",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "q46gnx",
+      "name": "Dřepy",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "zzs84z",
+      "name": "Rumunský mrtvý tah",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "dumkzd",
+      "name": "Výpady",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "38yztg",
+      "name": "Lýtka",
+      "sets": 3,
+      "reps": "12-15",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bvb7s8",
+      "name": "Mrtvý tah",
+      "sets": 3,
+      "reps": "6",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "spkzem",
+      "name": "Přítahy v předklonu",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bwkzlv",
+      "name": "Stahování kladky",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "hsh6uo",
+      "name": "Bicepsový zdvih",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "gv08yk",
+      "name": "Cvik",
+      "sets": 3,
+      "reps": "8",
       "kg": "",
       "history": []
     }
