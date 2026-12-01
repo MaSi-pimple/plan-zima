@@ -14,23 +14,27 @@
               "name": "Pondělí – posilovna (tlaky)",
               "type": "gym",
               "date": "2026-11-30",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "5381ed",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "063b89",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "a21686",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "12d317",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 }
               ]
             },
@@ -110,7 +114,7 @@
       ]
     }
   ],
-  "rev": 1796154638017,
+  "rev": 1796154653016,
   "exercises": [
     {
       "id": "5381ed",
