@@ -48,6 +48,7 @@ napříč bloky a týdny včetně změny oproti předchozímu zápisu.
 ## Datový model (`data/plan.json`)
 
 - `exercises[]`: katalog cviků `{id, name, sets, reps, kg, history[{date, kg, day}]}`. Sérii, opakování a plánovanou váhu upravuješ jen na kartě **Váhy**.
+- Cvik s `mode: "time"` je na čas: místo sérií, opakování a kg má `min` (plánované minuty) a ve dni se zapisují skutečné minuty do `real`. Do historie vah a grafu se nezapisuje.
 - Dny v posilovně odkazují na cvik přes `exercises[]: {ex: <id>, real: <skutečné kg>, plan: <zmrazené plán kg>}`.
 - Zapsání *Skut. kg* v dni přidá záznam do `history` a nastaví aktuální váhu cviku; plán dne se při zápisu (nebo označení dne jako splněného) zmrazí.
 - `rev` se mění při každém uložení; aplikace si podle něj načte novější plán z repa.
