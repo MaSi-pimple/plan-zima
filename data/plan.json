@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155807190,
+  "rev": 1796155822187,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -185,7 +185,7 @@
       "id": "sropb3",
       "name": "Leg curl (hamstring)",
       "sets": 3,
-      "reps": "8",
+      "reps": "12",
       "kg": "",
       "history": []
     },
