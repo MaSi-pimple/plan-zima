@@ -17,6 +17,38 @@
               "date": "",
               "done": false,
               "exercises": []
+            },
+            {
+              "id": "cqfm1p",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "p0ppnx",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "9v8jik",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "q304e4",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
             }
           ]
         }
@@ -36,7 +68,7 @@
       ]
     }
   ],
-  "rev": 1796156007187,
+  "rev": 1796156012183,
   "exercises": [
     {
       "id": "pxyuwc",
