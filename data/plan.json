@@ -1038,7 +1038,7 @@
       ]
     }
   ],
-  "rev": 1796157112238,
+  "rev": 1796157117233,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1133,7 +1133,7 @@
       "name": "Dead bug",
       "sets": 3,
       "reps": "10",
-      "kg": "",
+      "kg": "-",
       "history": []
     },
     {
@@ -1141,7 +1141,7 @@
       "name": "Boční plank",
       "sets": 3,
       "reps": "30 s",
-      "kg": "",
+      "kg": "-",
       "history": []
     },
     {
