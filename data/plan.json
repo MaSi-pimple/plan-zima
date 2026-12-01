@@ -344,7 +344,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-14",
-              "done": true,
+              "done": false,
               "text": "",
               "duration": "",
               "target": "",
@@ -355,7 +355,7 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-11-15",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "fp8tie",
@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157615341,
+  "rev": 1796157620342,
   "exercises": [
     {
       "id": "pxyuwc",
