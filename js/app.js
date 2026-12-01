@@ -45,7 +45,7 @@ function renderApp() {
     <button class="pill" data-a="delBlock">Smazat blok</button></div>
   ${inp(bp + '.goal', 'Cíl bloku (volitelné)')}
   <h2>Týdny</h2>
-  <div class="row">${B().weeks.map((w, i) => `<button class="pill ${i == cur.w ? 'on' : ''}" data-a="selW" data-i="${i}">${esc(w.name)}<small> ${rng(w)}</small></button>`).join('')}
+  <div class="row">${B().weeks.map((w, i) => `<button class="pill ${i == cur.w ? 'on' : ''} ${w.days.length && w.days.every(d => d.done) ? 'ok' : ''}" data-a="selW" data-i="${i}">${esc(w.name)}<small> ${rng(w)}</small></button>`).join('')}
     <button class="pill add" data-a="addWeek">+ Týden</button></div>
   ${W() ? `<div class="bar">${inp(wp + '.name', 'Název týdne', 'text', 'title')}
     <button class="pill" data-a="dupWeek">Kopírovat</button><button class="pill" data-a="delWeek">Smazat</button></div>
@@ -181,7 +181,7 @@ document.addEventListener('change', e => {
   if (m) { onReal(get(m[1]), +m[2], el.value); renderCal(); return; }
   set(p, t === 'check' ? el.checked : t === 'kg' ? parseKg(el.value) : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
   if (t === 'check' && el.checked) freeze(get(p.replace(/\.done$/, '')));
-  if (el.closest('#day')) { renderCal(); if (t === 'check' || t === 'select' || /\.date$/.test(p)) renderDay(); }
+  if (el.closest('#day')) { if (t === 'check') render(); else { renderCal(); if (t === 'select' || /\.date$/.test(p)) renderDay(); } }
   else if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
 });
 document.addEventListener('click', e => {
@@ -349,5 +349,5 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) tick
   dl.addEventListener('click', e => { if (e.target === dl) { if (document.activeElement) document.activeElement.blur(); dl.close(); } });
   dl.addEventListener('cancel', () => { if (document.activeElement) document.activeElement.blur(); });
 });
-$('#day').addEventListener('close', () => { open = null; renderCal(); });
+$('#day').addEventListener('close', () => { open = null; render(); });
 load();
