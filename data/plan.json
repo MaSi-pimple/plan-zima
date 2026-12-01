@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155927184,
+  "rev": 1796155932193,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -170,7 +170,7 @@
       "name": "Rumunský mrtvý tah",
       "sets": 3,
       "reps": "8",
-      "kg": "",
+      "kg": 40,
       "history": []
     },
     {
