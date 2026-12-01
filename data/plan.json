@@ -9,7 +9,16 @@
           "id": "mpekwp",
           "name": "Týden 1",
           "note": "",
-          "days": []
+          "days": [
+            {
+              "id": "guyym4",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            }
+          ]
         }
       ]
     },
@@ -27,7 +36,7 @@
       ]
     }
   ],
-  "rev": 1796155987181,
+  "rev": 1796156007187,
   "exercises": [
     {
       "id": "pxyuwc",
