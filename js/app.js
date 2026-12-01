@@ -6,7 +6,8 @@ const cfg = () => JSON.parse(localStorage.getItem(CK) || '{}');
 const setCfg = o => localStorage.setItem(CK, JSON.stringify({ ...cfg(), ...o }));
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = p => p.split('.').reduce((o, k) => o?.[k], S);
-const save = () => { localStorage.setItem(LS, JSON.stringify(S)); localStorage.setItem('tr_dirty', '1'); };
+let ver = 0;
+const save = () => { localStorage.setItem(LS, JSON.stringify(S)); localStorage.setItem('tr_dirty', '1'); ver++; };
 const set = (p, v) => { const a = p.split('.'), k = a.pop(); a.reduce((o, k) => o[k], S)[k] = v; save(); };
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); };
 const modal = h => { $('#dlgBody').innerHTML = h; $('#dlg').showModal(); };
@@ -28,7 +29,7 @@ async function load() {
     setCfg({ st: await post('/token', { code }) });
     history.replaceState({}, '', location.pathname); toast('Strava připojena');
   } catch (e) { toast('Strava: ' + e); }
-  migrate(); render();
+  migrate(); render(); tick();
 }
 
 /* ---------- vykreslení ---------- */
@@ -186,6 +187,7 @@ document.addEventListener('click', e => {
   const a = b.dataset.a, i = +b.dataset.i, j = +b.dataset.j;
   const A = {
     close: () => $('#dlg').close(),
+    syncNow: () => { tick(true); return 'skip'; },
     view: () => { view = b.dataset.v; render(); return 'skip'; },
     addCat: () => { S.exercises.push({ id: uid(), name: 'Nový cvik', sets: 3, reps: '8', kg: '', history: [] }); },
     delCat: () => { const c = S.exercises[+b.dataset.k], used = S.blocks.some(x => x.weeks.some(w => w.days.some(d => (d.exercises || []).some(e => e.ex === c.id)))); if (used) { toast('Cvik je použitý v plánu'); return 'skip'; } if (confirm('Smazat cvik včetně historie?')) S.exercises.splice(+b.dataset.k, 1); },
@@ -215,7 +217,7 @@ document.addEventListener('click', e => {
     settings: () => { settings(); return 'skip'; },
     ghSave: () => { ghSave(); return 'skip'; },
     pick: () => { D(+b.dataset.d).strava = JSON.parse(decodeURIComponent(b.dataset.act)); D(+b.dataset.d).done = true; $('#dlg').close(); },
-    reload: () => { if (confirm('Přepsat lokální změny souborem data/plan.json?')) { localStorage.removeItem(LS); location.reload(); return 'skip'; } return 'skip'; },
+    reload: () => { if (confirm('Přepsat lokální změny souborem data/plan.json?')) { ['tr_plan', 'tr_sha', 'tr_dirty'].forEach(k => localStorage.removeItem(k)); location.reload(); return 'skip'; } return 'skip'; },
     export: () => { const u = URL.createObjectURL(new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' })); Object.assign(document.createElement('a'), { href: u, download: 'plan.json' }).click(); return 'skip'; },
     connect: () => { saveCfg(); const c = cfg(); location.href = `https://www.strava.com/oauth/authorize?client_id=${c.cid}&response_type=code&scope=activity:read_all&redirect_uri=${encodeURIComponent(location.origin + location.pathname)}`; return 'skip'; },
     saveCfg: () => { saveCfg(); $('#dlg').close(); toast('Nastavení uloženo'); return 'skip'; }
@@ -267,10 +269,75 @@ function settings() {
   const c = cfg();
   modal(`<h3>Nastavení</h3><small>Klíče zůstávají jen v tomto prohlížeči.</small>` +
     FIELDS.map(([k, l]) => `<label>${l}</label><input id="f_${k}" type="${k === 'key' || k === 'gh' ? 'password' : 'text'}" value="${esc(c[k])}">`).join('') +
-    `<label>Vložit JSON plánu (od Clauda)</label><textarea id="imp" placeholder="{ ... }"></textarea><div class="acts"><button class="pill" data-a="importJson">Importovat</button><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
+    `<label><input type="checkbox" id="f_auto" style="width:auto;vertical-align:middle" ${c.auto === false ? '' : 'checked'}> Automatická synchronizace s GitHubem (každých 5 s)</label><label>Vložit JSON plánu (od Clauda)</label><textarea id="imp" placeholder="{ ... }"></textarea><div class="acts"><button class="pill" data-a="importJson">Importovat</button><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
     <button class="pill" data-a="export">Export JSON</button><button class="pill" data-a="reload">Obnovit z plan.json</button></div>`);
 }
-function saveCfg() { const o = {}; FIELDS.forEach(([k]) => { const el = $('#f_' + k); if (el) o[k] = el.value.trim(); }); setCfg(o); }
+function saveCfg() { const o = {}; FIELDS.forEach(([k]) => { const el = $('#f_' + k); if (el) o[k] = el.value.trim(); }); if ($('#f_auto')) o.auto = $('#f_auto').checked; setCfg(o); }
+
+/* ---------- automatická synchronizace s GitHubem (každých 5 s) ---------- */
+const status = m => { const el = $('#sync'); if (el) el.textContent = m; };
+const b64 = s => btoa(Array.from(new TextEncoder().encode(s), b => String.fromCharCode(b)).join(''));
+const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, '')), c => c.charCodeAt(0)));
+const gh = () => { const c = cfg(); return c.repo && c.gh ? { u: `https://api.github.com/repos/${c.repo}/contents/data/plan.json`, h: { Authorization: 'Bearer ' + c.gh, Accept: 'application/vnd.github+json' } } : null; };
+const editing = () => { const a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName); };
+let etag = '', busy = false;
+function persist(sha) { localStorage.setItem(LS, JSON.stringify(S)); if (sha) localStorage.setItem('tr_sha', sha); etag = ''; }
+function merge(R, L) { // plán a struktura z repa, zápisy (skutečné kg, splněno, historie) z tohoto zařízení
+  R.exercises ||= []; L.exercises ||= [];
+  const ld = new Map(), rd = new Set(), rw = new Map();
+  L.blocks.forEach(b => b.weeks.forEach(w => w.days.forEach(d => ld.set(d.id, d))));
+  R.blocks.forEach(b => b.weeks.forEach(w => { rw.set(w.id, w); w.days.forEach(d => {
+    rd.add(d.id); const l = ld.get(d.id); if (!l) return;
+    if (l.done) d.done = true;
+    ['strava', 'analysis'].forEach(k => { if (l[k] && !d[k]) d[k] = l[k]; });
+    (d.exercises || []).forEach(e => { const x = (l.exercises || []).find(y => y.ex === e.ex);
+      if (x && x.real !== '' && x.real != null && (e.real === '' || e.real == null)) { e.real = x.real; if (x.plan != null) e.plan = x.plan; } });
+  }); }));
+  L.blocks.forEach(b => b.weeks.forEach(w => w.days.forEach(d => { if (!rd.has(d.id) && rw.has(w.id)) rw.get(w.id).days.push(d); })));
+  L.exercises.forEach(c => {
+    const r = R.exercises.find(x => x.id === c.id); if (!r) { R.exercises.push(c); return; }
+    const have = new Set((r.history || []).map(h => h.day + '|' + h.date)); let added = false;
+    (c.history || []).forEach(h => { if (!have.has(h.day + '|' + h.date)) { (r.history ||= []).push(h); added = true; } });
+    if (added) r.kg = r.history.reduce((m, h) => h.date >= m.date ? h : m).kg;
+  });
+  R.rev = Date.now(); return R;
+}
+async function pull(g) {
+  const r = await fetch(g.u, { headers: { ...g.h, ...(etag ? { 'If-None-Match': etag } : {}) }, cache: 'no-store' });
+  if (r.status === 304) return status('Sync ✓');
+  if (!r.ok) throw new Error('GitHub ' + r.status);
+  const j = await r.json();
+  if (j.sha === localStorage.getItem('tr_sha')) { etag = r.headers.get('ETag') || ''; return status('Sync ✓'); }
+  if (editing()) return;
+  S = JSON.parse(unb64(j.content)); migrate(); persist(j.sha); localStorage.setItem('tr_dirty', '');
+  etag = r.headers.get('ETag') || ''; render(); status('Sync ✓'); toast('Načtena novější verze z repa');
+}
+async function conflict(g) {
+  if (editing()) return;
+  const r = await fetch(g.u, { headers: g.h, cache: 'no-store' }); if (!r.ok) throw new Error('GitHub ' + r.status);
+  const j = await r.json();
+  S = merge(JSON.parse(unb64(j.content)), S); migrate(); persist(j.sha); localStorage.setItem('tr_dirty', '1');
+  render(); status('Sync ↻'); toast('Změny sloučeny s verzí z repa');
+}
+async function push(g) {
+  const sha = localStorage.getItem('tr_sha'); if (!sha) return conflict(g);
+  const v = ver; S.rev = Date.now(); localStorage.setItem(LS, JSON.stringify(S)); status('Sync ↑');
+  const r = await fetch(g.u, { method: 'PUT', headers: { ...g.h, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Auto: aktualizace plánu', sha, content: b64(JSON.stringify(S, null, 2)) }) });
+  if (r.status === 409 || r.status === 422) return conflict(g);
+  if (!r.ok) throw new Error('GitHub ' + r.status);
+  const j = await r.json(); localStorage.setItem('tr_sha', j.content.sha); etag = '';
+  if (v === ver) localStorage.setItem('tr_dirty', ''); status('Sync ✓');
+}
+async function tick(force) {
+  const g = gh();
+  if (!g || (cfg().auto === false && !force)) return status('Sync vypnutý');
+  if (busy || (document.hidden && !force)) return;
+  busy = true;
+  try { await (localStorage.getItem('tr_dirty') ? push(g) : pull(g)); } catch (e) { status('Sync ⚠'); console.warn(e); }
+  busy = false;
+}
+setInterval(tick, 5000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
 
 $('#day').addEventListener('close', () => { open = null; });
 load();
