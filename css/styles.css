@@ -210,3 +210,6 @@ dialog,#day{padding:0;overflow:auto}
 .pill.ok{background:rgba(50,215,75,.2);border-color:rgba(50,215,75,.6)}
 .pill.ok.on{background:var(--ok);border-color:var(--ok);color:#0e2a15}
 .pill.ok small,.pill.ok.on small{color:inherit;opacity:.8}
+
+/* PC: řady záložek se zalamují, nepřetékají */
+@media(min-width:701px){.row{flex-wrap:wrap;overflow-x:visible;row-gap:8px}}
