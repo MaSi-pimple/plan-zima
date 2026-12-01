@@ -181,3 +181,5 @@ input[type=date]{-webkit-appearance:none;appearance:none;min-height:32px}
   dialog{padding:12px}
   .ct{font-size:15px;margin-bottom:6px}
 }
+
+#sync{min-width:64px;font-size:12px}
