@@ -214,5 +214,15 @@ dialog,#day{padding:0;overflow:auto}
 /* PC: řady záložek se zalamují, nepřetékají */
 @media(min-width:701px){.row{flex-wrap:wrap;overflow-x:visible;row-gap:8px}}
 
-.xg{font-size:12px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:12px 0 2px}
-.wu{min-height:0}
+/* cviky na čas */
+.xr.w>:nth-child(5){flex:0 0 28px}
+.xr.w>:nth-child(6){flex:0 0 22px}
+.xr.w.t>:nth-child(2){flex:0 0 162px}
+.xr.w.t>:nth-child(3){flex:0 0 28px}
+.xr.w.t>:nth-child(4){flex:0 0 22px}
+.tm{display:flex;align-items:center;gap:6px}
+.xr.w .tm input{text-align:center;padding-left:2px}
+.tm span{color:var(--mut);font-size:12px}
+.mode{border:1px solid var(--line);border-radius:8px;width:28px;height:28px;padding:0;font-size:14px;color:var(--mut);background:none}
+.mode.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.xt{grid-column:span 2;text-align:center}
