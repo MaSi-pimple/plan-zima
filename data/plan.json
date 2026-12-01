@@ -690,31 +690,37 @@
               "name": "Posilovna A",
               "type": "gym",
               "date": "2026-12-07",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "pxyuwc",
-                  "real": ""
+                  "real": "",
+                  "plan": 18
                 },
                 {
                   "ex": "2giuj3",
-                  "real": ""
+                  "real": "",
+                  "plan": 45
                 },
                 {
                   "ex": "w0wegl",
-                  "real": ""
+                  "real": "",
+                  "plan": 35
                 },
                 {
                   "ex": "vc9fc1",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "k4v0sk",
-                  "real": ""
+                  "real": "",
+                  "plan": 12
                 },
                 {
                   "ex": "btymj1",
-                  "real": ""
+                  "real": "",
+                  "plan": 4
                 }
               ]
             },
@@ -831,7 +837,7 @@
       ]
     }
   ],
-  "rev": 1796156670329,
+  "rev": 1796156675335,
   "exercises": [
     {
       "id": "pxyuwc",
