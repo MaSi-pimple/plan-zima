@@ -103,7 +103,7 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-11-06",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "fiup97",
@@ -156,7 +156,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-07",
-              "done": true,
+              "done": false,
               "text": "",
               "duration": "",
               "target": "",
@@ -167,7 +167,7 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-11-08",
-              "done": true,
+              "done": false,
               "exercises": [
                 {
                   "ex": "fp8tie",
@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157487232,
+  "rev": 1796157492238,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1208,6 +1208,14 @@
       "sets": 3,
       "reps": "10 / strana",
       "kg": "-",
+      "history": []
+    },
+    {
+      "id": "5pndrw",
+      "name": "Nový cvik",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
       "history": []
     }
   ]
