@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157531869,
+  "rev": 1796157536869,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1100,7 +1100,7 @@
     },
     {
       "id": "w0wegl",
-      "name": "Dipy (přídavná zátěž)",
+      "name": "Dipy",
       "sets": 3,
       "reps": "8–12",
       "kg": 35,
