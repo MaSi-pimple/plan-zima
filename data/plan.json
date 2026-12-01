@@ -106,11 +106,17 @@
               "exercises": []
             }
           ]
+        },
+        {
+          "id": "qgms2o",
+          "name": "Týden 2",
+          "note": "",
+          "days": []
         }
       ]
     }
   ],
-  "rev": 1796154588017,
+  "rev": 1796154603017,
   "exercises": [
     {
       "id": "5381ed",
