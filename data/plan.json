@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "rev": 1796154788025,
+  "rev": 1796154793021,
   "exercises": [
     {
       "id": "5381ed",
@@ -145,7 +145,7 @@
       "name": "Dipy / triceps na kladce",
       "sets": 3,
       "reps": "10-12",
-      "kg": "",
+      "kg": 15,
       "history": []
     },
     {
