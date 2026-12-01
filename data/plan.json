@@ -6,62 +6,6 @@
       "goal": "Technika, objem a základní vytrvalost",
       "weeks": [
         {
-          "id": "cab956d8",
-          "name": "Týden 1",
-          "days": [
-            {
-              "id": "93fbe928",
-              "name": "Pátek – posilovna (nohy)",
-              "type": "bike",
-              "date": "2026-12-04",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "f19891ce",
-              "name": "Neděle – posilovna (tahy)",
-              "type": "gym",
-              "date": "2026-12-06",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "tjivli",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-12-07",
-              "done": false,
-              "exercises": []
-            },
-            {
-              "id": "sjd7hy",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-12-01",
-              "done": false,
-              "exercises": [],
-              "strava": {
-                "id": 21139831203,
-                "name": "Ranní posilování",
-                "type": "WeightTraining",
-                "distance": 0,
-                "moving_time": 3744,
-                "average_heartrate": 117.7,
-                "total_elevation_gain": 0,
-                "start_date": "2026-11-27T06:10:23Z"
-              }
-            },
-            {
-              "id": "q2rswq",
-              "name": "Nový den",
-              "type": "gym",
-              "date": "2026-12-08",
-              "done": false,
-              "exercises": []
-            }
-          ]
-        },
-        {
           "id": "d52bp7",
           "name": "Týden 2",
           "note": "",
@@ -107,7 +51,7 @@
       ]
     }
   ],
-  "rev": 1796155962188,
+  "rev": 1796155977181,
   "exercises": [
     {
       "id": "pxyuwc",
