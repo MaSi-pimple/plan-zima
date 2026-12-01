@@ -183,3 +183,16 @@ input[type=date]{-webkit-appearance:none;appearance:none;min-height:32px}
 }
 
 #sync{min-width:64px;font-size:12px}
+
+/* zavírací křížek, smazání dole, zaškrtávátko v seznamu, návrh Strava */
+.xc{flex:none;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid var(--line);font-size:18px;line-height:1;color:var(--tx)}
+.dayfoot{display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+.dayfoot .pill{padding:9px 20px;font-size:14px}
+.pill.del{color:#ff6b61;border-color:rgba(255,69,58,.5)}
+.it{flex-direction:row;align-items:center;gap:8px}
+.ib{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;background:none;text-align:left;padding:0}
+.it .nm{padding-right:0}
+.it .chk{flex:none;padding:4px}
+.cell .dt{min-width:50px}.dt b{font-size:17px;white-space:nowrap}
+.sug{background:rgba(10,132,255,.16);border-radius:10px;padding-left:8px;padding-right:8px}
+.tag{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;padding:1px 6px;font-size:10px;margin-bottom:2px}
