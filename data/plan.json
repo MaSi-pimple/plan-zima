@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155892180,
+  "rev": 1796155922189,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -162,7 +162,7 @@
       "name": "Dřep s osou",
       "sets": 4,
       "reps": "5",
-      "kg": "",
+      "kg": 70,
       "history": []
     },
     {
