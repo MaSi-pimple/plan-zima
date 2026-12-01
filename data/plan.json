@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155642189,
+  "rev": 1796155657184,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -129,7 +129,7 @@
       "id": "w0wegl",
       "name": "Dipy",
       "sets": 3,
-      "reps": "8",
+      "reps": "10-12",
       "kg": "",
       "history": []
     },
