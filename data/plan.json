@@ -22,7 +22,7 @@
               "id": "cqfm1p",
               "name": "Nový den",
               "type": "gym",
-              "date": "",
+              "date": "2026-11-03",
               "done": false,
               "exercises": []
             },
@@ -68,7 +68,7 @@
       ]
     }
   ],
-  "rev": 1796156047194,
+  "rev": 1796156057193,
   "exercises": [
     {
       "id": "pxyuwc",
