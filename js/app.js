@@ -150,7 +150,7 @@ function renderChart() {
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
   const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', s = d.strava;
-  const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán kg</span><span>Skut. kg</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), pk = e.plan != null ? e.plan : c.kg; return `<div class="xr"><button class="xn" data-a="hist" data-ex="${esc(c.id)}">${esc(c.name)}</button><span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>${inp(`${P}.exercises.${j}.real`, 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
+  const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán kg</span><span>Skut. kg</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), pk = e.plan != null ? e.plan : c.kg; return `<div class="xr"><span class="xn">${esc(c.name)}<button class="lnk" data-a="hist" data-ex="${esc(c.id)}">historie</button></span><span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>${inp(`${P}.exercises.${j}.real`, 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
     : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku">${esc(d.text)}</textarea>
     <div class="meta">${inp(P + '.duration', 'Délka (min)', 'number')}${inp(P + '.target', 'Cíl (W / % FTP)')}</div>
