@@ -4,7 +4,14 @@
       "id": "b1",
       "name": "Blok 1 – Základ",
       "goal": "Technika, objem a základní vytrvalost",
-      "weeks": []
+      "weeks": [
+        {
+          "id": "mpekwp",
+          "name": "Týden 1",
+          "note": "",
+          "days": []
+        }
+      ]
     },
     {
       "id": "8zwtpk",
@@ -20,7 +27,7 @@
       ]
     }
   ],
-  "rev": 1796155982181,
+  "rev": 1796155987181,
   "exercises": [
     {
       "id": "pxyuwc",
