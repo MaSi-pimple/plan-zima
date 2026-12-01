@@ -94,11 +94,26 @@
               "exercises": []
             }
           ]
+        },
+        {
+          "id": "d52bp7",
+          "name": "Týden 2",
+          "note": "",
+          "days": [
+            {
+              "id": "10lti9",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            }
+          ]
         }
       ]
     }
   ],
-  "rev": 1796154838027,
+  "rev": 1796154843025,
   "exercises": [
     {
       "id": "5381ed",
