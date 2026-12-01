@@ -136,3 +136,48 @@ select{flex:none;width:auto;min-width:120px;-webkit-appearance:none;appearance:n
 .leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
 .hist{margin-top:8px;max-height:260px;overflow:auto}
 #day .meta{margin-bottom:6px}
+
+/* kompakt + karta Váhy ve 3 sloupcích */
+:root{color-scheme:dark}
+input[type=date]{-webkit-appearance:none;appearance:none;min-height:32px}
+.lnk{background:none;color:var(--acc);font-size:11px;font-weight:400;padding:0 0 0 5px;text-decoration:underline;text-underline-offset:2px}
+.xr.w{display:flex;gap:5px;align-items:center;padding:2px 0}
+.xr.w>:first-child{flex:1 1 0;min-width:0}
+.xr.w>:nth-child(2){flex:0 0 44px}
+.xr.w>:nth-child(3){flex:0 0 50px}
+.xr.w>:nth-child(4){flex:0 0 58px}
+.xr.w>:nth-child(5){flex:0 0 22px}
+.xr.h.w span{text-align:center}.xr.h.w span:first-child{text-align:left}
+@media(max-width:700px){
+  body{font-size:15px;line-height:1.3}
+  main{padding:8px 10px}
+  .top{padding:8px 12px}h1{font-size:18px}
+  h2{margin:10px 2px 5px}
+  .bar{margin:2px 0 8px;gap:6px}.bar input.title{font-size:18px}
+  .row{padding:2px 0 6px;gap:6px}
+  .pill{padding:5px 11px;font-size:13px}
+  .tabs{margin-bottom:2px}.tabs .pill{font-size:14px;padding:6px 18px}
+  .card{padding:9px 10px;margin-bottom:9px;border-radius:14px}
+  .card>header{gap:6px;margin-bottom:6px}
+  .chk span{width:24px;height:24px}.chk input:checked+span::after{line-height:20px}
+  input,select,textarea{padding:5px 8px;font-size:14px;border-radius:8px}
+  input.title{font-size:16px;padding:4px}
+  select{min-width:104px;padding:5px 10px}
+  .meta{margin-bottom:6px}
+  .meta .f{display:flex;align-items:center;gap:8px;margin:0}.meta .f small{margin:0;white-space:nowrap}
+  textarea{min-height:52px}.mono{min-height:84px;font-size:13px}
+  .f{margin-bottom:6px}.f small{font-size:11px;margin-bottom:2px}
+  .xr{grid-template-columns:minmax(0,1fr) 50px 38px 56px 22px;gap:5px;padding:3px 0}
+  .xr input{padding:4px 2px;font-size:14px}
+  .xn{font-size:13px;line-height:1.15}.xs{font-size:12px}.xp{font-size:13px}
+  .xr.w{padding:2px 0}
+  .acts{margin-top:8px;gap:6px}.acts .pill{font-size:12px;padding:5px 10px}
+  .strava{margin-top:8px;padding:6px 9px;font-size:13px}
+  .ai{margin-top:8px;padding:8px 10px;font-size:13px}
+  #day{padding:8px;width:98vw}#day .card{padding:9px 10px;margin-bottom:6px}
+  #day .pill.close{margin-top:4px}
+  .cell{padding:6px 8px;gap:8px}.cell .dt{min-width:42px}.dt b{font-size:16px}.dt span{font-size:11px}
+  .its{gap:5px}.it{padding:5px 8px}.it .nm{font-size:13px}.it .sm{font-size:11px}
+  dialog{padding:12px}
+  .ct{font-size:15px;margin-bottom:6px}
+}
