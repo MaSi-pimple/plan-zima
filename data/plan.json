@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155532177,
+  "rev": 1796155520423,
   "exercises": [
     {
       "id": "5925c1",
@@ -226,6 +226,217 @@
       "name": "Woodchop s gumou",
       "sets": 3,
       "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "5381ed",
+      "name": "Bench press",
+      "sets": 4,
+      "reps": "8",
+      "kg": 60,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "kg": 60,
+          "day": "tjivli"
+        },
+        {
+          "date": "2026-12-01",
+          "kg": 65,
+          "day": "ngllrr"
+        }
+      ]
+    },
+    {
+      "id": "063b89",
+      "name": "Tlaky s jednoručkami na šikmé lavici",
+      "sets": 3,
+      "reps": "10",
+      "kg": 25,
+      "history": []
+    },
+    {
+      "id": "a21686",
+      "name": "Tlaky nad hlavou",
+      "sets": 3,
+      "reps": "8",
+      "kg": 50,
+      "history": []
+    },
+    {
+      "id": "12d317",
+      "name": "Dipy / triceps na kladce",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": 15,
+      "history": []
+    },
+    {
+      "id": "c52003",
+      "name": "Dřepy",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "385865",
+      "name": "Rumunský mrtvý tah",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "0ac4a7",
+      "name": "Výpady",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "45ba50",
+      "name": "Lýtka",
+      "sets": 3,
+      "reps": "12-15",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "8b895f",
+      "name": "Mrtvý tah",
+      "sets": 3,
+      "reps": "6",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "cf2ffe",
+      "name": "Přítahy v předklonu",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "78d60a",
+      "name": "Stahování kladky",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "4ebf50",
+      "name": "Bicepsový zdvih",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bemje0",
+      "name": "Bench press",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "e3aayq",
+      "name": "Tlaky s jednoručkami na šikmé lavici",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "s0sxyu",
+      "name": "Tlaky nad hlavou",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "n1tmsw",
+      "name": "Dipy / triceps na kladce",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "q46gnx",
+      "name": "Dřepy",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "zzs84z",
+      "name": "Rumunský mrtvý tah",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "dumkzd",
+      "name": "Výpady",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "38yztg",
+      "name": "Lýtka",
+      "sets": 3,
+      "reps": "12-15",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bvb7s8",
+      "name": "Mrtvý tah",
+      "sets": 3,
+      "reps": "6",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "spkzem",
+      "name": "Přítahy v předklonu",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "bwkzlv",
+      "name": "Stahování kladky",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "hsh6uo",
+      "name": "Bicepsový zdvih",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "gv08yk",
+      "name": "Cvik",
+      "sets": 3,
+      "reps": "8",
       "kg": "",
       "history": []
     }
