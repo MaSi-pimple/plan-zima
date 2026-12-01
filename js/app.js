@@ -64,7 +64,7 @@ const rng = w => { const t = dates(w); return t.length ? `${fd(pd(t[0]))}–${fd
 const sum = d => d.type === 'gym'
   ? `${(d.exercises || []).length} cviků · ${(d.exercises || []).reduce((n, e) => n + (+exOf(e).sets || 0), 0)} sérií`
   : `${d.duration || '?'} min${d.target ? ' · ' + d.target : ''}`;
-const itemHTML = ({ d, i }) => `<button class="it ${d.type === 'gym' ? 'gym' : 'bike'} ${d.done ? 'done' : ''}" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span>${d.done ? '<i>✓</i>' : ''}</button>`;
+const itemHTML = ({ d, i }) => `<div class="it ${d.type === 'gym' ? 'gym' : 'bike'} ${d.done ? 'done' : ''}"><button class="ib" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span></button><label class="chk" aria-label="Splněno"><input type="checkbox" data-p="blocks.${cur.b}.weeks.${cur.w}.days.${i}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label></div>`;
 function renderCal() {
   const el = $('#cal'); if (!el || !W()) return;
   const all = W().days.map((d, i) => ({ d, i })), dated = all.filter(x => x.d.date), und = all.filter(x => !x.d.date);
@@ -73,7 +73,7 @@ function renderCal() {
     const t = dates(W()), a = pd(t[0]), z = pd(t[t.length - 1]), mon = add(a, -dow(a)), n = Math.floor((z - mon) / 864e5 / 7 + 1) * 7;
     for (let k = 0; k < n; k++) {
       const dt = add(mon, k), s = fi(dt), it = dated.filter(x => x.d.date === s);
-      h += `<div class="cell ${it.length ? '' : 'empty'} ${s === TODAY ? 'today' : ''}"><div class="dt"><b>${dt.getDate()}</b><span>${DOW[k % 7]} ${dt.getMonth() + 1}.</span></div>
+      h += `<div class="cell ${it.length ? '' : 'empty'} ${s === TODAY ? 'today' : ''}"><div class="dt"><b>${String(dt.getDate()).padStart(2, '0')}-${String(dt.getMonth() + 1).padStart(2, '0')}</b><span>${DOW[k % 7]}</span></div>
         <div class="its">${it.map(itemHTML).join('')}</div><button class="addh" data-a="addDayOn" data-date="${s}" aria-label="Přidat den">+</button></div>`;
     }
   }
@@ -161,7 +161,7 @@ function dayHTML(d, i) {
     <label class="chk"><input type="checkbox" data-p="${P}.done" data-t="check" ${d.done ? 'checked' : ''}><span></span></label>
     ${inp(P + '.name', 'Název dne', 'text', 'title')}
     <select data-p="${P}.type" data-t="select"><option value="gym" ${gym ? 'selected' : ''}>Posilovna</option><option value="bike" ${gym ? '' : 'selected'}>Trenažér</option></select>
-    <button class="x" data-a="delDay" data-i="${i}">✕</button></header>
+    <button class="xc" data-a="closeDay" aria-label="Zavřít">✕</button></header>
     <div class="meta">${fld(P + '.date', 'Datum', 'date')}</div>
     ${body}
     ${s ? `<div class="strava"><b>${esc(s.name)}</b> (${esc(s.type)})<br>${(s.distance / 1000).toFixed(1)} km · ${Math.round(s.moving_time / 60)} min${s.average_watts ? ' · ' + Math.round(s.average_watts) + ' W' : ''}${s.average_heartrate ? ' · ' + Math.round(s.average_heartrate) + ' bpm' : ''}</div>` : ''}
@@ -206,7 +206,7 @@ document.addEventListener('click', e => {
       B().weeks.splice(cur.w + 1, 0, c); cur.w++; },
     delWeek: () => { if (confirm('Smazat týden?')) { B().weeks.splice(cur.w, 1); cur.w = 0; } },
     addDay: () => { const l = dates(W()).pop(); W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: l ? fi(add(pd(l), 1)) : '', done: false, exercises: [] }); },
-    delDay: () => { if (confirm('Smazat den?')) { W().days.splice(i, 1); open = null; $('#day').close(); } },
+    delDay: () => { if (open != null && confirm('Smazat den?')) { W().days.splice(open, 1); open = null; $('#day').close(); } },
     addEx: () => { modal('<h3>Přidat cvik</h3>' + S.exercises.map(c => `<button class="li" data-a="addExPick" data-d="${i}" data-ex="${esc(c.id)}"><span>${esc(c.name)}</span><span>${esc(c.sets)}×${esc(c.reps)} · ${c.kg === '' ? '–' : c.kg + ' kg'}</span></button>`).join('') + `<button class="li" data-a="addExNew" data-d="${i}"><span>+ Nový cvik…</span></button>`); return 'skip'; },
     addExPick: () => { (D(+b.dataset.d).exercises ||= []).push({ ex: b.dataset.ex, real: '' }); $('#dlg').close(); },
     addExNew: () => { const n = prompt('Název cviku'); if (!n) return 'skip'; const c = { id: uid(), name: n.trim(), sets: 3, reps: '8', kg: '', history: [] }; S.exercises.push(c); (D(+b.dataset.d).exercises ||= []).push({ ex: c.id, real: '' }); $('#dlg').close(); },
@@ -243,13 +243,17 @@ async function token() {
   if (c.st.expires_at * 1000 < Date.now() + 60000) { setCfg({ st: await post('/refresh', { refresh_token: c.st.refresh_token }) }); c = cfg(); }
   return c.st.access_token;
 }
-async function pickStrava(d) {
+async function pickStrava(di) {
   try {
-    const r = await fetch(cfg().proxy + '/api/athlete/activities?per_page=20', { headers: { Authorization: 'Bearer ' + await token() } });
-    if (!r.ok) throw await r.text();
-    const list = await r.json();
-    modal('<h3>Poslední aktivity</h3>' + list.map(a => `<button class="li" data-a="pick" data-d="${d}" data-act="${encodeURIComponent(JSON.stringify({ id: a.id, name: a.name, type: a.sport_type || a.type, distance: a.distance, moving_time: a.moving_time, average_watts: a.average_watts, average_heartrate: a.average_heartrate, total_elevation_gain: a.total_elevation_gain, start_date: a.start_date }))}">
-      <span><b>${esc(a.name)}</b><br><small>${new Date(a.start_date).toLocaleDateString('cs')} · ${esc(a.sport_type || a.type)}</small></span>
+    const day = D(di), H = { headers: { Authorization: 'Bearer ' + await token() } }, base = cfg().proxy.trim().replace(/\/+$/, '') + '/api/athlete/activities';
+    const q = u => fetch(base + u, H).then(async r => { if (!r.ok) throw await r.text(); return r.json(); });
+    const t = day.date ? pd(day.date) : null;
+    const [rec, win] = await Promise.all([q('?per_page=20'), t ? q(`?per_page=30&after=${Math.floor(add(t, -1) / 1000)}&before=${Math.floor(add(t, 2) / 1000)}`) : []]);
+    const BIKE = /Ride|Velo|Bike/i, GYM = /Weight|Workout|Crossfit|Strength/i;
+    const sc = a => day.date && (a.start_date_local || a.start_date || '').slice(0, 10) === day.date ? 2 + ((day.type === 'gym' ? GYM : BIKE).test(a.sport_type || a.type || '') ? 1 : 0) : 0;
+    const list = [...new Map([...win, ...rec].map(a => [a.id, a])).values()].sort((x, y) => sc(y) - sc(x) || new Date(y.start_date) - new Date(x.start_date)).slice(0, 25);
+    modal(`<h3>Přiřadit aktivitu</h3>${day.date ? `<p class="mut">Trénink: ${fdy(day.date)}</p>` : ''}` + list.map((a, k) => `<button class="li ${k === 0 && sc(a) ? 'sug' : ''}" data-a="pick" data-d="${di}" data-act="${encodeURIComponent(JSON.stringify({ id: a.id, name: a.name, type: a.sport_type || a.type, distance: a.distance, moving_time: a.moving_time, average_watts: a.average_watts, average_heartrate: a.average_heartrate, total_elevation_gain: a.total_elevation_gain, start_date: a.start_date }))}">
+      <span>${k === 0 && sc(a) ? '<small class="tag">Návrh</small>' : ''}<b>${esc(a.name)}</b><br><small>${new Date(a.start_date).toLocaleDateString('cs')} · ${esc(a.sport_type || a.type)}</small></span>
       <span>${Math.round(a.moving_time / 60)} min${a.average_watts ? ' · ' + Math.round(a.average_watts) + ' W' : ''}</span></button>`).join(''));
   } catch (e) { toast('Strava: ' + e); }
 }
