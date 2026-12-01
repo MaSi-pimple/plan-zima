@@ -1038,7 +1038,7 @@
       ]
     }
   ],
-  "rev": 1796157117233,
+  "rev": 1796157122234,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1149,7 +1149,7 @@
       "name": "Pallof press",
       "sets": 3,
       "reps": "10 / strana",
-      "kg": "",
+      "kg": "-",
       "history": []
     },
     {
@@ -1157,7 +1157,7 @@
       "name": "Hollow body hold",
       "sets": 3,
       "reps": "20–30 s",
-      "kg": "",
+      "kg": "-",
       "history": []
     },
     {
@@ -1165,7 +1165,7 @@
       "name": "Woodchop na kladce",
       "sets": 3,
       "reps": "10 / strana",
-      "kg": "",
+      "kg": "-",
       "history": []
     }
   ]
