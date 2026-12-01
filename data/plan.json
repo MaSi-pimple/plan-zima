@@ -51,6 +51,53 @@
               "exercises": []
             }
           ]
+        },
+        {
+          "id": "qo7v5p",
+          "name": "Týden 1 (kopie)",
+          "note": "",
+          "days": [
+            {
+              "id": "e214vl",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-11-02",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "eo8qqs",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-11-03",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "29cjtp",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-11-04",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "oa0vc2",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            },
+            {
+              "id": "6pru71",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "",
+              "done": false,
+              "exercises": []
+            }
+          ]
         }
       ]
     },
@@ -68,7 +115,7 @@
       ]
     }
   ],
-  "rev": 1796156112190,
+  "rev": 1796156239710,
   "exercises": [
     {
       "id": "pxyuwc",
