@@ -15,7 +15,7 @@
               "name": "Nový den",
               "type": "gym",
               "date": "2026-11-02",
-              "done": true,
+              "done": false,
               "exercises": []
             },
             {
@@ -68,7 +68,7 @@
       ]
     }
   ],
-  "rev": 1796156042181,
+  "rev": 1796156047194,
   "exercises": [
     {
       "id": "pxyuwc",
