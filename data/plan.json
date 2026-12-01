@@ -72,7 +72,8 @@
                 },
                 {
                   "ex": "5381ed",
-                  "real": ""
+                  "real": 60,
+                  "plan": 55
                 }
               ]
             },
@@ -97,15 +98,21 @@
       ]
     }
   ],
-  "rev": 1796154813023,
+  "rev": 1796154823032,
   "exercises": [
     {
       "id": "5381ed",
       "name": "Bench press",
       "sets": 4,
       "reps": "8",
-      "kg": 55,
-      "history": []
+      "kg": 60,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "kg": 60,
+          "day": "tjivli"
+        }
+      ]
     },
     {
       "id": "063b89",
