@@ -28,7 +28,7 @@ async function load() {
     setCfg({ st: await post('/token', { code }) });
     history.replaceState({}, '', location.pathname); toast('Strava připojena');
   } catch (e) { toast('Strava: ' + e); }
-  render();
+  migrate(); render();
 }
 
 /* ---------- vykreslení ---------- */
@@ -61,7 +61,7 @@ let open = null;
 const dates = w => w.days.map(d => d.date).filter(Boolean).sort();
 const rng = w => { const t = dates(w); return t.length ? `${fd(pd(t[0]))}–${fd(pd(t[t.length - 1]))}` : ''; };
 const sum = d => d.type === 'gym'
-  ? `${(d.exercises || []).length} cviků · ${(d.exercises || []).reduce((n, e) => n + (+e.sets || 0), 0)} sérií`
+  ? `${(d.exercises || []).length} cviků · ${(d.exercises || []).reduce((n, e) => n + (+exOf(e).sets || 0), 0)} sérií`
   : `${d.duration || '?'} min${d.target ? ' · ' + d.target : ''}`;
 const itemHTML = ({ d, i }) => `<button class="it ${d.type === 'gym' ? 'gym' : 'bike'} ${d.done ? 'done' : ''}" data-a="openDay" data-i="${i}"><span class="nm">${esc(d.name || 'Den')}</span><span class="sm">${sum(d)}</span>${d.done ? '<i>✓</i>' : ''}</button>`;
 function renderCal() {
@@ -84,15 +84,73 @@ function renderDay() {
   if (open == null || !W() || !D(open)) { open = null; if (dlg.open) dlg.close(); return; }
   $('#dayBody').innerHTML = dayHTML(D(open), open);
 }
-function render() { renderApp(); renderCal(); renderDay(); }
+let view = 'plan', chartSel = '';
+const tabs = () => `<div class="row tabs">${[['plan', 'Plán'], ['w', 'Váhy']].map(([v, l]) => `<button class="pill ${view === v ? 'on' : ''}" data-a="view" data-v="${v}">${l}</button>`).join('')}</div>`;
+function render() {
+  if (view === 'w') { $('#app').innerHTML = tabs() + weightsHTML(); renderChart(); return; }
+  renderApp(); $('#app').insertAdjacentHTML('afterbegin', tabs()); renderCal(); renderDay();
+}
+
+/* ---------- katalog cviků (karta Váhy) ---------- */
+const exOf = e => S.exercises.find(c => c.id === e.ex) || { id: '', name: '?', sets: '', reps: '', kg: '' };
+const fdy = s => { const d = pd(s); return `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}`; };
+function migrate() {
+  S.exercises ||= [];
+  S.blocks.forEach(b => b.weeks.forEach(w => w.days.forEach(d => (d.exercises || []).forEach(e => {
+    if (e.ex) return;
+    const n = (e.name || 'Cvik').trim();
+    let c = S.exercises.find(x => x.name.trim().toLowerCase() === n.toLowerCase());
+    if (!c) S.exercises.push(c = { id: uid(), name: n, sets: +e.sets || 3, reps: String(e.reps || ''), kg: e.plan === '' || e.plan == null ? '' : +e.plan, history: [] });
+    const real = e.real, plan = e.plan;
+    e.ex = c.id; delete e.name; delete e.sets; delete e.reps; delete e.plan;
+    if (real !== '' && real != null) { e.plan = plan === '' || plan == null ? '–' : +plan; c.history.push({ date: d.date || TODAY, kg: +real, day: d.id }); c.kg = +real; }
+  }))));
+}
+function freeze(day) { (day.exercises || []).forEach(e => { if (e.plan == null) { const c = exOf(e); e.plan = c.kg === '' ? '–' : c.kg; } }); save(); }
+function onReal(day, j, val) {
+  const e = day.exercises[j], c = exOf(e), v = val === '' ? '' : +val, h = c.history ||= [];
+  const old = e.real;
+  c.history = h.filter(x => x.day !== day.id);
+  if (v === '') { if (e.plan != null && old !== '' && c.kg === +old && e.plan !== '–') c.kg = e.plan; delete e.plan; e.real = ''; save(); return; }
+  if (e.plan == null) e.plan = c.kg === '' ? '–' : c.kg;
+  const dt = day.date || TODAY, last = c.history.reduce((m, x) => x.date > m ? x.date : m, '');
+  c.history.push({ date: dt, kg: v, day: day.id });
+  if (dt >= last) c.kg = v;
+  e.real = v; save();
+}
+const weightsHTML = () => `<div class="card"><h3 class="ct">Cviky a plánované váhy</h3>
+  <div class="xr h w"><span>Cvik</span><span>Série</span><span>Opak.</span><span>Plán kg</span><span></span></div>
+  ${S.exercises.map((c, k) => { const P = `exercises.${k}`; return `<div class="xr w">${inp(P + '.name', 'Cvik')}${inp(P + '.sets', '', 'number')}${inp(P + '.reps')}${inp(P + '.kg', '', 'number')}<button class="x" data-a="delCat" data-k="${k}">✕</button></div>`; }).join('')}
+  <div class="acts"><button class="pill add" data-a="addCat">+ Cvik</button></div></div>
+  <div class="card"><div class="bar"><h3 class="ct">Vývoj vah</h3><select id="chartSel"><option value="">Všechny cviky</option>${S.exercises.map(c => `<option value="${esc(c.id)}" ${c.id === chartSel ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
+  <div id="chart"></div><div id="hist" class="hist"></div></div>`;
+const COL = ['#0a84ff', '#ff9f0a', '#32d74b', '#bf5af2', '#ff453a', '#64d2ff', '#ffd60a', '#ff6482'];
+function renderChart() {
+  const el = $('#chart'); if (!el) return;
+  const ex = S.exercises.filter(c => (!chartSel || c.id === chartSel) && (c.history || []).length);
+  if (!ex.length) { el.innerHTML = '<p class="mut">Zatím žádné zapsané váhy. Vyplň „Skut. kg“ u cviku v tréninku.</p>'; $('#hist').innerHTML = ''; return; }
+  const all = ex.flatMap(c => c.history.map(h => ({ t: pd(h.date).getTime(), kg: h.kg })));
+  let t0 = Math.min(...all.map(p => p.t)), t1 = Math.max(...all.map(p => p.t)); if (t0 === t1) { t0 -= 3 * 864e5; t1 += 3 * 864e5; }
+  let k0 = Math.min(...all.map(p => p.kg)), k1 = Math.max(...all.map(p => p.kg)); const pad = Math.max(2.5, (k1 - k0) * .15);
+  k0 = Math.floor((k0 - pad) / 2.5) * 2.5; k1 = Math.ceil((k1 + pad) / 2.5) * 2.5;
+  const Wd = 600, Ht = 240, L = 42, R = 14, T = 12, B = 28, x = t => L + (t - t0) / (t1 - t0) * (Wd - L - R), y = k => Ht - B - (k - k0) / (k1 - k0) * (Ht - T - B);
+  let s = `<svg viewBox="0 0 ${Wd} ${Ht}" class="chart" role="img" aria-label="Vývoj vah">`;
+  for (let i = 0; i <= 4; i++) { const k = k0 + (k1 - k0) * i / 4; s += `<line x1="${L}" x2="${Wd - R}" y1="${y(k)}" y2="${y(k)}" class="gl"/><text x="${L - 6}" y="${y(k) + 4}" class="ax" text-anchor="end">${+k.toFixed(1)}</text>`; }
+  for (let i = 0; i <= 3; i++) { const t = t0 + (t1 - t0) * i / 3; s += `<text x="${x(t)}" y="${Ht - 8}" class="ax" text-anchor="${i == 0 ? 'start' : i == 3 ? 'end' : 'middle'}">${fd(new Date(t))}</text>`; }
+  ex.forEach(c => {
+    const col = COL[S.exercises.indexOf(c) % COL.length], h = [...c.history].sort((a, b) => a.date.localeCompare(b.date));
+    s += `<polyline fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" points="${h.map(p => x(pd(p.date).getTime()) + ',' + y(p.kg)).join(' ')}"/>`
+      + h.map(p => `<circle cx="${x(pd(p.date).getTime())}" cy="${y(p.kg)}" r="4" fill="${col}"><title>${esc(c.name)}: ${p.kg} kg (${fdy(p.date)})</title></circle>`).join('');
+  });
+  el.innerHTML = s + '</svg>' + (chartSel ? '' : `<div class="leg">${ex.map(c => `<span><i style="background:${COL[S.exercises.indexOf(c) % COL.length]}"></i>${esc(c.name)}</span>`).join('')}</div>`);
+  $('#hist').innerHTML = ex.flatMap(c => c.history.map(h => ({ c, ...h }))).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30)
+    .map(r => `<div class="li"><span>${fdy(r.date)}${chartSel ? '' : ' · ' + esc(r.c.name)}</span><b>${r.kg} kg</b></div>`).join('');
+}
 
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
   const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', s = d.strava;
-  const body = gym ? `${(d.exercises || []).map((e, j) => { const Q = `${P}.exercises.${j}`; return `<div class="exb">
-      <div class="exn">${inp(Q + '.name', 'Název cviku', 'text', 'title')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>
-      <div class="ex">${fld(Q + '.sets', 'Série', 'number')}${fld(Q + '.reps', 'Opak.', 'text')}${fld(Q + '.plan', 'Plán kg', 'number')}${fld(Q + '.real', 'Skut. kg', 'number', 'real')}</div>
-      <button class="mini" data-a="hist" data-i="${i}" data-j="${j}">Historie vah</button></div>`; }).join('')}
+  const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán kg</span><span>Skut. kg</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), pk = e.plan != null ? e.plan : c.kg; return `<div class="xr"><button class="xn" data-a="hist" data-ex="${esc(c.id)}">${esc(c.name)}</button><span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>${inp(`${P}.exercises.${j}.real`, 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
     : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku">${esc(d.text)}</textarea>
     <div class="meta">${inp(P + '.duration', 'Délka (min)', 'number')}${inp(P + '.target', 'Cíl (W / % FTP)')}</div>
@@ -113,9 +171,13 @@ function dayHTML(d, i) {
 
 /* ---------- události ---------- */
 document.addEventListener('change', e => {
-  const el = e.target, p = el.dataset.p; if (!p) return;
-  const t = el.dataset.t;
+  const el = e.target;
+  if (el.id === 'chartSel') { chartSel = el.value; renderChart(); return; }
+  const p = el.dataset.p; if (!p) return;
+  const t = el.dataset.t, m = p.match(/^(.*days\.\d+)\.exercises\.(\d+)\.real$/);
+  if (m) { onReal(get(m[1]), +m[2], el.value); renderCal(); return; }
   set(p, t === 'check' ? el.checked : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
+  if (t === 'check' && el.checked) freeze(get(p.replace(/\.done$/, '')));
   if (el.closest('#day')) { renderCal(); if (t === 'check' || t === 'select' || /\.date$/.test(p)) renderDay(); }
   else if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
 });
@@ -124,26 +186,31 @@ document.addEventListener('click', e => {
   const a = b.dataset.a, i = +b.dataset.i, j = +b.dataset.j;
   const A = {
     close: () => $('#dlg').close(),
+    view: () => { view = b.dataset.v; render(); return 'skip'; },
+    addCat: () => { S.exercises.push({ id: uid(), name: 'Nový cvik', sets: 3, reps: '8', kg: '', history: [] }); },
+    delCat: () => { const c = S.exercises[+b.dataset.k], used = S.blocks.some(x => x.weeks.some(w => w.days.some(d => (d.exercises || []).some(e => e.ex === c.id)))); if (used) { toast('Cvik je použitý v plánu'); return 'skip'; } if (confirm('Smazat cvik včetně historie?')) S.exercises.splice(+b.dataset.k, 1); },
     openDay: () => { open = i; renderDay(); $('#day').showModal(); return 'skip'; },
     closeDay: () => { open = null; $('#day').close(); return 'skip'; },
     addDayOn: () => { W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: b.dataset.date, done: false, exercises: [] }); open = W().days.length - 1; save(); renderCal(); renderDay(); $('#day').showModal(); return 'skip'; },
     copy: () => { navigator.clipboard.writeText(D(i).icu || '').then(() => toast('Zkopírováno')); return 'skip'; },
-    importJson: () => { try { const j = JSON.parse($('#imp').value); if (!Array.isArray(j.blocks)) throw 'chybí blocks'; S = j; save(); $('#dlg').close(); toast('Plán importován'); } catch (e) { toast('JSON: ' + e); return 'skip'; } },
+    importJson: () => { try { const j = JSON.parse($('#imp').value); if (!Array.isArray(j.blocks)) throw 'chybí blocks'; S = j; migrate(); save(); $('#dlg').close(); toast('Plán importován'); } catch (e) { toast('JSON: ' + e); return 'skip'; } },
     selB: () => { cur = { b: i, w: 0 }; render(); },
     selW: () => { cur.w = i; render(); },
     addBlock: () => { S.blocks.push({ id: uid(), name: 'Nový blok', goal: '', weeks: [{ id: uid(), name: 'Týden 1', note: '', days: [] }] }); cur = { b: S.blocks.length - 1, w: 0 }; },
     delBlock: () => { if (confirm('Smazat celý blok?')) { S.blocks.splice(cur.b, 1); cur = { b: 0, w: 0 }; } },
     addWeek: () => { B().weeks.push({ id: uid(), name: 'Týden ' + (B().weeks.length + 1), note: '', days: [] }); cur.w = B().weeks.length - 1; },
     dupWeek: () => { const c = JSON.parse(JSON.stringify(W())); c.id = uid(); c.name += ' (kopie)';
-      c.days.forEach(d => { d.id = uid(); d.done = false; delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => x.real = ''); });
+      c.days.forEach(d => { d.id = uid(); d.done = false; delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => { x.real = ''; delete x.plan; }); });
       B().weeks.splice(cur.w + 1, 0, c); cur.w++; },
     delWeek: () => { if (confirm('Smazat týden?')) { B().weeks.splice(cur.w, 1); cur.w = 0; } },
     addDay: () => { const l = dates(W()).pop(); W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: l ? fi(add(pd(l), 1)) : '', done: false, exercises: [] }); },
     delDay: () => { if (confirm('Smazat den?')) { W().days.splice(i, 1); open = null; $('#day').close(); } },
-    addEx: () => (D(i).exercises ||= []).push({ name: '', sets: 3, reps: '8', plan: '', real: '' }),
+    addEx: () => { modal('<h3>Přidat cvik</h3>' + S.exercises.map(c => `<button class="li" data-a="addExPick" data-d="${i}" data-ex="${esc(c.id)}"><span>${esc(c.name)}</span><span>${esc(c.sets)}×${esc(c.reps)} · ${c.kg === '' ? '–' : c.kg + ' kg'}</span></button>`).join('') + `<button class="li" data-a="addExNew" data-d="${i}"><span>+ Nový cvik…</span></button>`); return 'skip'; },
+    addExPick: () => { (D(+b.dataset.d).exercises ||= []).push({ ex: b.dataset.ex, real: '' }); $('#dlg').close(); },
+    addExNew: () => { const n = prompt('Název cviku'); if (!n) return 'skip'; const c = { id: uid(), name: n.trim(), sets: 3, reps: '8', kg: '', history: [] }; S.exercises.push(c); (D(+b.dataset.d).exercises ||= []).push({ ex: c.id, real: '' }); $('#dlg').close(); },
     delEx: () => D(i).exercises.splice(j, 1),
     unlink: () => { delete D(i).strava; },
-    hist: () => { history_(D(i).exercises[j].name); return 'skip'; },
+    hist: () => { history_(b.dataset.ex); return 'skip'; },
     strava: () => { pickStrava(i); return 'skip'; },
     settings: () => { settings(); return 'skip'; },
     ghSave: () => { ghSave(); return 'skip'; },
@@ -157,15 +224,11 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- historie vah ---------- */
-function history_(name) {
-  const rows = [];
-  S.blocks.forEach(b => b.weeks.forEach(w => w.days.forEach(d => (d.exercises || []).forEach(e => {
-    if (e.name.trim().toLowerCase() === name.trim().toLowerCase() && e.real !== '') rows.push({ lbl: `${b.name} · ${w.name}`, date: d.date, real: e.real, plan: e.plan, sets: e.sets, reps: e.reps });
-  }))));
-  modal(`<h3>${esc(name)}</h3>` + (rows.length ? rows.map((r, k) => {
-    const dl = k ? r.real - rows[k - 1].real : 0;
-    return `<div class="li"><span>${esc(r.lbl)}<br><small>${esc(r.date || '')} ${r.sets}×${esc(r.reps)}</small></span><span><b>${r.real} kg</b> ${dl ? `<span class="${dl > 0 ? 'up' : 'down'}">${dl > 0 ? '+' : ''}${dl}</span>` : ''}</span></div>`;
-  }).join('') : '<p>Zatím žádné zapsané váhy. Vyplň „Skut. kg“ u cviku.</p>'));
+function history_(id) {
+  const c = S.exercises.find(x => x.id === id); if (!c) return;
+  const h = [...(c.history || [])].sort((a, b) => a.date.localeCompare(b.date));
+  modal(`<h3>${esc(c.name)}</h3>` + (h.length ? h.map((r, k) => { const dl = k ? +(r.kg - h[k - 1].kg).toFixed(2) : 0;
+    return `<div class="li"><span>${fdy(r.date)}</span><span><b>${r.kg} kg</b> ${dl ? `<span class="${dl > 0 ? 'up' : 'down'}">${dl > 0 ? '+' : ''}${dl}</span>` : ''}</span></div>`; }).join('') : '<p>Zatím žádné zapsané váhy.</p>'));
 }
 
 /* ---------- Strava ---------- */
