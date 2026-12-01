@@ -137,9 +137,22 @@
           ]
         }
       ]
+    },
+    {
+      "id": "8zwtpk",
+      "name": "Nový blok",
+      "goal": "",
+      "weeks": [
+        {
+          "id": "wkj61p",
+          "name": "Týden 1",
+          "note": "",
+          "days": []
+        }
+      ]
     }
   ],
-  "rev": 1796154888020,
+  "rev": 1796154989105,
   "exercises": [
     {
       "id": "5381ed",
