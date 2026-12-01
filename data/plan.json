@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155932193,
+  "rev": 1796155952179,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -186,7 +186,7 @@
       "name": "Leg curl (hamstring)",
       "sets": 3,
       "reps": "12",
-      "kg": "",
+      "kg": 20,
       "history": []
     },
     {
@@ -194,7 +194,7 @@
       "name": "Lýtka",
       "sets": 3,
       "reps": "12",
-      "kg": "",
+      "kg": 30,
       "history": []
     },
     {
