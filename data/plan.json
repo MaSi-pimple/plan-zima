@@ -1080,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157516868,
+  "rev": 1796157521875,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1217,7 +1217,7 @@
       "reps": "8",
       "kg": "",
       "history": [],
-      "mode": "time",
+      "mode": "reps",
       "min": 5
     }
   ]
