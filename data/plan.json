@@ -82,7 +82,7 @@
               "name": "Nový den",
               "type": "gym",
               "date": "2026-12-01",
-              "done": true,
+              "done": false,
               "exercises": [],
               "strava": {
                 "id": 21139831203,
@@ -162,7 +162,7 @@
       ]
     }
   ],
-  "rev": 1796155500417,
+  "rev": 1796155505416,
   "exercises": [
     {
       "id": "5381ed",
