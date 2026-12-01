@@ -107,80 +107,8 @@
       ]
     }
   ],
-  "rev": 1796155547188,
+  "rev": 1796155552287,
   "exercises": [
-    {
-      "id": "be3633",
-      "name": "Shyby",
-      "sets": 3,
-      "reps": "6",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "004cbf",
-      "name": "Dipy",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "072986",
-      "name": "Veslování na stroji",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "d4c2af",
-      "name": "Face pulls",
-      "sets": 3,
-      "reps": "15",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "57029e",
-      "name": "Boční zdvihy",
-      "sets": 3,
-      "reps": "12",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "5b3dad",
-      "name": "Dead bug",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "38582a",
-      "name": "Pallof press",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "df9178",
-      "name": "Hollow body hold",
-      "sets": 3,
-      "reps": "30 s",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "db9791",
-      "name": "Dřep s osou",
-      "sets": 4,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
     {
       "id": "8d0ec0",
       "name": "Rumunský mrtvý tah",
