@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155612182,
+  "rev": 1796155617183,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -159,6 +159,14 @@
     },
     {
       "id": "fiup97",
+      "name": "Nový cvik",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "jo1ial",
       "name": "Nový cvik",
       "sets": 3,
       "reps": "8",
