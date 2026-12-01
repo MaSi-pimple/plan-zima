@@ -82,8 +82,18 @@
               "name": "Nový den",
               "type": "gym",
               "date": "2026-12-01",
-              "done": false,
-              "exercises": []
+              "done": true,
+              "exercises": [],
+              "strava": {
+                "id": 21139831203,
+                "name": "Ranní posilování",
+                "type": "WeightTraining",
+                "distance": 0,
+                "moving_time": 3744,
+                "average_heartrate": 117.7,
+                "total_elevation_gain": 0,
+                "start_date": "2026-11-27T06:10:23Z"
+              }
             },
             {
               "id": "q2rswq",
@@ -152,7 +162,7 @@
       ]
     }
   ],
-  "rev": 1796155003017,
+  "rev": 1796155008019,
   "exercises": [
     {
       "id": "5381ed",
