@@ -107,7 +107,7 @@
       ]
     }
   ],
-  "rev": 1796155882188,
+  "rev": 1796155892180,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -209,7 +209,7 @@
       "id": "tjtys6",
       "name": "Boční plank",
       "sets": 3,
-      "reps": "8",
+      "reps": "30s",
       "kg": "",
       "history": []
     },
