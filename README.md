@@ -33,13 +33,21 @@ Token výměna vyžaduje `client_secret`, který nesmí být ve statickém webu.
 3. V ⚙ vyplň URL workeru a Client ID, klikni **Připojit Stravu**.
 4. U dne klikni **Přiřadit ze Stravy**, vyber aktivitu. Den se označí jako splněný.
 
-## Claude
+## Claude (v chatu)
 
-V ⚙ vlož Anthropic API klíč. Tlačítko **Vyhodnotit s Claudem** u dne pošle plán + skutečná data
-(váhy, aktivitu ze Stravy) a uloží stručné zhodnocení do dne.
-Klíč zůstává jen v tvém prohlížeči a volá se přímo `api.anthropic.com`, takže web nikomu cizímu nesdílej.
+Claude není v aplikaci, žádný API klíč se nezadává. Plán a váhy přečte z `data/plan.json` v repu
+(nejdřív klikni na **Uložit do GitHubu**) a v chatu je vyhodnotí. Nový plán z chatu se do aplikace
+dostane vložením JSONu v ⚙ → *Importovat*, nebo zápisem `data/plan.json` do repa; aplikace si při otevření
+sama načte novější verzi (podle pole `rev`).
 
 ## Historie vah
 
 Do sloupce *Skut. kg* zapisuj skutečné váhy. Tlačítko **Historie** u cviku ukáže všechny zápisy
 napříč bloky a týdny včetně změny oproti předchozímu zápisu.
+
+## Datový model (`data/plan.json`)
+
+- `exercises[]`: katalog cviků `{id, name, sets, reps, kg, history[{date, kg, day}]}`. Sérii, opakování a plánovanou váhu upravuješ jen na kartě **Váhy**.
+- Dny v posilovně odkazují na cvik přes `exercises[]: {ex: <id>, real: <skutečné kg>, plan: <zmrazené plán kg>}`.
+- Zapsání *Skut. kg* v dni přidá záznam do `history` a nastaví aktuální váhu cviku; plán dne se při zápisu (nebo označení dne jako splněného) zmrazí.
+- `rev` se mění při každém uložení; aplikace si podle něj načte novější plán z repa.
