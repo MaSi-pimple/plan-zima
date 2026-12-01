@@ -17,31 +17,19 @@
               "done": false,
               "exercises": [
                 {
-                  "name": "Bench press",
-                  "sets": 4,
-                  "reps": "8",
-                  "plan": "",
+                  "ex": "5381ed",
                   "real": ""
                 },
                 {
-                  "name": "Tlaky s jednoručkami na šikmé lavici",
-                  "sets": 3,
-                  "reps": "10",
-                  "plan": "",
+                  "ex": "063b89",
                   "real": ""
                 },
                 {
-                  "name": "Tlaky nad hlavou",
-                  "sets": 3,
-                  "reps": "8",
-                  "plan": "",
+                  "ex": "a21686",
                   "real": ""
                 },
                 {
-                  "name": "Dipy / triceps na kladce",
-                  "sets": 3,
-                  "reps": "10-12",
-                  "plan": "",
+                  "ex": "12d317",
                   "real": ""
                 }
               ]
@@ -54,31 +42,19 @@
               "done": false,
               "exercises": [
                 {
-                  "name": "Dřepy",
-                  "sets": 4,
-                  "reps": "8",
-                  "plan": "",
+                  "ex": "c52003",
                   "real": ""
                 },
                 {
-                  "name": "Rumunský mrtvý tah",
-                  "sets": 3,
-                  "reps": "8",
-                  "plan": "",
+                  "ex": "385865",
                   "real": ""
                 },
                 {
-                  "name": "Výpady",
-                  "sets": 3,
-                  "reps": "10",
-                  "plan": "",
+                  "ex": "0ac4a7",
                   "real": ""
                 },
                 {
-                  "name": "Lýtka",
-                  "sets": 3,
-                  "reps": "12-15",
-                  "plan": "",
+                  "ex": "45ba50",
                   "real": ""
                 }
               ]
@@ -91,31 +67,19 @@
               "done": false,
               "exercises": [
                 {
-                  "name": "Mrtvý tah",
-                  "sets": 3,
-                  "reps": "6",
-                  "plan": "",
+                  "ex": "8b895f",
                   "real": ""
                 },
                 {
-                  "name": "Přítahy v předklonu",
-                  "sets": 4,
-                  "reps": "8",
-                  "plan": "",
+                  "ex": "cf2ffe",
                   "real": ""
                 },
                 {
-                  "name": "Stahování kladky",
-                  "sets": 3,
-                  "reps": "10",
-                  "plan": "",
+                  "ex": "78d60a",
                   "real": ""
                 },
                 {
-                  "name": "Bicepsový zdvih",
-                  "sets": 3,
-                  "reps": "10-12",
-                  "plan": "",
+                  "ex": "4ebf50",
                   "real": ""
                 }
               ]
@@ -125,5 +89,103 @@
       ]
     }
   ],
-  "rev": 1796064439786
+  "rev": 1796064937552,
+  "exercises": [
+    {
+      "id": "5381ed",
+      "name": "Bench press",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "063b89",
+      "name": "Tlaky s jednoručkami na šikmé lavici",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "a21686",
+      "name": "Tlaky nad hlavou",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "12d317",
+      "name": "Dipy / triceps na kladce",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "c52003",
+      "name": "Dřepy",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "385865",
+      "name": "Rumunský mrtvý tah",
+      "sets": 3,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "0ac4a7",
+      "name": "Výpady",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "45ba50",
+      "name": "Lýtka",
+      "sets": 3,
+      "reps": "12-15",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "8b895f",
+      "name": "Mrtvý tah",
+      "sets": 3,
+      "reps": "6",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "cf2ffe",
+      "name": "Přítahy v předklonu",
+      "sets": 4,
+      "reps": "8",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "78d60a",
+      "name": "Stahování kladky",
+      "sets": 3,
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "4ebf50",
+      "name": "Bicepsový zdvih",
+      "sets": 3,
+      "reps": "10-12",
+      "kg": "",
+      "history": []
+    }
+  ]
 }
