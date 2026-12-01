@@ -79,13 +79,21 @@
               "date": "2026-12-01",
               "done": false,
               "exercises": []
+            },
+            {
+              "id": "q2rswq",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-08",
+              "done": false,
+              "exercises": []
             }
           ]
         }
       ]
     }
   ],
-  "rev": 1796154803728,
+  "rev": 1796154808027,
   "exercises": [
     {
       "id": "5381ed",
