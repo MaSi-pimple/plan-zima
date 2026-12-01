@@ -249,7 +249,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-10",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -1056,7 +1056,7 @@
       ]
     }
   ],
-  "rev": 1796157429784,
+  "rev": 1796157434788,
   "exercises": [
     {
       "id": "pxyuwc",
