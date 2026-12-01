@@ -15,7 +15,7 @@
               "name": "Posilovna A",
               "type": "gym",
               "date": "2026-11-02",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "pxyuwc",
@@ -73,7 +73,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-03",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -84,7 +84,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-04",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -95,7 +95,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-11-05",
-              "done": false,
+              "done": true,
               "text": ""
             },
             {
@@ -103,42 +103,50 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-11-06",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "fiup97",
-                  "real": ""
+                  "real": "",
+                  "plan": 60
                 },
                 {
                   "ex": "jo1ial",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "y1ybpg",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "sropb3",
-                  "real": ""
+                  "real": "",
+                  "plan": 20
                 },
                 {
                   "ex": "bznq3k",
-                  "real": ""
+                  "real": "",
+                  "plan": 30
                 },
                 {
                   "ex": "fp8tie",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "tjtys6",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "wc7080",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 }
               ],
               "warmup": "5 min veslo, aktivace hýždí"
@@ -148,7 +156,7 @@
               "name": "Trenažér",
               "type": "bike",
               "date": "2026-11-07",
-              "done": false,
+              "done": true,
               "text": "",
               "duration": "",
               "target": "",
@@ -159,23 +167,27 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-11-08",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "fp8tie",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "tjtys6",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "ilnqt5",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "x9n9zi",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 }
               ]
             }
@@ -1068,7 +1080,7 @@
       ]
     }
   ],
-  "rev": 1796157444796,
+  "rev": 1796157432234,
   "exercises": [
     {
       "id": "pxyuwc",
