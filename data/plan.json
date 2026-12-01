@@ -107,80 +107,8 @@
       ]
     }
   ],
-  "rev": 1796155557194,
+  "rev": 1796155562381,
   "exercises": [
-    {
-      "id": "12d317",
-      "name": "Dipy / triceps na kladce",
-      "sets": 3,
-      "reps": "10-12",
-      "kg": 15,
-      "history": []
-    },
-    {
-      "id": "c52003",
-      "name": "Dřepy",
-      "sets": 4,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "385865",
-      "name": "Rumunský mrtvý tah",
-      "sets": 3,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "0ac4a7",
-      "name": "Výpady",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "45ba50",
-      "name": "Lýtka",
-      "sets": 3,
-      "reps": "12-15",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "8b895f",
-      "name": "Mrtvý tah",
-      "sets": 3,
-      "reps": "6",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "cf2ffe",
-      "name": "Přítahy v předklonu",
-      "sets": 4,
-      "reps": "8",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "78d60a",
-      "name": "Stahování kladky",
-      "sets": 3,
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "4ebf50",
-      "name": "Bicepsový zdvih",
-      "sets": 3,
-      "reps": "10-12",
-      "kg": "",
-      "history": []
-    },
     {
       "id": "bemje0",
       "name": "Bench press",
