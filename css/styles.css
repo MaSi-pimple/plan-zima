@@ -196,3 +196,12 @@ input[type=date]{-webkit-appearance:none;appearance:none;min-height:32px}
 .cell .dt{min-width:50px}.dt b{font-size:17px;white-space:nowrap}
 .sug{background:rgba(10,132,255,.16);border-radius:10px;padding-left:8px;padding-right:8px}
 .tag{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;padding:1px 6px;font-size:10px;margin-bottom:2px}
+
+/* rest day, zavření klepnutím mimo okno */
+dialog,#day{padding:0;overflow:auto}
+.dlgin{padding:18px}
+@media(max-width:700px){.dlgin{padding:10px}}
+.card.rest{--glow:rgba(167,139,250,.5)}
+.it.rest{border-left-color:#a78bfa;box-shadow:0 0 16px -6px #a78bfa}
+.it.rest.done{border-left-color:var(--ok);box-shadow:0 0 16px -6px var(--ok)}
+.card.rest .acts,.card.rest .strava{display:none}
