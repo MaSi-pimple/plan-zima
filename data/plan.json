@@ -1248,6 +1248,17 @@
                   "real": ""
                 }
               ]
+            },
+            {
+              "id": "918a421f",
+              "name": "Z2 vytrvalost (odpoledne)",
+              "type": "bike",
+              "date": "2026-12-04",
+              "done": false,
+              "text": "@ ~170 W · 40 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n20 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 40,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 20m 68%\n\nCooldown\n- 10m 65-40%"
             }
           ]
         },
@@ -1643,7 +1654,7 @@
       ]
     }
   ],
-  "rev": 1796236146384,
+  "rev": 1796236204025,
   "exercises": [
     {
       "id": "pxyuwc",
