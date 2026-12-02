@@ -392,31 +392,6 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "cb44d9",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
-                  "ex": "69c5b6",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
-                  "ex": "8c6fa7",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
-                  "ex": "6f5c7b",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
-                  "ex": "612712",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
                   "ex": "e5aab5",
                   "real": "",
                   "grp": "Okruh"
@@ -1395,7 +1370,7 @@
       ]
     }
   ],
-  "rev": 1796234632218,
+  "rev": 1796234637212,
   "exercises": [
     {
       "id": "pxyuwc",
