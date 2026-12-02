@@ -980,7 +980,7 @@
             },
             {
               "id": "u7vh5b",
-              "name": "Nový den",
+              "name": "Posilovna B",
               "type": "gym",
               "date": "2026-12-04",
               "done": false,
@@ -1330,7 +1330,7 @@
       ]
     }
   ],
-  "rev": 1796235292219,
+  "rev": 1796235307222,
   "exercises": [
     {
       "id": "pxyuwc",
