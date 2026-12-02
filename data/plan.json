@@ -835,8 +835,19 @@
               "name": "Posilovna C",
               "type": "gym",
               "date": "2026-11-29",
-              "done": false,
-              "exercises": []
+              "done": true,
+              "exercises": [],
+              "strava": {
+                "id": 21167381669,
+                "name": "MyWhoosh - tyden2-So",
+                "type": "VirtualRide",
+                "distance": 23705.2,
+                "moving_time": 2793,
+                "average_watts": 161.7,
+                "average_heartrate": 117,
+                "total_elevation_gain": 43,
+                "start_date": "2026-11-29T14:22:26Z"
+              }
             }
           ]
         },
@@ -1363,7 +1374,7 @@
       ]
     }
   ],
-  "rev": 1796235362211,
+  "rev": 1796235377218,
   "exercises": [
     {
       "id": "pxyuwc",
