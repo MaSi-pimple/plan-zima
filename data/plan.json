@@ -1203,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234782211,
+  "rev": 1796234787210,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1450,7 +1450,7 @@
       "name": "Dřep a hod medicimbalu do výšky",
       "sets": 3,
       "reps": "8 (lehčí míč)",
-      "kg": "",
+      "kg": 6,
       "history": []
     },
     {
