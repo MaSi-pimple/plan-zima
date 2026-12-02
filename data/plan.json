@@ -1203,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234802216,
+  "rev": 1796234843054,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "2giuj3",
-      "name": "Shyby ",
+      "name": "Lat pulldown",
       "sets": 4,
       "reps": "max",
       "kg": 45,
