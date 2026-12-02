@@ -3,12 +3,12 @@
     {
       "id": "b1",
       "name": "Blok 1 – Základ",
-      "goal": "Technika, objem a základní vytrvalost",
+      "goal": "Týdny 1–6 stavba, týden 7 vyhodnocení a nastavení dalšího bloku. V týdnu 7 jsou posilovny odlehčené: o třetinu méně sérií, rezerva 2–3 opakování. Watty počítané z FTP 250 W.",
       "weeks": [
         {
           "id": "6a29d15b",
           "name": "Týden 1",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "4187bd9c",
@@ -18,6 +18,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "25d75c",
+                  "real": ""
+                },
+                {
                   "ex": "pxyuwc",
                   "real": "",
                   "plan": 18
@@ -64,31 +68,35 @@
                   "real": "",
                   "grp": "Trup",
                   "plan": "-"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "a009f41b",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-03",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× (10× 40/20) @ 115 % · 45 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 45,
+              "target": "115 % FTP (288 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 115%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 115%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "26f0d46f",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-04",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× 15 min @ 88 % · 50 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 88 % FTP (220 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 88 % FTP (220 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 50,
+              "target": "88 % FTP (220 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 88%\n\n- 5m 55%\n\n- 15m 88%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "722a8e36",
@@ -96,7 +104,7 @@
               "type": "rest",
               "date": "2026-11-05",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "a9a7eee9",
@@ -106,6 +114,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "50122f",
+                  "real": ""
+                },
+                {
                   "ex": "fiup97",
                   "real": "",
                   "plan": 60
@@ -147,20 +159,24 @@
                   "real": "",
                   "grp": "Trup",
                   "plan": "-"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "edde6eea",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-07",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 60 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n40 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 60,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 40m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "28ccab94",
@@ -170,24 +186,34 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
+                  "ex": "cb44d9",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
+                  "ex": "69c5b6",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "ilnqt5",
+                  "ex": "8c6fa7",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "x9n9zi",
+                  "ex": "6f5c7b",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
                 }
               ]
             }
@@ -196,7 +222,7 @@
         {
           "id": "2cd3ca28",
           "name": "Týden 2",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "f063c09d",
@@ -206,6 +232,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "25d75c",
+                  "real": ""
+                },
+                {
                   "ex": "pxyuwc",
                   "real": "",
                   "plan": 18
@@ -252,31 +282,35 @@
                   "real": "",
                   "grp": "Trup",
                   "plan": "-"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "98369778",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-10",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× (10× 40/20) @ 120 % · 45 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 45,
+              "target": "120 % FTP (300 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "db17fc9d",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-11",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× 20 min @ 88 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n20 min @ 88 % FTP (220 W)\n5 min @ 55 % FTP (138 W)\n20 min @ 88 % FTP (220 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 60,
+              "target": "88 % FTP (220 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 20m 88%\n\n- 5m 55%\n\n- 20m 88%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "caaf52b7",
@@ -284,7 +318,7 @@
               "type": "rest",
               "date": "2026-11-12",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "b48b7af0",
@@ -294,19 +328,16 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fiup97",
-                  "real": "",
-                  "plan": 60
+                  "ex": "50122f",
+                  "real": ""
                 },
                 {
-                  "ex": "jo1ial",
-                  "real": "",
-                  "plan": 40
+                  "ex": "51dd55",
+                  "real": ""
                 },
                 {
-                  "ex": "y1ybpg",
-                  "real": "",
-                  "plan": "-"
+                  "ex": "599c87",
+                  "real": ""
                 },
                 {
                   "ex": "sropb3",
@@ -335,20 +366,24 @@
                   "real": "",
                   "grp": "Trup",
                   "plan": "-"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "4f674a31",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-14",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 65 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n45 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 65,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 45m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "0e8d4394",
@@ -358,24 +393,34 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
+                  "ex": "cb44d9",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
+                  "ex": "69c5b6",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "ilnqt5",
+                  "ex": "8c6fa7",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "x9n9zi",
+                  "ex": "6f5c7b",
                   "real": "",
-                  "plan": "-"
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
                 }
               ]
             }
@@ -384,7 +429,7 @@
         {
           "id": "d8378146",
           "name": "Týden 3",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "458e4b3a",
@@ -394,6 +439,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "25d75c",
+                  "real": ""
+                },
+                {
                   "ex": "pxyuwc",
                   "real": ""
                 },
@@ -431,31 +480,35 @@
                   "ex": "x9n9zi",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "529b2bb2",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-17",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "3× (10× 40/20) @ 115 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 60,
+              "target": "115 % FTP (288 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 115%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 115%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 115%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "c9297457",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-18",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× 25 min @ 90 % · 70 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n25 min @ 90 % FTP (225 W)\n5 min @ 55 % FTP (138 W)\n25 min @ 90 % FTP (225 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 70,
+              "target": "90 % FTP (225 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 25m 90%\n\n- 5m 55%\n\n- 25m 90%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "166ef72c",
@@ -463,7 +516,7 @@
               "type": "rest",
               "date": "2026-11-19",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "e4b41f80",
@@ -473,6 +526,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "50122f",
+                  "real": ""
+                },
+                {
                   "ex": "fiup97",
                   "real": ""
                 },
@@ -506,20 +563,24 @@
                   "ex": "wc7080",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "b25b5823",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-21",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 70 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n50 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 70,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 50m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "5621b133",
@@ -529,20 +590,34 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
-                  "real": ""
+                  "ex": "cb44d9",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
-                  "real": ""
+                  "ex": "69c5b6",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "ilnqt5",
-                  "real": ""
+                  "ex": "8c6fa7",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "x9n9zi",
-                  "real": ""
+                  "ex": "6f5c7b",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
                 }
               ]
             }
@@ -551,7 +626,7 @@
         {
           "id": "5e5ca71c",
           "name": "Týden 4",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "63ec3e8b",
@@ -561,6 +636,10 @@
               "done": false,
               "exercises": [
                 {
+                  "ex": "25d75c",
+                  "real": ""
+                },
+                {
                   "ex": "pxyuwc",
                   "real": ""
                 },
@@ -598,31 +677,35 @@
                   "ex": "x9n9zi",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "625b619c",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-24",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "3× (10× 40/20) @ 120 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 60,
+              "target": "120 % FTP (300 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "641e3e0d",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-25",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× 30 min @ 90 % · 80 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n30 min @ 90 % FTP (225 W)\n5 min @ 55 % FTP (138 W)\n30 min @ 90 % FTP (225 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 80,
+              "target": "90 % FTP (225 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 30m 90%\n\n- 5m 55%\n\n- 30m 90%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "f4fe54ab",
@@ -630,7 +713,7 @@
               "type": "rest",
               "date": "2026-11-26",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "1b3b58b0",
@@ -640,15 +723,15 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fiup97",
+                  "ex": "50122f",
                   "real": ""
                 },
                 {
-                  "ex": "jo1ial",
+                  "ex": "51dd55",
                   "real": ""
                 },
                 {
-                  "ex": "y1ybpg",
+                  "ex": "599c87",
                   "real": ""
                 },
                 {
@@ -673,20 +756,24 @@
                   "ex": "wc7080",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "fa12c24d",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-28",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 75 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n55 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 75,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 55m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "93341cbb",
@@ -696,20 +783,34 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
-                  "real": ""
+                  "ex": "cb44d9",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
-                  "real": ""
+                  "ex": "69c5b6",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "ilnqt5",
-                  "real": ""
+                  "ex": "8c6fa7",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "x9n9zi",
-                  "real": ""
+                  "ex": "6f5c7b",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
                 }
               ]
             }
@@ -718,7 +819,7 @@
         {
           "id": "205a7baf",
           "name": "Týden 5",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "120e77fd",
@@ -727,6 +828,10 @@
               "date": "2026-11-30",
               "done": false,
               "exercises": [
+                {
+                  "ex": "25d75c",
+                  "real": ""
+                },
                 {
                   "ex": "pxyuwc",
                   "real": ""
@@ -765,31 +870,35 @@
                   "ex": "x9n9zi",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "4a6a9fa6",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-12-01",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "3× (10× 40/20) @ 120 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 60,
+              "target": "120 % FTP (300 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "c4e8cd87",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-12-02",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "3× 15 min @ 92 % · 70 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 92 % FTP (230 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 92 % FTP (230 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 92 % FTP (230 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 70,
+              "target": "92 % FTP (230 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 92%\n\n- 5m 55%\n\n- 15m 92%\n\n- 5m 55%\n\n- 15m 92%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "ea5fdb1e",
@@ -797,7 +906,7 @@
               "type": "rest",
               "date": "2026-12-03",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "5cb493b4",
@@ -806,6 +915,10 @@
               "date": "2026-12-04",
               "done": false,
               "exercises": [
+                {
+                  "ex": "50122f",
+                  "real": ""
+                },
                 {
                   "ex": "fiup97",
                   "real": ""
@@ -840,20 +953,24 @@
                   "ex": "wc7080",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "1c3a5228",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-12-05",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 80,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "829dc050",
@@ -863,20 +980,34 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
-                  "real": ""
+                  "ex": "cb44d9",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
-                  "real": ""
+                  "ex": "69c5b6",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "ilnqt5",
-                  "real": ""
+                  "ex": "8c6fa7",
+                  "real": "",
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "x9n9zi",
-                  "real": ""
+                  "ex": "6f5c7b",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
                 }
               ]
             }
@@ -885,7 +1016,7 @@
         {
           "id": "bb535656",
           "name": "Týden 6",
-          "note": "",
+          "note": "Stavba",
           "days": [
             {
               "id": "34d2e870",
@@ -894,6 +1025,10 @@
               "date": "2026-12-07",
               "done": false,
               "exercises": [
+                {
+                  "ex": "25d75c",
+                  "real": ""
+                },
                 {
                   "ex": "pxyuwc",
                   "real": "",
@@ -938,31 +1073,35 @@
                   "ex": "x9n9zi",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo + mobilita ramen"
+              ]
             },
             {
               "id": "f8bda06f",
-              "name": "Trenažér",
+              "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-12-08",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "3× (10× 40/20) @ 125 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 60,
+              "target": "125 % FTP (313 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "a95df012",
-              "name": "Trenažér",
+              "name": "Sweet spot",
               "type": "bike",
               "date": "2026-12-09",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "2× 30 min @ 92 % · 80 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n30 min @ 92 % FTP (230 W)\n5 min @ 55 % FTP (138 W)\n30 min @ 92 % FTP (230 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 80,
+              "target": "92 % FTP (230 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 30m 92%\n\n- 5m 55%\n\n- 30m 92%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "12f60472",
@@ -970,7 +1109,7 @@
               "type": "rest",
               "date": "2026-12-10",
               "done": false,
-              "text": ""
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
               "id": "5fb86324",
@@ -980,19 +1119,16 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fiup97",
-                  "real": "",
-                  "plan": 60
+                  "ex": "50122f",
+                  "real": ""
                 },
                 {
-                  "ex": "jo1ial",
-                  "real": "",
-                  "plan": 40
+                  "ex": "51dd55",
+                  "real": ""
                 },
                 {
-                  "ex": "y1ybpg",
-                  "real": "",
-                  "plan": "–"
+                  "ex": "599c87",
+                  "real": ""
                 },
                 {
                   "ex": "sropb3",
@@ -1018,20 +1154,24 @@
                   "ex": "wc7080",
                   "real": "",
                   "grp": "Trup"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
                 }
-              ],
-              "warmup": "5 min veslo, aktivace hýždí"
+              ]
             },
             {
               "id": "6f14b108",
-              "name": "Trenažér",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-12-12",
               "done": false,
-              "text": "",
-              "duration": "",
-              "target": "",
-              "icu": ""
+              "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 80,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "f78460f4",
@@ -1041,26 +1181,202 @@
               "done": false,
               "exercises": [
                 {
-                  "ex": "fp8tie",
+                  "ex": "cb44d9",
                   "real": "",
-                  "plan": "–"
+                  "grp": "Okruh"
                 },
                 {
-                  "ex": "tjtys6",
+                  "ex": "69c5b6",
                   "real": "",
-                  "plan": "–"
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "8c6fa7",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "6f5c7b",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "612712",
+                  "real": "",
+                  "grp": "Okruh"
+                },
+                {
+                  "ex": "e5aab5",
+                  "real": "",
+                  "grp": "Okruh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ff70f0",
+          "name": "Týden 7 · Vyhodnocení",
+          "note": "Vyhodnocení a nastavení dalšího bloku",
+          "days": [
+            {
+              "id": "5b230a",
+              "name": "Posilovna A",
+              "type": "gym",
+              "date": "2026-12-14",
+              "done": false,
+              "exercises": [
+                {
+                  "ex": "25d75c",
+                  "real": ""
+                },
+                {
+                  "ex": "pxyuwc",
+                  "real": ""
+                },
+                {
+                  "ex": "2giuj3",
+                  "real": ""
+                },
+                {
+                  "ex": "w0wegl",
+                  "real": ""
+                },
+                {
+                  "ex": "vc9fc1",
+                  "real": ""
+                },
+                {
+                  "ex": "k4v0sk",
+                  "real": ""
+                },
+                {
+                  "ex": "btymj1",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "grp": "Trup"
                 },
                 {
                   "ex": "ilnqt5",
                   "real": "",
-                  "plan": "–"
+                  "grp": "Trup"
                 },
                 {
                   "ex": "x9n9zi",
                   "real": "",
-                  "plan": "–"
+                  "grp": "Trup"
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": "",
+                  "grp": "Finisher"
                 }
               ]
+            },
+            {
+              "id": "7a094e",
+              "name": "Otevírací intervaly",
+              "type": "bike",
+              "date": "2026-12-15",
+              "done": false,
+              "text": "3× 1 min @ 110 % · 32 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n3× (1 min @ 110 % [275 W] / 3 min @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
+              "duration": 32,
+              "target": "110 % FTP (275 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 110%\n- 3m 55%\n\nCooldown\n- 10m 55-40%"
+            },
+            {
+              "id": "d41972",
+              "name": "FTP test",
+              "type": "bike",
+              "date": "2026-12-16",
+              "done": false,
+              "text": "20minutový test · 51 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n3× (1 min @ 100 % [250 W] / 1 min @ 50 % [125 W])\n5 min @ 50 % FTP (125 W)\n20 min na maximum, rovnoměrně – FTP ≈ 95 % průměrného výkonu\nVyjetí 10 min: 60→40 %\nPo testu: FTP = 95 % z průměru 20 min",
+              "duration": 51,
+              "target": "20 min maximum",
+              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 100%\n- 1m 50%\n\n- 5m 50%\n\nTest 20 min – maximum, rovnoměrně\n- 20m freeride\n\nCooldown\n- 10m 60-40%"
+            },
+            {
+              "id": "ba5562",
+              "name": "Rest day",
+              "type": "rest",
+              "date": "2026-12-17",
+              "done": false,
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
+            },
+            {
+              "id": "fc9641",
+              "name": "Posilovna B",
+              "type": "gym",
+              "date": "2026-12-18",
+              "done": false,
+              "exercises": [
+                {
+                  "ex": "50122f",
+                  "real": ""
+                },
+                {
+                  "ex": "fiup97",
+                  "real": ""
+                },
+                {
+                  "ex": "jo1ial",
+                  "real": ""
+                },
+                {
+                  "ex": "y1ybpg",
+                  "real": ""
+                },
+                {
+                  "ex": "sropb3",
+                  "real": ""
+                },
+                {
+                  "ex": "bznq3k",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
+                  "ex": "tjtys6",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
+                  "ex": "wc7080",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
+                  "ex": "a866cd",
+                  "real": "",
+                  "grp": "Finisher"
+                }
+              ]
+            },
+            {
+              "id": "273c3c",
+              "name": "Z2 vytrvalost",
+              "type": "bike",
+              "date": "2026-12-19",
+              "done": false,
+              "text": "@ ~150 W · 45 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n25 min @ 60 % FTP (150 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 45,
+              "target": "~150 W (60 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 25m 60%\n\nCooldown\n- 10m 65-40%"
+            },
+            {
+              "id": "3aa9cb",
+              "name": "Vyhodnocení bloku",
+              "type": "rest",
+              "date": "2026-12-20",
+              "done": false,
+              "text": "Zapiš výsledek FTP testu a nastav FTP\nPorovnej váhy v posilovně (tlak, shyby, dřep) s prvním týdnem\nZhodnoť únavu, spánek a bolesti – co upravit\nRozhodni délku dalšího bloku (4–6 týdnů) a priority (VO2 / sweet spot / síla)\nWatty ve všech trénincích se po změně FTP přepočítají samy"
             }
           ]
         }
@@ -1080,7 +1396,7 @@
       ]
     }
   ],
-  "rev": 1796193109368,
+  "rev": 1796193934349,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1208,6 +1524,108 @@
       "sets": 3,
       "reps": "10 / strana",
       "kg": "-",
+      "history": []
+    },
+    {
+      "id": "25d75c",
+      "name": "Rozcvička A: 5 min veslo + mobilita ramen",
+      "sets": 0,
+      "reps": "",
+      "kg": "",
+      "history": [],
+      "mode": "time",
+      "min": 5
+    },
+    {
+      "id": "50122f",
+      "name": "Rozcvička B: 5 min veslo, aktivace hýždí",
+      "sets": 0,
+      "reps": "",
+      "kg": "",
+      "history": [],
+      "mode": "time",
+      "min": 5
+    },
+    {
+      "id": "9c8f45",
+      "name": "Ski erg 30 s rychle / 30 s lehce (10 kol)",
+      "sets": 0,
+      "reps": "",
+      "kg": "",
+      "history": [],
+      "mode": "time",
+      "min": 10
+    },
+    {
+      "id": "a866cd",
+      "name": "Dřep a hod medicimbalu do výšky",
+      "sets": 3,
+      "reps": "8 (lehčí míč)",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "51dd55",
+      "name": "Hex rack deadlift (s popruhy)",
+      "sets": 4,
+      "reps": "5",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "599c87",
+      "name": "Výpady bez zátěže",
+      "sets": 3,
+      "reps": "8 / strana",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "cb44d9",
+      "name": "Okruh (4–5 kol): veslo",
+      "sets": "4–5",
+      "reps": "500 m",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "69c5b6",
+      "name": "Okruh (4–5 kol): kliky",
+      "sets": "4–5",
+      "reps": "15",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "8c6fa7",
+      "name": "Okruh (4–5 kol): dřep a hod medicimbalu do výšky",
+      "sets": "4–5",
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "6f5c7b",
+      "name": "Okruh (4–5 kol): goblet dřep s medicimbalem",
+      "sets": "4–5",
+      "reps": "10",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "612712",
+      "name": "Okruh (4–5 kol): ski erg",
+      "sets": "4–5",
+      "reps": "250 m",
+      "kg": "",
+      "history": []
+    },
+    {
+      "id": "e5aab5",
+      "name": "Okruh (4–5 kol): shyby",
+      "sets": "4–5",
+      "reps": "5",
+      "kg": "",
       "history": []
     }
   ]
