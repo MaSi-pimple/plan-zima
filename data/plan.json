@@ -113,11 +113,22 @@
               "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-04",
-              "done": false,
+              "done": true,
               "text": "2× 15 min @ 88 % · 50 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 88 % FTP (220 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 88 % FTP (220 W)\nVyjetí 5 min: 55→40 %",
               "duration": 50,
               "target": "88 % FTP (220 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 88%\n\n- 5m 55%\n\n- 15m 88%\n\nCooldown\n- 5m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 88%\n\n- 5m 55%\n\n- 15m 88%\n\nCooldown\n- 5m 55-40%",
+              "strava": {
+                "id": 20859618266,
+                "name": "MyWhoosh - tyden1-St",
+                "type": "VirtualRide",
+                "distance": 26767.4,
+                "moving_time": 3051,
+                "average_watts": 182.6,
+                "average_heartrate": 133.9,
+                "total_elevation_gain": 54,
+                "start_date": "2026-11-04T17:01:43Z"
+              }
             },
             {
               "id": "722a8e36",
@@ -1214,7 +1225,7 @@
       ]
     }
   ],
-  "rev": 1796234892219,
+  "rev": 1796234897207,
   "exercises": [
     {
       "id": "pxyuwc",
