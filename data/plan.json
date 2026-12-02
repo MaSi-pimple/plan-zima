@@ -321,22 +321,44 @@
               "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-10",
-              "done": false,
+              "done": true,
               "text": "2× (10× 40/20) @ 120 % · 45 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
               "duration": 45,
               "target": "120 % FTP (300 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%",
+              "strava": {
+                "id": 20935644244,
+                "name": "MyWhoosh - tyden2-t",
+                "type": "VirtualRide",
+                "distance": 22947.2,
+                "moving_time": 2639,
+                "average_watts": 180,
+                "average_heartrate": 138,
+                "total_elevation_gain": 41,
+                "start_date": "2026-11-10T16:28:08Z"
+              }
             },
             {
               "id": "db17fc9d",
               "name": "Sweet spot",
               "type": "bike",
               "date": "2026-11-11",
-              "done": false,
+              "done": true,
               "text": "2× 20 min @ 88 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n20 min @ 88 % FTP (220 W)\n5 min @ 55 % FTP (138 W)\n20 min @ 88 % FTP (220 W)\nVyjetí 5 min: 55→40 %",
               "duration": 60,
               "target": "88 % FTP (220 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 20m 88%\n\n- 5m 55%\n\n- 20m 88%\n\nCooldown\n- 5m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n- 20m 88%\n\n- 5m 55%\n\n- 20m 88%\n\nCooldown\n- 5m 55-40%",
+              "strava": {
+                "id": 20949952928,
+                "name": "MyWhoosh - tyden2-St",
+                "type": "VirtualRide",
+                "distance": 29731.9,
+                "moving_time": 3382,
+                "average_watts": 183.5,
+                "average_heartrate": 137.2,
+                "total_elevation_gain": 64,
+                "start_date": "2026-11-11T16:53:30Z"
+              }
             },
             {
               "id": "caaf52b7",
@@ -1279,7 +1301,7 @@
       ]
     }
   ],
-  "rev": 1796235007218,
+  "rev": 1796235012207,
   "exercises": [
     {
       "id": "pxyuwc",
