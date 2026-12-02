@@ -390,13 +390,7 @@
               "type": "gym",
               "date": "2026-11-15",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "e5aab5",
-                  "real": "",
-                  "grp": "Okruh"
-                }
-              ]
+              "exercises": []
             }
           ]
         },
@@ -563,16 +557,6 @@
               "date": "2026-11-22",
               "done": false,
               "exercises": [
-                {
-                  "ex": "cb44d9",
-                  "real": "",
-                  "grp": "Okruh"
-                },
-                {
-                  "ex": "69c5b6",
-                  "real": "",
-                  "grp": "Okruh"
-                },
                 {
                   "ex": "8c6fa7",
                   "real": "",
@@ -1370,7 +1354,7 @@
       ]
     }
   ],
-  "rev": 1796234637212,
+  "rev": 1796234642209,
   "exercises": [
     {
       "id": "pxyuwc",
