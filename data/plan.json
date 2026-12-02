@@ -187,6 +187,11 @@
                   "plan": "-"
                 },
                 {
+                  "ex": "ilnqt5",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
@@ -469,6 +474,11 @@
                   "real": "",
                   "grp": "Trup",
                   "plan": "-"
+                },
+                {
+                  "ex": "ilnqt5",
+                  "real": "",
+                  "grp": "Trup"
                 },
                 {
                   "ex": "a866cd",
@@ -972,6 +982,11 @@
                   "grp": "Trup"
                 },
                 {
+                  "ex": "ilnqt5",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
@@ -1244,6 +1259,10 @@
                   "real": ""
                 },
                 {
+                  "ex": "ilnqt5",
+                  "real": ""
+                },
+                {
                   "ex": "a866cd",
                   "real": ""
                 }
@@ -1396,6 +1415,11 @@
                 },
                 {
                   "ex": "tjtys6",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
+                  "ex": "ilnqt5",
                   "real": "",
                   "grp": "Trup"
                 },
@@ -1611,6 +1635,11 @@
                   "grp": "Trup"
                 },
                 {
+                  "ex": "ilnqt5",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
@@ -1654,7 +1683,7 @@
       ]
     }
   ],
-  "rev": 1796236196380,
+  "rev": 1796236252354,
   "exercises": [
     {
       "id": "pxyuwc",
