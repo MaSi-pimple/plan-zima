@@ -1203,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234847217,
+  "rev": 1796234862213,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1228,7 +1228,7 @@
       "id": "2giuj3",
       "name": "Lat pulldown",
       "sets": 4,
-      "reps": "max",
+      "reps": "8-10",
       "kg": 45,
       "history": [
         {
