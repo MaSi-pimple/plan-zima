@@ -1240,7 +1240,7 @@
       ]
     }
   ],
-  "rev": 1796234677213,
+  "rev": 1796234682211,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1511,30 +1511,6 @@
       "name": "Výpady bez zátěže",
       "sets": 3,
       "reps": "8 / strana",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "cb44d9",
-      "name": "Okruh (4–5 kol): veslo",
-      "sets": "4–5",
-      "reps": "500 m",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "69c5b6",
-      "name": "Okruh (4–5 kol): kliky",
-      "sets": "4–5",
-      "reps": "15",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "8c6fa7",
-      "name": "Okruh (4–5 kol): dřep a hod medicimbalu do výšky",
-      "sets": "4–5",
-      "reps": "10",
       "kg": "",
       "history": []
     },
