@@ -1,4 +1,5 @@
 'use strict';
+const APP_V = '2026-12-02-f';
 const $ = s => document.querySelector(s), LS = 'tr_plan', CK = 'tr_cfg';
 let S, cur = { b: 0, w: 0 };
 const uid = () => Math.random().toString(36).slice(2, 8);
@@ -158,7 +159,7 @@ function renderChart() {
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
   const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', rest = d.type === 'rest', s = d.strava;
-  const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán</span><span>Skut.</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), T = c.mode === 'time', pk = e.plan != null ? e.plan : (T ? c.min : c.kg); return `<div class="xr"><span class="xn">${esc(c.name)}${T ? '' : `<button class="lnk" data-a="hist" data-ex="${esc(c.id)}">historie</button>`}</span>${T ? `<span class="xs xt">${pk === '' || pk == null ? '–' : esc(pk) + ' min'}</span>` : `<span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>`}${inp(`${P}.exercises.${j}.real`, T ? 'min' : 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
+  const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán</span><span>Skut.</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), T = c.mode === 'time', pk = e.plan != null ? e.plan : (T ? c.min : c.kg); return `<div class="xr" data-j="${j}"><span class="xn"><span class="dh" aria-label="Přesunout cvik" title="Přetáhni pro změnu pořadí">⠿</span>${esc(c.name)}${T ? '' : `<button class="lnk" data-a="hist" data-ex="${esc(c.id)}">historie</button>`}</span>${T ? `<span class="xs xt">${pk === '' || pk == null ? '–' : esc(pk) + ' min'}</span>` : `<span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>`}${inp(`${P}.exercises.${j}.real`, T ? 'min' : 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
     : rest ? `<textarea data-p="${P}.text" data-t="text" placeholder="Poznámka (spánek, strečink, …)">${esc(d.text)}</textarea>`
     : `<textarea data-p="${P}.text" data-t="text" placeholder="Popis tréninku">${esc(d.text)}</textarea>
@@ -280,7 +281,7 @@ async function ghSave() {
 const FIELDS = [['proxy', 'URL Strava proxy (Cloudflare Worker)'], ['cid', 'Strava Client ID'], ['repo', 'GitHub repo (uživatel/repo)'], ['gh', 'GitHub token (Contents: write)']];
 function settings() {
   const c = cfg();
-  modal(`<h3>Nastavení</h3><small>Klíče zůstávají jen v tomto prohlížeči.</small>` +
+  modal(`<h3>Nastavení</h3><small>Klíče zůstávají jen v tomto prohlížeči. · Verze ${APP_V}</small>` +
     FIELDS.map(([k, l]) => `<label>${l}</label><input id="f_${k}" type="${k === 'key' || k === 'gh' ? 'password' : 'text'}" value="${esc(c[k])}">`).join('') +
     `<label><input type="checkbox" id="f_auto" style="width:auto;vertical-align:middle" ${c.auto === false ? '' : 'checked'}> Automatická synchronizace s GitHubem (každých 5 s)</label><label>Vložit JSON plánu (od Clauda)</label><textarea id="imp" placeholder="{ ... }"></textarea><div class="acts"><button class="pill" data-a="importJson">Importovat</button><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
     <button class="pill" data-a="export">Export JSON</button><button class="pill" data-a="reload">Obnovit z plan.json</button></div>`);
@@ -351,6 +352,56 @@ async function tick(force) {
 }
 setInterval(tick, 5000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
+
+/* ---------- řazení cviků tažením (myš i dotyk) ---------- */
+let drag = null;
+document.addEventListener('pointerdown', e => {
+  const h = e.target.closest && e.target.closest('.dh'); if (!h || open == null) return;
+  e.preventDefault();
+  const row = h.closest('.xr');
+  drag = { row, y0: e.clientY, rows: [...row.parentNode.querySelectorAll('.xr[data-j]')], pos: null };
+  row.classList.add('drag'); try { h.setPointerCapture(e.pointerId); } catch {}
+});
+document.addEventListener('pointermove', e => {
+  if (!drag) return;
+  const { row, rows } = drag, others = rows.filter(o => o !== row);
+  row.style.transform = `translateY(${e.clientY - drag.y0}px)`;
+  rows.forEach(o => o.classList.remove('ins-b', 'ins-a'));
+  const pos = others.filter(o => { const b = o.getBoundingClientRect(); return e.clientY > b.top + b.height / 2; }).length;
+  drag.pos = pos;
+  if (pos < others.length) others[pos].classList.add('ins-b'); else others[others.length - 1]?.classList.add('ins-a');
+});
+function endDrag() {
+  if (!drag) return;
+  const { row, rows, pos } = drag; drag = null;
+  rows.forEach(o => o.classList.remove('ins-b', 'ins-a', 'drag')); row.style.transform = '';
+  if (pos == null || open == null) return;
+  const ord = rows.filter(o => o !== row).map(o => +o.dataset.j); ord.splice(pos, 0, +row.dataset.j);
+  if (ord.some((v, k) => v !== k)) { const d = D(open); d.exercises = ord.map(k => d.exercises[k]); save(); renderDay(); renderCal(); }
+}
+document.addEventListener('pointerup', endDrag); document.addEventListener('pointercancel', endDrag);
+
+/* ---------- potáhnutí stránky dolů = synchronizace ---------- */
+let ptr = null;
+const ptrReset = () => { const el = $('#ptr'); el.style.opacity = 0; el.style.transform = 'translate(-50%,-30px)'; };
+document.addEventListener('touchstart', e => {
+  ptr = (window.scrollY > 0 || e.touches.length !== 1 || e.target.closest('dialog, .dh, input, textarea, select')) ? null : { y: e.touches[0].clientY, d: 0 };
+}, { passive: true });
+document.addEventListener('touchmove', e => {
+  if (!ptr) return;
+  const d = e.touches[0].clientY - ptr.y;
+  if (d < 0 || window.scrollY > 0) { ptr = null; ptrReset(); return; }
+  ptr.d = d; const el = $('#ptr');
+  el.textContent = d > 70 ? '↻ Pusť pro synchronizaci' : '↓ Táhni pro synchronizaci';
+  el.style.opacity = Math.min(d / 50, 1); el.style.transform = `translate(-50%, ${Math.min(d, 100) / 2}px)`;
+}, { passive: true });
+document.addEventListener('touchend', async () => {
+  if (!ptr) return;
+  const go = ptr.d > 70; ptr = null; ptrReset(); if (!go) return;
+  await tick(true);
+  const s = $('#sync').textContent || '';
+  toast(s.includes('⚠') ? 'Synchronizace selhala' : s.includes('vypnutý') ? 'Synchronizace je vypnutá (nastav token v ⚙)' : 'Synchronizováno');
+});
 
 ['#day', '#dlg'].forEach(s => { const dl = $(s);
   dl.addEventListener('click', e => { if (e.target === dl) { if (document.activeElement) document.activeElement.blur(); dl.close(); } });
