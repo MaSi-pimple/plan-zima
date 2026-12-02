@@ -1683,7 +1683,7 @@
       ]
     }
   ],
-  "rev": 1796236321384,
+  "rev": 1796236326381,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -2178,11 +2178,13 @@
     },
     {
       "id": "cc0388",
-      "name": "Nový cvik",
+      "name": "Ski erg",
       "sets": 3,
       "reps": "8",
       "kg": "",
-      "history": []
+      "history": [],
+      "mode": "time",
+      "min": 5
     }
   ]
 }
