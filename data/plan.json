@@ -626,11 +626,22 @@
               "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-21",
-              "done": false,
+              "done": true,
               "text": "@ ~170 W · 70 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n50 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 70,
               "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 50m 68%\n\nCooldown\n- 10m 65-40%"
+              "icu": "Warmup\n- 10m 45-65%\n\n- 50m 68%\n\nCooldown\n- 10m 65-40%",
+              "strava": {
+                "id": 21071203321,
+                "name": "MyWhoosh - tyden3-So",
+                "type": "VirtualRide",
+                "distance": 33598.2,
+                "moving_time": 4237,
+                "average_watts": 161.1,
+                "average_heartrate": 128.8,
+                "total_elevation_gain": 230,
+                "start_date": "2026-11-21T12:50:18Z"
+              }
             },
             {
               "id": "5621b133",
@@ -1334,7 +1345,7 @@
       ]
     }
   ],
-  "rev": 1796235042207,
+  "rev": 1796235047208,
   "exercises": [
     {
       "id": "pxyuwc",
