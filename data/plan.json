@@ -175,6 +175,12 @@
                   "plan": 30
                 },
                 {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "plan": "-",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "tjtys6",
                   "real": "",
                   "grp": "Trup",
@@ -184,56 +190,6 @@
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
-                },
-                {
-                  "ex": "45868c",
-                  "real": ""
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "18716d",
-                  "real": ""
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "27348e",
-                  "real": ""
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": ""
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": ""
                 }
               ],
               "strava": {
@@ -275,7 +231,57 @@
               "type": "gym",
               "date": "2026-11-08",
               "done": false,
-              "exercises": []
+              "exercises": [
+                {
+                  "ex": "45868c",
+                  "real": ""
+                },
+                {
+                  "ex": "b69958",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a1c893",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a40389",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "e108ea",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a973aa",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "18716d",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": ""
+                },
+                {
+                  "ex": "27348e",
+                  "real": ""
+                },
+                {
+                  "ex": "ilnqt5",
+                  "real": ""
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": ""
+                }
+              ]
             }
           ]
         },
@@ -443,6 +449,12 @@
                   "plan": 30
                 },
                 {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "plan": "-",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "tjtys6",
                   "real": "",
                   "grp": "Trup",
@@ -452,56 +464,6 @@
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
-                },
-                {
-                  "ex": "45868c",
-                  "real": ""
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "18716d",
-                  "real": ""
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "27348e",
-                  "real": ""
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": ""
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": ""
                 }
               ],
               "strava": {
@@ -543,7 +505,57 @@
               "type": "gym",
               "date": "2026-11-15",
               "done": false,
-              "exercises": []
+              "exercises": [
+                {
+                  "ex": "45868c",
+                  "real": ""
+                },
+                {
+                  "ex": "b69958",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a1c893",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a40389",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "e108ea",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a973aa",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "18716d",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": ""
+                },
+                {
+                  "ex": "27348e",
+                  "real": ""
+                },
+                {
+                  "ex": "ilnqt5",
+                  "real": ""
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": ""
+                }
+              ]
             }
           ]
         },
@@ -705,7 +717,57 @@
               "type": "gym",
               "date": "2026-11-22",
               "done": false,
-              "exercises": []
+              "exercises": [
+                {
+                  "ex": "45868c",
+                  "real": ""
+                },
+                {
+                  "ex": "b69958",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a1c893",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a40389",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "e108ea",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "a973aa",
+                  "real": "",
+                  "grp": "Okruh (5 kol)"
+                },
+                {
+                  "ex": "18716d",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": ""
+                },
+                {
+                  "ex": "27348e",
+                  "real": ""
+                },
+                {
+                  "ex": "ilnqt5",
+                  "real": ""
+                },
+                {
+                  "ex": "9c8f45",
+                  "real": ""
+                }
+              ]
             }
           ]
         },
@@ -870,6 +932,11 @@
                   "plan": 30
                 },
                 {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "tjtys6",
                   "real": "",
                   "grp": "Trup"
@@ -878,55 +945,6 @@
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
-                },
-                {
-                  "ex": "45868c",
-                  "real": ""
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "18716d",
-                  "real": ""
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": ""
-                },
-                {
-                  "ex": "27348e",
-                  "real": ""
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": ""
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": ""
                 }
               ],
               "strava": {
@@ -1108,43 +1126,7 @@
               "type": "gym",
               "date": "2026-12-06",
               "done": false,
-              "exercises": []
-            },
-            {
-              "id": "u7vh5b",
-              "name": "Posilovna B",
-              "type": "gym",
-              "date": "2026-12-04",
-              "done": false,
               "exercises": [
-                {
-                  "ex": "50122f",
-                  "real": ""
-                },
-                {
-                  "ex": "51dd55",
-                  "real": ""
-                },
-                {
-                  "ex": "599c87",
-                  "real": ""
-                },
-                {
-                  "ex": "sropb3",
-                  "real": ""
-                },
-                {
-                  "ex": "bznq3k",
-                  "real": ""
-                },
-                {
-                  "ex": "tjtys6",
-                  "real": ""
-                },
-                {
-                  "ex": "a866cd",
-                  "real": ""
-                },
                 {
                   "ex": "45868c",
                   "real": ""
@@ -1192,6 +1174,47 @@
                 },
                 {
                   "ex": "9c8f45",
+                  "real": ""
+                }
+              ]
+            },
+            {
+              "id": "u7vh5b",
+              "name": "Posilovna B",
+              "type": "gym",
+              "date": "2026-12-04",
+              "done": false,
+              "exercises": [
+                {
+                  "ex": "50122f",
+                  "real": ""
+                },
+                {
+                  "ex": "51dd55",
+                  "real": ""
+                },
+                {
+                  "ex": "599c87",
+                  "real": ""
+                },
+                {
+                  "ex": "sropb3",
+                  "real": ""
+                },
+                {
+                  "ex": "bznq3k",
+                  "real": ""
+                },
+                {
+                  "ex": "fp8tie",
+                  "real": ""
+                },
+                {
+                  "ex": "tjtys6",
+                  "real": ""
+                },
+                {
+                  "ex": "a866cd",
                   "real": ""
                 }
               ]
@@ -1326,6 +1349,11 @@
                   "plan": 30
                 },
                 {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "tjtys6",
                   "real": "",
                   "grp": "Trup"
@@ -1334,7 +1362,27 @@
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
-                },
+                }
+              ]
+            },
+            {
+              "id": "6f14b108",
+              "name": "Z2 vytrvalost",
+              "type": "bike",
+              "date": "2026-12-12",
+              "done": false,
+              "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
+              "duration": 80,
+              "target": "~170 W (68 % FTP)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
+            },
+            {
+              "id": "f78460f4",
+              "name": "Posilovna C",
+              "type": "gym",
+              "date": "2026-12-13",
+              "done": false,
+              "exercises": [
                 {
                   "ex": "45868c",
                   "real": ""
@@ -1385,25 +1433,6 @@
                   "real": ""
                 }
               ]
-            },
-            {
-              "id": "6f14b108",
-              "name": "Z2 vytrvalost",
-              "type": "bike",
-              "date": "2026-12-12",
-              "done": false,
-              "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
-              "duration": 80,
-              "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
-            },
-            {
-              "id": "f78460f4",
-              "name": "Posilovna C",
-              "type": "gym",
-              "date": "2026-12-13",
-              "done": false,
-              "exercises": []
             }
           ]
         },
@@ -1531,6 +1560,11 @@
                   "real": ""
                 },
                 {
+                  "ex": "fp8tie",
+                  "real": "",
+                  "grp": "Trup"
+                },
+                {
                   "ex": "tjtys6",
                   "real": "",
                   "grp": "Trup"
@@ -1539,55 +1573,6 @@
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
-                },
-                {
-                  "ex": "45868c",
-                  "real": ""
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)"
-                },
-                {
-                  "ex": "18716d",
-                  "real": ""
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": ""
-                },
-                {
-                  "ex": "27348e",
-                  "real": ""
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": ""
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": ""
                 }
               ]
             },
@@ -1628,7 +1613,7 @@
       ]
     }
   ],
-  "rev": 1796236001386,
+  "rev": 1796236046376,
   "exercises": [
     {
       "id": "pxyuwc",
