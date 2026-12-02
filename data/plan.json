@@ -590,58 +590,6 @@
               "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
-              "id": "e4b41f80",
-              "name": "Posilovna B",
-              "type": "gym",
-              "date": "2026-11-20",
-              "done": false,
-              "exercises": [
-                {
-                  "ex": "50122f",
-                  "real": ""
-                },
-                {
-                  "ex": "fiup97",
-                  "real": 60,
-                  "plan": 60
-                },
-                {
-                  "ex": "jo1ial",
-                  "real": 40,
-                  "plan": 40
-                },
-                {
-                  "ex": "y1ybpg",
-                  "real": ""
-                },
-                {
-                  "ex": "sropb3",
-                  "real": 20,
-                  "plan": 20
-                },
-                {
-                  "ex": "bznq3k",
-                  "real": 30,
-                  "plan": 30
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "grp": "Trup"
-                },
-                {
-                  "ex": "tjtys6",
-                  "real": "",
-                  "grp": "Trup"
-                },
-                {
-                  "ex": "a866cd",
-                  "real": "",
-                  "grp": "Finisher"
-                }
-              ]
-            },
-            {
               "id": "b25b5823",
               "name": "Z2 vytrvalost",
               "type": "bike",
@@ -1352,7 +1300,7 @@
       ]
     }
   ],
-  "rev": 1796235182208,
+  "rev": 1796235187207,
   "exercises": [
     {
       "id": "pxyuwc",
