@@ -135,7 +135,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-11-05",
-              "done": false,
+              "done": true,
               "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
@@ -208,11 +208,22 @@
               "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-11-07",
-              "done": false,
+              "done": true,
               "text": "@ ~170 W · 60 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n40 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 60,
               "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 40m 68%\n\nCooldown\n- 10m 65-40%"
+              "icu": "Warmup\n- 10m 45-65%\n\n- 40m 68%\n\nCooldown\n- 10m 65-40%",
+              "strava": {
+                "id": 20893959824,
+                "name": "MyWhoosh - tyden1-So",
+                "type": "VirtualRide",
+                "distance": 30243.2,
+                "moving_time": 3674,
+                "average_watts": 153.9,
+                "average_heartrate": 122.7,
+                "total_elevation_gain": 64,
+                "start_date": "2026-11-07T10:59:57Z"
+              }
             },
             {
               "id": "28ccab94",
@@ -1225,7 +1236,7 @@
       ]
     }
   ],
-  "rev": 1796234897207,
+  "rev": 1796234907209,
   "exercises": [
     {
       "id": "pxyuwc",
