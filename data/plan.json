@@ -977,6 +977,14 @@
               "date": "2026-12-06",
               "done": false,
               "exercises": []
+            },
+            {
+              "id": "u7vh5b",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-07",
+              "done": false,
+              "exercises": []
             }
           ]
         },
@@ -1322,7 +1330,7 @@
       ]
     }
   ],
-  "rev": 1796235242218,
+  "rev": 1796235247210,
   "exercises": [
     {
       "id": "pxyuwc",
