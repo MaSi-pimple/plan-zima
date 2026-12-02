@@ -3,7 +3,7 @@
     {
       "id": "b1",
       "name": "Blok 1 – Základ",
-      "goal": "Týdny 1–6 stavba, týden 7 vyhodnocení a nastavení dalšího bloku. V týdnu 7 jsou posilovny odlehčené: o třetinu méně sérií, rezerva 2–3 opakování. Watty počítané z FTP 250 W.",
+      "goal": "Týdny 1–6 stavba, týden 7 vyhodnocení.",
       "weeks": [
         {
           "id": "6a29d15b",
@@ -1643,7 +1643,7 @@
       ]
     }
   ],
-  "rev": 1796236061380,
+  "rev": 1796236136386,
   "exercises": [
     {
       "id": "pxyuwc",
