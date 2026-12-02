@@ -1203,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234752212,
+  "rev": 1796234757307,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1412,14 +1412,6 @@
       "name": "Hollow body hold",
       "sets": 3,
       "reps": "20–30 s",
-      "kg": "-",
-      "history": []
-    },
-    {
-      "id": "wc7080",
-      "name": "Woodchop na kladce",
-      "sets": 3,
-      "reps": "10 / strana",
       "kg": "-",
       "history": []
     },
