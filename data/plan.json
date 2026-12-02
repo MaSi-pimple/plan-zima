@@ -1203,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234843054,
+  "rev": 1796234847217,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": "w0wegl",
-      "name": "Dipy",
+      "name": "Dipy s dopomocí",
       "sets": 3,
       "reps": "8–12",
       "kg": 35,
