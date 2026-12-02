@@ -1240,7 +1240,7 @@
       ]
     }
   ],
-  "rev": 1796234687213,
+  "rev": 1796234697214,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1503,7 +1503,7 @@
       "name": "Hex rack deadlift (s popruhy)",
       "sets": 4,
       "reps": "5",
-      "kg": "",
+      "kg": 40,
       "history": []
     },
     {
