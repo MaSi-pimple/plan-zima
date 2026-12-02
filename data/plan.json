@@ -91,11 +91,22 @@
               "name": "VO2 · 40/20",
               "type": "bike",
               "date": "2026-11-03",
-              "done": false,
+              "done": true,
               "text": "2× (10× 40/20) @ 115 % · 45 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 115 % [288 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
               "duration": 45,
               "target": "115 % FTP (288 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 115%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 115%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 115%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 115%\n- 20s 55%\n\nCooldown\n- 10m 55-40%",
+              "strava": {
+                "id": 20845558760,
+                "name": "MyWhoosh - tyden1-t",
+                "type": "VirtualRide",
+                "distance": 23343.8,
+                "moving_time": 2745,
+                "average_watts": 171.2,
+                "average_heartrate": 124.6,
+                "total_elevation_gain": 42,
+                "start_date": "2026-11-03T16:49:12Z"
+              }
             },
             {
               "id": "26f0d46f",
@@ -1203,7 +1214,7 @@
       ]
     }
   ],
-  "rev": 1796234877208,
+  "rev": 1796234892219,
   "exercises": [
     {
       "id": "pxyuwc",
