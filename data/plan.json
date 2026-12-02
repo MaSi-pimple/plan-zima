@@ -351,7 +351,7 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-11-13",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "50122f",
@@ -393,7 +393,17 @@
                   "real": "",
                   "grp": "Finisher"
                 }
-              ]
+              ],
+              "strava": {
+                "id": 20968414485,
+                "name": "Ranní posilování",
+                "type": "WeightTraining",
+                "distance": 0,
+                "moving_time": 3681,
+                "average_heartrate": 117.7,
+                "total_elevation_gain": 0,
+                "start_date": "2026-11-13T05:52:24Z"
+              }
             },
             {
               "id": "4f674a31",
@@ -1237,7 +1247,7 @@
       ]
     }
   ],
-  "rev": 1796234932213,
+  "rev": 1796234947208,
   "exercises": [
     {
       "id": "pxyuwc",
