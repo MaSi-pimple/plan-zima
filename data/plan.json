@@ -938,18 +938,7 @@
               "text": "3× (10× 40/20) @ 120 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 120 % [300 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
               "duration": 60,
               "target": "120 % FTP (300 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%",
-              "strava": {
-                "id": 21204581395,
-                "name": "MyWhoosh - tyden4-St",
-                "type": "VirtualRide",
-                "distance": 33039.3,
-                "moving_time": 3737,
-                "average_watts": 180.4,
-                "average_heartrate": 121.5,
-                "total_elevation_gain": 40,
-                "start_date": "2026-12-02T16:37:42Z"
-              }
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 120%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "c4e8cd87",
@@ -1374,7 +1363,7 @@
       ]
     }
   ],
-  "rev": 1796235402217,
+  "rev": 1796235407219,
   "exercises": [
     {
       "id": "pxyuwc",
