@@ -984,7 +984,12 @@
               "type": "gym",
               "date": "2026-12-04",
               "done": false,
-              "exercises": []
+              "exercises": [
+                {
+                  "ex": "50122f",
+                  "real": ""
+                }
+              ]
             }
           ]
         },
@@ -1330,7 +1335,7 @@
       ]
     }
   ],
-  "rev": 1796235307222,
+  "rev": 1796235312212,
   "exercises": [
     {
       "id": "pxyuwc",
