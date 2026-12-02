@@ -1160,11 +1160,6 @@
                   "grp": "Trup"
                 },
                 {
-                  "ex": "wc7080",
-                  "real": "",
-                  "grp": "Trup"
-                },
-                {
                   "ex": "a866cd",
                   "real": "",
                   "grp": "Finisher"
@@ -1208,7 +1203,7 @@
       ]
     }
   ],
-  "rev": 1796234747221,
+  "rev": 1796234752212,
   "exercises": [
     {
       "id": "pxyuwc",
