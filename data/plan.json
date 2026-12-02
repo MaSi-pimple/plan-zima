@@ -833,7 +833,7 @@
             {
               "id": "93341cbb",
               "name": "Posilovna C",
-              "type": "gym",
+              "type": "bike",
               "date": "2026-11-29",
               "done": true,
               "exercises": [],
@@ -1374,7 +1374,7 @@
       ]
     }
   ],
-  "rev": 1796235377218,
+  "rev": 1796235382210,
   "exercises": [
     {
       "id": "pxyuwc",
