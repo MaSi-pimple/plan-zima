@@ -1240,7 +1240,7 @@
       ]
     }
   ],
-  "rev": 1796234682211,
+  "rev": 1796234687213,
   "exercises": [
     {
       "id": "pxyuwc",
@@ -1511,30 +1511,6 @@
       "name": "Výpady bez zátěže",
       "sets": 3,
       "reps": "8 / strana",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "6f5c7b",
-      "name": "Okruh (4–5 kol): goblet dřep s medicimbalem",
-      "sets": "4–5",
-      "reps": "10",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "612712",
-      "name": "Okruh (4–5 kol): ski erg",
-      "sets": "4–5",
-      "reps": "250 m",
-      "kg": "",
-      "history": []
-    },
-    {
-      "id": "e5aab5",
-      "name": "Okruh (4–5 kol): shyby",
-      "sets": "4–5",
-      "reps": "5",
       "kg": "",
       "history": []
     }
