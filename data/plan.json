@@ -1151,7 +1151,7 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-03",
-              "done": false,
+              "done": true,
               "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
             },
             {
@@ -1683,7 +1683,7 @@
       ]
     }
   ],
-  "rev": 1796236251381,
+  "rev": 1796236256381,
   "exercises": [
     {
       "id": "pxyuwc",
