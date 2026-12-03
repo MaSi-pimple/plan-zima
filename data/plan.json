@@ -1144,7 +1144,9 @@
                 "average_heartrate": 121.5,
                 "total_elevation_gain": 40,
                 "start_date": "2026-12-02T16:37:42Z"
-              }
+              },
+              "icuId": 163945836,
+              "icuSig": "Sweet spot|2026-12-02|Warmup\n- 10m 45-75%\n\n- 15m 92%\n\n- 5m 55%\n\n- 15m 92%\n\n- 5m 55%\n\n- 15m 92%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "ea5fdb1e",
@@ -1163,7 +1165,9 @@
               "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 80,
               "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
+              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%",
+              "icuId": 163945837,
+              "icuSig": "Z2 vytrvalost|2026-12-05|Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "829dc050",
@@ -1691,7 +1695,7 @@
       ]
     }
   ],
-  "rev": 1796321475474,
+  "rev": 1796321480470,
   "exercises": [
     {
       "id": "pxyuwc",
