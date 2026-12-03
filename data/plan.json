@@ -1288,8 +1288,8 @@
             {
               "id": "utoa6l",
               "name": "Nový den",
-              "type": "gym",
-              "date": "2026-12-07",
+              "type": "rest",
+              "date": "2026-12-01",
               "done": false,
               "exercises": []
             }
@@ -1703,7 +1703,7 @@
       ]
     }
   ],
-  "rev": 1796321580465,
+  "rev": 1796321585467,
   "exercises": [
     {
       "id": "pxyuwc",
