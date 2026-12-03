@@ -1366,10 +1366,10 @@
               "type": "bike",
               "date": "2026-12-09",
               "done": false,
-              "text": "2× 30 min @ 92 % · 80 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n30 min @ 92 % FTP (230 W)\n5 min @ 55 % FTP (138 W)\n30 min @ 92 % FTP (230 W)\nVyjetí 5 min: 55→40 %",
-              "duration": 80,
-              "target": "92 % FTP (230 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 30m 92%\n\n- 5m 55%\n\n- 30m 92%\n\nCooldown\n- 5m 55-40%"
+              "text": "Žebřík 15 + 15 + 10 min @ 83 → 86 → 90 % · 65 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 83 % FTP (208 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 86 % FTP (215 W)\n5 min @ 55 % FTP (138 W)\n10 min @ 90 % FTP (225 W)\nVyjetí 5 min: 55→40 %",
+              "duration": 65,
+              "target": "83–90 % FTP (208–225 W)",
+              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 83%\n\n- 5m 55%\n\n- 15m 86%\n\n- 5m 55%\n\n- 10m 90%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "12f60472",
@@ -1683,7 +1683,7 @@
       ]
     }
   ],
-  "rev": 1796236361386,
+  "rev": 1796282203201,
   "exercises": [
     {
       "id": "pxyuwc",
