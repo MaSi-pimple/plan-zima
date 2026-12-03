@@ -1,5 +1,5 @@
 'use strict';
-const APP_V = '2026-12-02-f';
+const APP_V = '2026-12-03-g';
 const $ = s => document.querySelector(s), LS = 'tr_plan', CK = 'tr_cfg';
 let S, cur = { b: 0, w: 0 };
 const uid = () => Math.random().toString(36).slice(2, 8);
@@ -49,7 +49,7 @@ function renderApp() {
   <div class="row">${B().weeks.map((w, i) => `<button class="pill ${i == cur.w ? 'on' : ''} ${w.days.length && w.days.every(d => d.done) ? 'ok' : ''}" data-a="selW" data-i="${i}">${esc(w.name)}<small> ${rng(w)}</small></button>`).join('')}
     <button class="pill add" data-a="addWeek">+ Týden</button></div>
   ${W() ? `<div class="bar">${inp(wp + '.name', 'Název týdne', 'text', 'title')}
-    <button class="pill" data-a="dupWeek">Kopírovat</button><button class="pill" data-a="delWeek">Smazat</button></div>
+    <button class="pill" data-a="dupWeek">Kopírovat</button><button class="pill" data-a="delWeek">Smazat</button><button class="pill" data-a="icuWeek" title="Odeslat trenažéry tohoto týdne do intervals.icu">→ intervals.icu</button></div>
   <h2>Dny</h2><div id="cal" class="cal"></div>
   <button class="pill add" data-a="addDay">+ Den</button>` : ''}`;
 }
@@ -158,7 +158,7 @@ function renderChart() {
 
 const fld = (p, l, t, c = '') => `<label class="f"><small>${l}</small>${inp(p, '', t, c)}</label>`;
 function dayHTML(d, i) {
-  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', rest = d.type === 'rest', s = d.strava;
+  const P = `blocks.${cur.b}.weeks.${cur.w}.days.${i}`, gym = d.type === 'gym', rest = d.type === 'rest', s = d.strava, icuBtn = d.type === 'bike' ? `<button class="pill" data-a="icuDay" data-i="${i}">${d.icuId ? (d.icuSig === icuSig(d) ? '✓ V intervals.icu' : 'Aktualizovat v intervals.icu') : 'Odeslat do intervals.icu'}</button>` : '';
   const body = gym ? `<div class="xr h"><span>Cvik</span><span>S×O</span><span>Plán</span><span>Skut.</span><span></span></div>${(d.exercises || []).map((e, j) => { const c = exOf(e), T = c.mode === 'time', pk = e.plan != null ? e.plan : (T ? c.min : c.kg); return `<div class="xr" data-j="${j}"><span class="xn"><span class="dh" aria-label="Přesunout cvik" title="Přetáhni pro změnu pořadí">⠿</span>${esc(c.name)}${T ? '' : `<button class="lnk" data-a="hist" data-ex="${esc(c.id)}">historie</button>`}</span>${T ? `<span class="xs xt">${pk === '' || pk == null ? '–' : esc(pk) + ' min'}</span>` : `<span class="xs">${esc(c.sets)}×${esc(c.reps)}</span><span class="xp">${pk === '' ? '–' : esc(pk)}</span>`}${inp(`${P}.exercises.${j}.real`, T ? 'min' : 'kg', 'number', 'real')}<button class="x" data-a="delEx" data-i="${i}" data-j="${j}">✕</button></div>`; }).join('')}
     <button class="pill add" data-a="addEx" data-i="${i}">+ Cvik</button>`
     : rest ? `<textarea data-p="${P}.text" data-t="text" placeholder="Poznámka (spánek, strečink, …)">${esc(d.text)}</textarea>`
@@ -175,7 +175,7 @@ function dayHTML(d, i) {
     ${body}
     ${s ? `<div class="strava"><b>${esc(s.name)}</b> (${esc(s.type)})<br>${(s.distance / 1000).toFixed(1)} km · ${Math.round(s.moving_time / 60)} min${s.average_watts ? ' · ' + Math.round(s.average_watts) + ' W' : ''}${s.average_heartrate ? ' · ' + Math.round(s.average_heartrate) + ' bpm' : ''}</div>` : ''}
     <div class="acts"><button class="pill" data-a="strava" data-i="${i}">${s ? 'Změnit aktivitu' : 'Přiřadit ze Stravy'}</button>
-      ${s ? `<button class="pill" data-a="unlink" data-i="${i}">Odebrat</button>` : ''}</div>
+      ${s ? `<button class="pill" data-a="unlink" data-i="${i}">Odebrat</button>` : ''}${icuBtn}</div>
     ${d.analysis ? `<div class="ai"><b>Hodnocení trenéra</b><br>${esc(d.analysis)}</div>` : ''}</article>`;
 }
 
@@ -188,7 +188,11 @@ document.addEventListener('change', e => {
   if (m) { onReal(get(m[1]), +m[2], el.value); renderCal(); return; }
   set(p, t === 'check' ? el.checked : t === 'kg' ? parseKg(el.value) : t === 'number' ? (el.value === '' ? '' : +el.value) : el.value);
   if (t === 'check' && el.checked) freeze(get(p.replace(/\.done$/, '')));
-  if (el.closest('#day')) { if (t === 'check') render(); else { renderCal(); if (t === 'select' || /\.date$/.test(p)) renderDay(); } }
+  if (el.closest('#day')) {
+    if (t === 'check') render(); else { renderCal(); if (t === 'select' || /\.date$/.test(p)) renderDay(); }
+    const ib = $('#day [data-a="icuDay"]');
+    if (ib && open != null && D(open)) { const d = D(open); ib.textContent = d.icuId ? (d.icuSig === icuSig(d) ? '✓ V intervals.icu' : 'Aktualizovat v intervals.icu') : 'Odeslat do intervals.icu'; }
+  }
   else if (t === 'check' || t === 'select' || /\.name$/.test(p) && p.split('.').length <= 5) render();
 });
 document.addEventListener('click', e => {
@@ -196,6 +200,8 @@ document.addEventListener('click', e => {
   const a = b.dataset.a, i = +b.dataset.i, j = +b.dataset.j;
   const A = {
     close: () => $('#dlg').close(),
+    icuDay: () => { icuRun([i]); return 'skip'; },
+    icuWeek: () => { icuRun(W().days.map((d, k) => k).filter(k => D(k).type === 'bike' && D(k).date && (D(k).icu || '').trim())); return 'skip'; },
     syncNow: () => { tick(true); return 'skip'; },
     view: () => { view = b.dataset.v; render(); return 'skip'; },
     toggleMode: () => { const c = S.exercises[+b.dataset.k]; c.mode = c.mode === 'time' ? 'reps' : 'time'; if (c.mode === 'time' && !c.min) c.min = 5; },
@@ -212,7 +218,7 @@ document.addEventListener('click', e => {
     delBlock: () => { if (confirm('Smazat celý blok?')) { S.blocks.splice(cur.b, 1); cur = { b: 0, w: 0 }; } },
     addWeek: () => { B().weeks.push({ id: uid(), name: 'Týden ' + (B().weeks.length + 1), note: '', days: [] }); cur.w = B().weeks.length - 1; },
     dupWeek: () => { const c = JSON.parse(JSON.stringify(W())); c.id = uid(); c.name = /\d+\s*$/.test(c.name) ? c.name.replace(/(\d+)(\s*)$/, (m, n, sp) => (+n + 1) + sp) : c.name + ' (další)';
-      c.days.forEach(d => { d.id = uid(); d.done = false; if (d.date) d.date = fi(add(pd(d.date), 7)); delete d.strava; delete d.analysis; (d.exercises || []).forEach(x => { x.real = ''; delete x.plan; }); });
+      c.days.forEach(d => { d.id = uid(); d.done = false; if (d.date) d.date = fi(add(pd(d.date), 7)); delete d.strava; delete d.analysis; delete d.icuId; delete d.icuSig; (d.exercises || []).forEach(x => { x.real = ''; delete x.plan; }); });
       B().weeks.splice(cur.w + 1, 0, c); cur.w++; },
     delWeek: () => { if (confirm('Smazat týden?')) { B().weeks.splice(cur.w, 1); cur.w = 0; } },
     addDay: () => { const l = dates(W()).pop(); W().days.push({ id: uid(), name: 'Nový den', type: 'gym', date: l ? fi(add(pd(l), 1)) : '', done: false, exercises: [] }); },
@@ -268,6 +274,31 @@ async function pickStrava(di) {
   } catch (e) { toast('Strava: ' + e); }
 }
 
+/* ---------- intervals.icu ---------- */
+const icuSig = d => [d.name, d.date, d.icu].join('|');
+async function icu(method, path, body) {
+  const c = cfg(); if (!c.icuKey) throw new Error('Vlož API klíč intervals.icu v ⚙');
+  const base = c.proxy ? c.proxy.trim().replace(/\/+$/, '') + '/icu' : 'https://intervals.icu';
+  const r = await fetch(`${base}/api/v1/athlete/${c.icuId || '0'}${path}`, { method, headers: { Authorization: 'Basic ' + btoa('API_KEY:' + c.icuKey), 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+  if (!r.ok) { const t = await r.text(); throw new Error(t === 'Not found' ? 'Worker nemá cestu /icu, nahraj do něj novou verzi z README' : `intervals.icu ${r.status}: ${t.slice(0, 120)}`); }
+  return r.status === 204 ? null : r.json();
+}
+async function icuSend(d) {
+  if (!d.date) throw new Error('Den nemá datum');
+  if (!(d.icu || '').trim()) throw new Error('Chybí text tréninku pro intervals.icu');
+  const body = { category: 'WORKOUT', start_date_local: d.date + 'T00:00:00', type: 'Ride', name: d.name || 'Trénink', description: d.icu };
+  let ev = null;
+  if (d.icuId) { try { ev = await icu('PUT', '/events/' + d.icuId, body); } catch (e) { if (!/ 404/.test(e.message)) throw e; } }
+  if (!ev) ev = await icu('POST', '/events', body);
+  d.icuId = ev.id; d.icuSig = icuSig(d); save();
+}
+async function icuRun(idx) {
+  if (!idx.length) return toast('Žádný trenažér s datem a textem pro intervals.icu');
+  toast('Odesílám do intervals.icu…'); let ok = 0, err = '';
+  for (const k of idx) { try { await icuSend(W().days[k]); ok++; } catch (e) { err = e.message; } }
+  render(); toast(err ? `intervals.icu: ${err}${ok ? ` (odesláno ${ok})` : ''}` : `Odesláno do intervals.icu: ${ok}`);
+}
+
 /* ---------- GitHub + nastavení ---------- */
 async function ghSave() {
   const c = cfg(); if (!c.repo || !c.gh) return toast('Nastav repo a GitHub token v ⚙');
@@ -278,11 +309,11 @@ async function ghSave() {
   if (r.ok) localStorage.setItem('tr_dirty', '');
   toast(r.ok ? 'Uloženo do GitHubu' : 'Chyba GitHubu ' + r.status);
 }
-const FIELDS = [['proxy', 'URL Strava proxy (Cloudflare Worker)'], ['cid', 'Strava Client ID'], ['repo', 'GitHub repo (uživatel/repo)'], ['gh', 'GitHub token (Contents: write)']];
+const FIELDS = [['icuKey', 'intervals.icu API klíč'], ['icuId', 'intervals.icu Athlete ID (např. i12345; prázdné = 0)'], ['proxy', 'URL Strava proxy (Cloudflare Worker)'], ['cid', 'Strava Client ID'], ['repo', 'GitHub repo (uživatel/repo)'], ['gh', 'GitHub token (Contents: write)']];
 function settings() {
   const c = cfg();
   modal(`<h3>Nastavení</h3><small>Klíče zůstávají jen v tomto prohlížeči. · Verze ${APP_V}</small>` +
-    FIELDS.map(([k, l]) => `<label>${l}</label><input id="f_${k}" type="${k === 'key' || k === 'gh' ? 'password' : 'text'}" value="${esc(c[k])}">`).join('') +
+    FIELDS.map(([k, l]) => `<label>${l}</label><input id="f_${k}" type="${k === 'icuKey' || k === 'gh' ? 'password' : 'text'}" value="${esc(c[k])}">`).join('') +
     `<label><input type="checkbox" id="f_auto" style="width:auto;vertical-align:middle" ${c.auto === false ? '' : 'checked'}> Automatická synchronizace s GitHubem (každých 5 s)</label><label>Vložit JSON plánu (od Clauda)</label><textarea id="imp" placeholder="{ ... }"></textarea><div class="acts"><button class="pill" data-a="importJson">Importovat</button><button class="pill on" data-a="saveCfg">Uložit</button><button class="pill" data-a="connect">Připojit Stravu</button>
     <button class="pill" data-a="export">Export JSON</button><button class="pill" data-a="reload">Obnovit z plan.json</button></div>`);
 }
