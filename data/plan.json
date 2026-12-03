@@ -1360,7 +1360,9 @@
               "text": "3× (10× 40/20) @ 125 % · 60 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\n5 min @ 50 % FTP (125 W)\n10× (40 s @ 125 % [313 W] / 20 s @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
               "duration": 60,
               "target": "125 % FTP (313 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%",
+              "icuId": 163945805,
+              "icuSig": "VO2 · 40/20|2026-12-08|Warmup\n- 10m 45-75%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "a95df012",
@@ -1371,7 +1373,9 @@
               "text": "Žebřík 15 + 15 + 10 min @ 83 → 86 → 90 % · 65 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 83 % FTP (208 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 86 % FTP (215 W)\n5 min @ 55 % FTP (138 W)\n10 min @ 90 % FTP (225 W)\nVyjetí 5 min: 55→40 %",
               "duration": 65,
               "target": "83–90 % FTP (208–225 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 83%\n\n- 5m 55%\n\n- 15m 86%\n\n- 5m 55%\n\n- 10m 90%\n\nCooldown\n- 5m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n- 15m 83%\n\n- 5m 55%\n\n- 15m 86%\n\n- 5m 55%\n\n- 10m 90%\n\nCooldown\n- 5m 55-40%",
+              "icuId": 163945807,
+              "icuSig": "Sweet spot|2026-12-09|Warmup\n- 10m 45-75%\n\n- 15m 83%\n\n- 5m 55%\n\n- 15m 86%\n\n- 5m 55%\n\n- 10m 90%\n\nCooldown\n- 5m 55-40%"
             },
             {
               "id": "12f60472",
@@ -1441,7 +1445,9 @@
               "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 80,
               "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
+              "icu": "Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%",
+              "icuId": 163945808,
+              "icuSig": "Z2 vytrvalost|2026-12-12|Warmup\n- 10m 45-65%\n\n- 60m 68%\n\nCooldown\n- 10m 65-40%"
             },
             {
               "id": "f78460f4",
@@ -1685,7 +1691,7 @@
       ]
     }
   ],
-  "rev": 1796321325461,
+  "rev": 1796321475474,
   "exercises": [
     {
       "id": "pxyuwc",
