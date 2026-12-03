@@ -52,3 +52,11 @@ napříč bloky a týdny včetně změny oproti předchozímu zápisu.
 - Dny v posilovně odkazují na cvik přes `exercises[]: {ex: <id>, real: <skutečné kg>, plan: <zmrazené plán kg>}`.
 - Zapsání *Skut. kg* v dni přidá záznam do `history` a nastaví aktuální váhu cviku; plán dne se při zápisu (nebo označení dne jako splněného) zmrazí.
 - `rev` se mění při každém uložení; aplikace si podle něj načte novější plán z repa.
+
+## intervals.icu
+
+U trenažérového dne vyplň pole *Intervals.icu workout text* a datum. V ⚙ zadej API klíč
+(intervals.icu → Settings → Developer Settings) a Athlete ID (např. `i12345`, prázdné = `0`).
+Tlačítko **Odeslat do intervals.icu** zapíše trénink do kalendáře (po změně textu nabídne *Aktualizovat*),
+**→ intervals.icu** u týdne odešle všechny trenažéry týdne. Požadavky jdou přes Cloudflare Worker (cesta `/icu/...`),
+proto do něj nahraj aktuální `worker/strava-proxy.js`.
