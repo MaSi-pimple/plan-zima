@@ -1284,6 +1284,14 @@
               "icu": "Warmup\n- 10m 45-65%\n\n- 20m 68%\n\nCooldown\n- 10m 65-40%",
               "icuId": 163944774,
               "icuSig": "Z2 vytrvalost (odpoledne)|2026-12-04|Warmup\n- 10m 45-65%\n\n- 20m 68%\n\nCooldown\n- 10m 65-40%"
+            },
+            {
+              "id": "utoa6l",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-07",
+              "done": false,
+              "exercises": []
             }
           ]
         },
@@ -1695,7 +1703,7 @@
       ]
     }
   ],
-  "rev": 1796321480470,
+  "rev": 1796321580465,
   "exercises": [
     {
       "id": "pxyuwc",
