@@ -1290,7 +1290,7 @@
               "name": "Nový den",
               "type": "rest",
               "date": "2026-12-01",
-              "done": false,
+              "done": true,
               "exercises": []
             }
           ]
@@ -1703,7 +1703,7 @@
       ]
     }
   ],
-  "rev": 1796321585467,
+  "rev": 1796321590459,
   "exercises": [
     {
       "id": "pxyuwc",
