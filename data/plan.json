@@ -1171,7 +1171,7 @@
             },
             {
               "id": "829dc050",
-              "name": "Tempo 3×10 (šíje)",
+              "name": "Tempo 3×12 (šíje)",
               "type": "bike",
               "date": "2026-12-06",
               "done": false,
@@ -1226,10 +1226,10 @@
                   "real": ""
                 }
               ],
-              "text": "3× 10 min @ 78 % · 60 min, vsedě, plynule, bez šlapání ve stoje\nRozjetí 10 min: 45→70 % FTP (113→175 W)\n10 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n10 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n10 min @ 78 % FTP (195 W)\nVyjetí 10 min: 60→40 %",
-              "duration": 60,
+              "text": "3× 12 min @ 78 % · 70 min, vsedě, plynule, bez šlapání ve stoje\nRozjetí 12 min: 45→70 % FTP (113→175 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\nVyjetí 12 min: 60→40 %",
+              "duration": 70,
               "target": "78 % FTP (195 W)",
-              "icu": "Warmup\n- 10m 45-70%\n\n3x\n- 10m 78%\n- 5m 55%\n\nCooldown\n- 10m 60-40%"
+              "icu": "Warmup\n- 12m 45-70%\n\n3x\n- 12m 78%\n- 5m 55%\n\nCooldown\n- 12m 60-40%"
             },
             {
               "id": "u7vh5b",
@@ -1709,7 +1709,7 @@
       ]
     }
   ],
-  "rev": 1796541295869,
+  "rev": 1796541364916,
   "exercises": [
     {
       "id": "pxyuwc",
