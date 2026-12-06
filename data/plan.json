@@ -1229,7 +1229,9 @@
               "text": "3× 12 min @ 78 % · 70 min, vsedě, plynule, bez šlapání ve stoje\nRozjetí 12 min: 45→70 % FTP (113→175 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\nVyjetí 12 min: 60→40 %",
               "duration": 70,
               "target": "78 % FTP (195 W)",
-              "icu": "Warmup\n- 12m 45-70%\n\n3x\n- 12m 78%\n- 5m 55%\n\nCooldown\n- 12m 60-40%"
+              "icu": "Warmup\n- 12m 45-70%\n\n3x\n- 12m 78%\n- 5m 55%\n\nCooldown\n- 12m 60-40%",
+              "icuId": 164819704,
+              "icuSig": "Tempo 3×12 (šíje)|2026-12-06|Warmup\n- 12m 45-70%\n\n3x\n- 12m 78%\n- 5m 55%\n\nCooldown\n- 12m 60-40%"
             },
             {
               "id": "u7vh5b",
@@ -1709,7 +1711,7 @@
       ]
     }
   ],
-  "rev": 1796541396505,
+  "rev": 1796541411506,
   "exercises": [
     {
       "id": "pxyuwc",
