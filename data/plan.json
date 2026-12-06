@@ -1171,8 +1171,8 @@
             },
             {
               "id": "829dc050",
-              "name": "Posilovna C",
-              "type": "gym",
+              "name": "Lehká Z2 (šíje)",
+              "type": "bike",
               "date": "2026-12-06",
               "done": false,
               "exercises": [
@@ -1225,7 +1225,11 @@
                   "ex": "cc0388",
                   "real": ""
                 }
-              ]
+              ],
+              "text": "@ ~155 W · 45 min, bez intervalů, vzpřímeně / uvolněná šíje\nRozjetí 10 min: 45→60 % FTP (113→150 W)\n25 min @ 62 % FTP (155 W)\nVyjetí 10 min: 60→40 %",
+              "duration": 45,
+              "target": "~155 W (62 % FTP)",
+              "icu": "Warmup\n- 10m 45-60%\n\n- 25m 62%\n\nCooldown\n- 10m 60-40%"
             },
             {
               "id": "u7vh5b",
@@ -1705,7 +1709,7 @@
       ]
     }
   ],
-  "rev": 1796487843446,
+  "rev": 1796541209248,
   "exercises": [
     {
       "id": "pxyuwc",
