@@ -1174,56 +1174,67 @@
               "name": "Tempo 3×12 (šíje)",
               "type": "bike",
               "date": "2026-12-06",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "45868c",
-                  "real": ""
+                  "real": "",
+                  "plan": 10
                 },
                 {
                   "ex": "b69958",
                   "real": "",
-                  "grp": "Okruh (5 kol)"
+                  "grp": "Okruh (5 kol)",
+                  "plan": 16
                 },
                 {
                   "ex": "a1c893",
                   "real": "",
-                  "grp": "Okruh (5 kol)"
+                  "grp": "Okruh (5 kol)",
+                  "plan": 16
                 },
                 {
                   "ex": "a40389",
                   "real": "",
-                  "grp": "Okruh (5 kol)"
+                  "grp": "Okruh (5 kol)",
+                  "plan": "-"
                 },
                 {
                   "ex": "e108ea",
                   "real": "",
-                  "grp": "Okruh (5 kol)"
+                  "grp": "Okruh (5 kol)",
+                  "plan": "-"
                 },
                 {
                   "ex": "a973aa",
                   "real": "",
-                  "grp": "Okruh (5 kol)"
+                  "grp": "Okruh (5 kol)",
+                  "plan": 16
                 },
                 {
                   "ex": "18716d",
-                  "real": ""
+                  "real": "",
+                  "plan": 10
                 },
                 {
                   "ex": "fp8tie",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "27348e",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "ilnqt5",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "cc0388",
-                  "real": ""
+                  "real": "",
+                  "plan": 10
                 }
               ],
               "text": "3× 12 min @ 78 % · 70 min, vsedě, plynule, bez šlapání ve stoje\nRozjetí 12 min: 45→70 % FTP (113→175 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\n5 min @ 55 % FTP (138 W)\n12 min @ 78 % FTP (195 W)\nVyjetí 12 min: 60→40 %",
@@ -1718,7 +1729,7 @@
       ]
     }
   ],
-  "rev": 1796746008433,
+  "rev": 1796746013436,
   "exercises": [
     {
       "id": "pxyuwc",
