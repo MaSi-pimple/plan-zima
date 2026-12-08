@@ -1400,7 +1400,7 @@
               "target": "125 % FTP (313 W)",
               "icu": "Warmup\n- 10m 45-75%\n\n10x\n- 25s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 25s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 25s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%",
               "icuId": 166080655,
-              "icuSig": "VO2 · 40/20|2026-12-08|Warmup\n- 10m 45-75%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 40s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
+              "icuSig": "VO2 · 40/20|2026-12-08|Warmup\n- 10m 45-75%\n\n10x\n- 25s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 25s 125%\n- 20s 55%\n\n- 5m 50%\n\n10x\n- 25s 125%\n- 20s 55%\n\nCooldown\n- 10m 55-40%"
             },
             {
               "id": "a95df012",
@@ -1729,7 +1729,7 @@
       ]
     }
   ],
-  "rev": 1796746196042,
+  "rev": 1796746201047,
   "exercises": [
     {
       "id": "pxyuwc",
