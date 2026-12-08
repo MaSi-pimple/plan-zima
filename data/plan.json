@@ -1161,7 +1161,7 @@
               "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-12-05",
-              "done": false,
+              "done": true,
               "text": "@ ~170 W · 80 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n60 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 80,
               "target": "~170 W (68 % FTP)",
@@ -1238,11 +1238,12 @@
               "name": "Posilovna B",
               "type": "gym",
               "date": "2026-12-04",
-              "done": false,
+              "done": true,
               "exercises": [
                 {
                   "ex": "50122f",
-                  "real": ""
+                  "real": "",
+                  "plan": 5
                 },
                 {
                   "ex": "51dd55",
@@ -1251,7 +1252,8 @@
                 },
                 {
                   "ex": "599c87",
-                  "real": ""
+                  "real": "",
+                  "plan": "–"
                 },
                 {
                   "ex": "sropb3",
@@ -1260,23 +1262,28 @@
                 },
                 {
                   "ex": "bznq3k",
-                  "real": ""
+                  "real": "",
+                  "plan": 30
                 },
                 {
                   "ex": "fp8tie",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "tjtys6",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "ilnqt5",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "a866cd",
-                  "real": ""
+                  "real": "",
+                  "plan": 6
                 }
               ]
             },
@@ -1285,7 +1292,7 @@
               "name": "Z2 vytrvalost (odpoledne)",
               "type": "bike",
               "date": "2026-12-04",
-              "done": false,
+              "done": true,
               "text": "@ ~170 W · 40 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n20 min @ 68 % FTP (170 W)\nVyjetí 10 min: 65→40 %",
               "duration": 40,
               "target": "~170 W (68 % FTP)",
@@ -1711,7 +1718,7 @@
       ]
     }
   ],
-  "rev": 1796745998431,
+  "rev": 1796746008433,
   "exercises": [
     {
       "id": "pxyuwc",
