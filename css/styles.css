@@ -236,3 +236,11 @@ body{max-width:100vw;overflow-x:clip}
 .xr.drag{position:relative;z-index:3;background:rgba(48,56,104,.96);border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .xr.ins-b{box-shadow:0 -2px 0 var(--acc)}.xr.ins-a{box-shadow:0 2px 0 var(--acc)}
 #ptr{position:fixed;top:calc(56px + env(safe-area-inset-top));left:50%;transform:translate(-50%,-30px);opacity:0;background:rgba(255,255,255,.92);color:#1b2140;padding:7px 14px;border-radius:999px;font-size:13px;z-index:15;pointer-events:none;transition:opacity .2s,transform .2s;white-space:nowrap}
+
+/* nezvládnuto (červené zaškrtávátko) */
+.chk.bad span{border-color:rgba(255,69,58,.75)}
+.chk.bad input:checked+span{background:var(--bad);border-color:var(--bad)}
+.chk.bad input:checked+span::after{content:"✕";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;line-height:1;color:#3b0d0a;font-weight:700;font-size:13px}
+.it.failed{border-left-color:var(--bad);box-shadow:0 0 16px -6px var(--bad)}
+.card.failed{--glow:rgba(255,69,58,.55);border-color:rgba(255,69,58,.55)}
+.pill.fail{box-shadow:inset 0 0 0 2px rgba(255,69,58,.8)}
