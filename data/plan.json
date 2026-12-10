@@ -1414,21 +1414,23 @@
               "name": "Sweet spot",
               "type": "bike",
               "date": "2026-12-09",
-              "done": false,
+              "done": true,
               "text": "Žebřík 15 + 15 + 10 min @ 83 → 86 → 90 % · 65 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n15 min @ 83 % FTP (208 W)\n5 min @ 55 % FTP (138 W)\n15 min @ 86 % FTP (215 W)\n5 min @ 55 % FTP (138 W)\n10 min @ 90 % FTP (225 W)\nVyjetí 5 min: 55→40 %",
               "duration": 65,
               "target": "83–90 % FTP (208–225 W)",
               "icu": "Warmup\n- 10m 45-75%\n\n- 10m 83%\n\n- 5m 55%\n\n- 10m 86%\n\n- 5m 55%\n\n- 7m 90%\n\nCooldown\n- 5m 55-40%",
               "icuId": 166478822,
-              "icuSig": "Sweet spot|2026-12-09|Warmup\n- 10m 45-75%\n\n- 10m 83%\n\n- 5m 55%\n\n- 10m 86%\n\n- 5m 55%\n\n- 7m 90%\n\nCooldown\n- 5m 55-40%"
+              "icuSig": "Sweet spot|2026-12-09|Warmup\n- 10m 45-75%\n\n- 10m 83%\n\n- 5m 55%\n\n- 10m 86%\n\n- 5m 55%\n\n- 7m 90%\n\nCooldown\n- 5m 55-40%",
+              "failed": false
             },
             {
               "id": "12f60472",
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-10",
-              "done": false,
-              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
+              "done": true,
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo",
+              "failed": false
             },
             {
               "id": "5fb86324",
@@ -1736,7 +1738,7 @@
       ]
     }
   ],
-  "rev": 1796887603601,
+  "rev": 1796887608601,
   "exercises": [
     {
       "id": "pxyuwc",
