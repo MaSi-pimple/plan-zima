@@ -1681,7 +1681,8 @@
               "type": "rest",
               "date": "2026-12-17",
               "done": false,
-              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
+              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo",
+              "failed": true
             },
             {
               "id": "fc9641",
@@ -1692,49 +1693,60 @@
               "exercises": [
                 {
                   "ex": "50122f",
-                  "real": ""
+                  "real": "",
+                  "plan": 5
                 },
                 {
                   "ex": "fiup97",
-                  "real": ""
+                  "real": "",
+                  "plan": 60
                 },
                 {
                   "ex": "jo1ial",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "y1ybpg",
-                  "real": ""
+                  "real": "",
+                  "plan": "-"
                 },
                 {
                   "ex": "sropb3",
-                  "real": ""
+                  "real": "",
+                  "plan": 25
                 },
                 {
                   "ex": "bznq3k",
-                  "real": ""
+                  "real": "",
+                  "plan": 30
                 },
                 {
                   "ex": "fp8tie",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "tjtys6",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "ilnqt5",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "a866cd",
                   "real": "",
-                  "grp": "Finisher"
+                  "grp": "Finisher",
+                  "plan": 6
                 }
-              ]
+              ],
+              "failed": true
             },
             {
               "id": "273c3c",
@@ -1773,7 +1785,7 @@
       ]
     }
   ],
-  "rev": 1797697714592,
+  "rev": 1797697719599,
   "exercises": [
     {
       "id": "pxyuwc",
