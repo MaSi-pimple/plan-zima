@@ -1591,53 +1591,65 @@
               "exercises": [
                 {
                   "ex": "25d75c",
-                  "real": ""
+                  "real": "",
+                  "plan": 5
                 },
                 {
                   "ex": "pxyuwc",
-                  "real": ""
+                  "real": "",
+                  "plan": 22
                 },
                 {
                   "ex": "2giuj3",
-                  "real": ""
+                  "real": "",
+                  "plan": 55
                 },
                 {
                   "ex": "w0wegl",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "vc9fc1",
-                  "real": ""
+                  "real": "",
+                  "plan": 40
                 },
                 {
                   "ex": "k4v0sk",
-                  "real": ""
+                  "real": "",
+                  "plan": 12
                 },
                 {
                   "ex": "btymj1",
-                  "real": ""
+                  "real": "",
+                  "plan": 4
                 },
                 {
                   "ex": "fp8tie",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "ilnqt5",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "x9n9zi",
                   "real": "",
-                  "grp": "Trup"
+                  "grp": "Trup",
+                  "plan": "-"
                 },
                 {
                   "ex": "9c8f45",
                   "real": "",
-                  "grp": "Finisher"
+                  "grp": "Finisher",
+                  "plan": 10
                 }
-              ]
+              ],
+              "failed": true
             },
             {
               "id": "7a094e",
@@ -1648,7 +1660,8 @@
               "text": "3× 1 min @ 110 % · 32 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n3× (1 min @ 110 % [275 W] / 3 min @ 55 % [138 W])\nVyjetí 10 min: 55→40 %",
               "duration": 32,
               "target": "110 % FTP (275 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 110%\n- 3m 55%\n\nCooldown\n- 10m 55-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 110%\n- 3m 55%\n\nCooldown\n- 10m 55-40%",
+              "failed": true
             },
             {
               "id": "d41972",
@@ -1659,7 +1672,8 @@
               "text": "20minutový test · 51 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n3× (1 min @ 100 % [250 W] / 1 min @ 50 % [125 W])\n5 min @ 50 % FTP (125 W)\n20 min na maximum, rovnoměrně – FTP ≈ 95 % průměrného výkonu\nVyjetí 10 min: 60→40 %\nPo testu: FTP = 95 % z průměru 20 min",
               "duration": 51,
               "target": "20 min maximum",
-              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 100%\n- 1m 50%\n\n- 5m 50%\n\nTest 20 min – maximum, rovnoměrně\n- 20m freeride\n\nCooldown\n- 10m 60-40%"
+              "icu": "Warmup\n- 10m 45-75%\n\n3x\n- 1m 100%\n- 1m 50%\n\n- 5m 50%\n\nTest 20 min – maximum, rovnoměrně\n- 20m freeride\n\nCooldown\n- 10m 60-40%",
+              "failed": true
             },
             {
               "id": "ba5562",
@@ -1759,7 +1773,7 @@
       ]
     }
   ],
-  "rev": 1797697709592,
+  "rev": 1797697714592,
   "exercises": [
     {
       "id": "pxyuwc",
