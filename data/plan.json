@@ -1761,6 +1761,14 @@
               "icuId": 170953693,
               "icuSig": "Lehké vyjetí|2026-12-19|Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
               "failed": false
+            },
+            {
+              "id": "iq6h75",
+              "name": "Nový den",
+              "type": "gym",
+              "date": "2026-12-20",
+              "done": false,
+              "exercises": []
             }
           ]
         }
@@ -3238,7 +3246,7 @@
       ]
     }
   ],
-  "rev": 1797775021140,
+  "rev": 1797775026150,
   "exercises": [
     {
       "id": "pxyuwc",
