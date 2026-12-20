@@ -1764,7 +1764,7 @@
             },
             {
               "id": "iq6h75",
-              "name": "Nový den",
+              "name": "Vyjetí",
               "type": "bike",
               "date": "2026-12-20",
               "done": false,
@@ -3250,7 +3250,7 @@
       ]
     }
   ],
-  "rev": 1797775051143,
+  "rev": 1797775056143,
   "exercises": [
     {
       "id": "pxyuwc",
