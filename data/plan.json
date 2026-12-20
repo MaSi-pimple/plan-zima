@@ -1771,7 +1771,8 @@
               "exercises": [],
               "icu": "Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
               "target": "~130 W (52 % FTP)",
-              "duration": 35
+              "duration": 35,
+              "text": "@ ~130 W · 35 min, jen zvyknout na kolo, bez intervalů, kadence 85–95\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n25 min @ 52 % FTP (130 W)\nVyjetí 5 min: 50→40 %"
             }
           ]
         }
@@ -3249,7 +3250,7 @@
       ]
     }
   ],
-  "rev": 1797775041151,
+  "rev": 1797775051143,
   "exercises": [
     {
       "id": "pxyuwc",
