@@ -1761,14 +1761,6 @@
               "icuId": 170953693,
               "icuSig": "Lehké vyjetí|2026-12-19|Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
               "failed": false
-            },
-            {
-              "id": "3aa9cb",
-              "name": "Vyhodnocení bloku",
-              "type": "rest",
-              "date": "2026-12-20",
-              "done": false,
-              "text": "Zapiš výsledek FTP testu a nastav FTP\nPorovnej váhy v posilovně (tlak, shyby, dřep) s prvním týdnem\nZhodnoť únavu, spánek a bolesti – co upravit\nRozhodni délku dalšího bloku (4–6 týdnů) a priority (VO2 / sweet spot / síla)\nWatty ve všech trénincích se po změně FTP přepočítají samy"
             }
           ]
         }
@@ -3246,7 +3238,7 @@
       ]
     }
   ],
-  "rev": 1797775006142,
+  "rev": 1797775021140,
   "exercises": [
     {
       "id": "pxyuwc",
