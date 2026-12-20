@@ -1769,13 +1769,13 @@
               "date": "2026-12-20",
               "done": false,
               "exercises": [],
-              "icu": "Warmup\n- 5m 40-52%\n\n- 25m 150%\n\nCooldown\n- 5m 50-40%",
+              "icu": "Warmup\n- 5m 40-52%\n\n- 25m 62%\n\nCooldown\n- 5m 50-40%",
               "target": "~130 W (52 % FTP)",
               "duration": 35,
               "text": "@ ~130 W · 35 min, jen zvyknout na kolo, bez intervalů, kadence 85–95\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n25 min @ 52 % FTP (130 W)\nVyjetí 5 min: 50→40 %",
               "failed": false,
               "icuId": 171328741,
-              "icuSig": "Vyjetí|2026-12-20|Warmup\n- 5m 40-52%\n\n- 25m 150%\n\nCooldown\n- 5m 50-40%"
+              "icuSig": "Vyjetí|2026-12-20|Warmup\n- 5m 40-52%\n\n- 25m 62%\n\nCooldown\n- 5m 50-40%"
             }
           ]
         }
@@ -3253,7 +3253,7 @@
       ]
     }
   ],
-  "rev": 1797775166141,
+  "rev": 1797775181149,
   "exercises": [
     {
       "id": "pxyuwc",
