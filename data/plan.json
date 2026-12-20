@@ -1769,7 +1769,9 @@
               "date": "2026-12-20",
               "done": false,
               "exercises": [],
-              "icu": "Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%"
+              "icu": "Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
+              "target": "~130 W (52 % FTP)",
+              "duration": 35
             }
           ]
         }
@@ -3247,7 +3249,7 @@
       ]
     }
   ],
-  "rev": 1797775031140,
+  "rev": 1797775041151,
   "exercises": [
     {
       "id": "pxyuwc",
