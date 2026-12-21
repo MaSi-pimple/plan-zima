@@ -1784,102 +1784,42 @@
     {
       "id": "8zwtpk",
       "name": "Blok 2 – Návrat a výkon",
-      "goal": "Návrat po nemoci a stavba k FTP 285–290 W do konce března. Út: 20/20 (max ~45 min), St: kratší sweet spot (max ~45 min), So: Z2 60–75 min. Týden 1 návrat, týden 4 odlehčený, týden 6 rampový test FTP. Watty počítané z FTP 250 W, po testu přepsat.",
+      "goal": "Návrat po nemoci a stavba k FTP 285–290 W do konce března. Út: 20/20 (max ~45 min), St: kratší sweet spot (max ~45 min), So: Z2 60–75 min. Týden 1 návrat, týden 4 odlehčený, týden 6 rampový test FTP. Watty počítané z FTP 250 W, po testu přepsat. Týdny 1–2 (21. 12.–3. 1.): svátky, bez posilovny, jen lehké Z2 jízdy, 24.–26. 12. a 31. 12.–2. 1. volno.",
       "weeks": [
         {
           "id": "wkj61p",
           "name": "Týden 1",
-          "note": "Návrat po nemoci: posilovna o ~10 % lehčeji, rezerva 2–3 opakování, vše spíš pohodově. Vánoce: dny klidně přehoď.",
+          "note": "Svátky: bez posilovny, jen lehké jízdy. 24.–26. 12. volno.",
           "days": [
             {
               "id": "2cb0c913",
-              "name": "Posilovna A",
-              "type": "gym",
+              "name": "Rest day",
+              "type": "rest",
               "date": "2026-12-21",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "25d75c",
-                  "real": "",
-                  "plan": 5
-                },
-                {
-                  "ex": "pxyuwc",
-                  "real": "",
-                  "plan": 18
-                },
-                {
-                  "ex": "2giuj3",
-                  "real": "",
-                  "plan": 45
-                },
-                {
-                  "ex": "w0wegl",
-                  "real": "",
-                  "plan": 35
-                },
-                {
-                  "ex": "vc9fc1",
-                  "real": "",
-                  "plan": 40
-                },
-                {
-                  "ex": "k4v0sk",
-                  "real": "",
-                  "plan": 12
-                },
-                {
-                  "ex": "btymj1",
-                  "real": "",
-                  "plan": 4
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "x9n9zi",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": "",
-                  "grp": "Finisher",
-                  "plan": 10
-                }
-              ]
+              "text": "Posilovna vynechána (svátky), volno"
             },
             {
               "id": "b90bda50",
-              "name": "VO2 · 20/20",
+              "name": "Lehké vyjetí",
               "type": "bike",
               "date": "2026-12-22",
               "done": false,
-              "text": "2× (10× 20/20) @ 110 % · 32 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\nSérie 1: 10× (20 s @ 110 % [275 W] / 20 s @ 50 % [125 W])\nPauza 4 min @ 50 % (125 W)\nSérie 2: 10× (20 s @ 110 % [275 W] / 20 s @ 50 % [125 W])\nVyjetí 5 min: 55→40 %",
-              "duration": 32,
-              "target": "110 % FTP (275 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\nSet 1\n10x\n- 20s 110%\n- 20s 50%\n\n- 4m 50%\n\nSet 2\n10x\n- 20s 110%\n- 20s 50%\n\nCooldown\n- 5m 55-40%"
+              "text": "~138 W, jen zvyknout na kolo, bez intervalů · 40 min\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n30 min @ 55 % FTP (138 W)\nVyjetí 5 min: 52→40 %",
+              "duration": 40,
+              "target": "~138 W (55 % FTP)",
+              "icu": "Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%"
             },
             {
               "id": "172d7f75",
-              "name": "Sweet spot",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-12-23",
               "done": false,
-              "text": "2× 10 min @ 84 % · 40 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n10 min @ 84 % FTP (210 W)\nPauza 5 min @ 50 % (125 W)\n10 min @ 84 % FTP (210 W)\nVyjetí 5 min: 55→40 %",
-              "duration": 40,
-              "target": "84 % FTP (210 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 10m 84%\n\n- 5m 50%\n\n- 10m 84%\n\nCooldown\n- 5m 55-40%"
+              "text": "~155 W, pohoda, kadence 85–95 · 45 min\nRozjetí 8 min: 45→60 % FTP (113→150 W)\n30 min @ 62 % FTP (155 W)\nVyjetí 7 min: 60→40 %",
+              "duration": 45,
+              "target": "~155 W (62 % FTP)",
+              "icu": "Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%"
             },
             {
               "id": "a993a8c2",
@@ -1887,244 +1827,74 @@
               "type": "rest",
               "date": "2026-12-24",
               "done": false,
-              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
+              "text": "Vánoce – bez sportu"
             },
             {
               "id": "5a9f8fd7",
-              "name": "Posilovna B",
-              "type": "gym",
+              "name": "Rest day",
+              "type": "rest",
               "date": "2026-12-25",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "50122f",
-                  "real": ""
-                },
-                {
-                  "ex": "fiup97",
-                  "real": "",
-                  "plan": 60
-                },
-                {
-                  "ex": "jo1ial",
-                  "real": "",
-                  "plan": 40
-                },
-                {
-                  "ex": "y1ybpg",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "sropb3",
-                  "real": "",
-                  "plan": 20
-                },
-                {
-                  "ex": "bznq3k",
-                  "real": "",
-                  "plan": 30
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "tjtys6",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "grp": "Trup"
-                },
-                {
-                  "ex": "a866cd",
-                  "real": "",
-                  "grp": "Finisher"
-                }
-              ]
+              "text": "Vánoce – bez sportu"
             },
             {
               "id": "94c75df6",
-              "name": "Z2 vytrvalost",
-              "type": "bike",
+              "name": "Rest day",
+              "type": "rest",
               "date": "2026-12-26",
               "done": false,
-              "text": "@ ~163 W · 60 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n45 min @ 65 % FTP (163 W)\nVyjetí 5 min: 65→40 %",
-              "duration": 60,
-              "target": "~163 W (65 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 45m 65%\n\nCooldown\n- 5m 65-40%"
+              "text": "Vánoce – bez sportu"
             },
             {
               "id": "e3f98b69",
-              "name": "Posilovna C",
-              "type": "gym",
+              "name": "Z2 vytrvalost",
+              "type": "bike",
               "date": "2026-12-27",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "45868c",
-                  "real": "",
-                  "plan": 10
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": "-"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": "-"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "18716d",
-                  "real": "",
-                  "plan": 10
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "27348e",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "cc0388",
-                  "real": "",
-                  "plan": 10
-                }
-              ]
+              "text": "~160 W, pohoda · 60 min\nRozjetí 10 min: 45→62 % FTP (113→155 W)\n45 min @ 64 % FTP (160 W)\nVyjetí 5 min: 62→40 %",
+              "duration": 60,
+              "target": "~160 W (64 % FTP)",
+              "icu": "Warmup\n- 10m 45-62%\n\n- 45m 64%\n\nCooldown\n- 5m 62-40%"
             }
           ]
         },
         {
           "id": "a5dd1fd9",
           "name": "Týden 2",
-          "note": "Stavba: stejná struktura, delší série 20/20 a sweet spot.",
+          "note": "Svátky: bez posilovny, jen lehké jízdy. 31. 12.–2. 1. volno.",
           "days": [
             {
               "id": "c27c0e95",
-              "name": "Posilovna A",
-              "type": "gym",
+              "name": "Lehké vyjetí",
+              "type": "bike",
               "date": "2026-12-28",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "25d75c",
-                  "real": "",
-                  "plan": 5
-                },
-                {
-                  "ex": "pxyuwc",
-                  "real": "",
-                  "plan": 18
-                },
-                {
-                  "ex": "2giuj3",
-                  "real": "",
-                  "plan": 45
-                },
-                {
-                  "ex": "w0wegl",
-                  "real": "",
-                  "plan": 35
-                },
-                {
-                  "ex": "vc9fc1",
-                  "real": "",
-                  "plan": 40
-                },
-                {
-                  "ex": "k4v0sk",
-                  "real": "",
-                  "plan": 12
-                },
-                {
-                  "ex": "btymj1",
-                  "real": "",
-                  "plan": 4
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "x9n9zi",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "9c8f45",
-                  "real": "",
-                  "grp": "Finisher",
-                  "plan": 10
-                }
-              ]
+              "text": "~138 W, jen protáhnout nohy · 35 min\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n25 min @ 55 % FTP (138 W)\nVyjetí 5 min: 52→40 %",
+              "duration": 35,
+              "target": "~138 W (55 % FTP)",
+              "icu": "Warmup\n- 5m 40-52%\n\n- 25m 55%\n\nCooldown\n- 5m 52-40%"
             },
             {
               "id": "f14015ec",
-              "name": "VO2 · 20/20",
+              "name": "Z2 vytrvalost",
               "type": "bike",
               "date": "2026-12-29",
               "done": false,
-              "text": "3× (10× 20/20) @ 110 % · 43 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\nSérie 1: 10× (20 s @ 110 % [275 W] / 20 s @ 50 % [125 W])\nPauza 4 min @ 50 % (125 W)\nSérie 2: 10× (20 s @ 110 % [275 W] / 20 s @ 50 % [125 W])\nPauza 4 min @ 50 % (125 W)\nSérie 3: 10× (20 s @ 110 % [275 W] / 20 s @ 50 % [125 W])\nVyjetí 5 min: 55→40 %",
-              "duration": 43,
-              "target": "110 % FTP (275 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\nSet 1\n10x\n- 20s 110%\n- 20s 50%\n\n- 4m 50%\n\nSet 2\n10x\n- 20s 110%\n- 20s 50%\n\n- 4m 50%\n\nSet 3\n10x\n- 20s 110%\n- 20s 50%\n\nCooldown\n- 5m 55-40%"
+              "text": "~158 W, pohoda · 50 min\nRozjetí 8 min: 45→60 % FTP (113→150 W)\n35 min @ 63 % FTP (158 W)\nVyjetí 7 min: 60→40 %",
+              "duration": 50,
+              "target": "~158 W (63 % FTP)",
+              "icu": "Warmup\n- 8m 45-60%\n\n- 35m 63%\n\nCooldown\n- 7m 60-40%"
             },
             {
               "id": "dc69c49f",
-              "name": "Sweet spot",
+              "name": "Z2 + lehké tempo",
               "type": "bike",
               "date": "2026-12-30",
               "done": false,
-              "text": "2× 12 min @ 85 % · 43 min\nRozjetí 10 min: 45→75 % FTP (113→188 W)\n12 min @ 85 % FTP (213 W)\nPauza 4 min @ 50 % (125 W)\n12 min @ 85 % FTP (213 W)\nVyjetí 5 min: 55→40 %",
-              "duration": 43,
-              "target": "85 % FTP (213 W)",
-              "icu": "Warmup\n- 10m 45-75%\n\n- 12m 85%\n\n- 4m 50%\n\n- 12m 85%\n\nCooldown\n- 5m 55-40%"
+              "text": "Z2 s 2× 8 min tempo @ 75 % · 45 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n10 min @ 62 % FTP (155 W)\n8 min @ 75 % FTP (188 W)\nPauza 4 min @ 55 % (138 W)\n8 min @ 75 % FTP (188 W)\nVyjetí 5 min: 65→40 %",
+              "duration": 45,
+              "target": "Z2 + 2× 8 min @ 75 % (188 W)",
+              "icu": "Warmup\n- 10m 45-65%\n\n- 10m 62%\n\n- 8m 75%\n\n- 4m 55%\n\n- 8m 75%\n\nCooldown\n- 5m 65-40%"
             },
             {
               "id": "a64ddea4",
@@ -2132,145 +1902,34 @@
               "type": "rest",
               "date": "2026-12-31",
               "done": false,
-              "text": "Regenerace: lehká mobilita 10–15 min, spánek, jídlo"
+              "text": "Silvestr – bez sportu"
             },
             {
               "id": "74e563a9",
-              "name": "Posilovna B",
-              "type": "gym",
+              "name": "Rest day",
+              "type": "rest",
               "date": "2027-01-01",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "50122f",
-                  "real": "",
-                  "plan": 5
-                },
-                {
-                  "ex": "51dd55",
-                  "real": "",
-                  "plan": 60
-                },
-                {
-                  "ex": "599c87",
-                  "real": "",
-                  "plan": "–"
-                },
-                {
-                  "ex": "sropb3",
-                  "real": "",
-                  "plan": 20
-                },
-                {
-                  "ex": "bznq3k",
-                  "real": "",
-                  "plan": 30
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "tjtys6",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "grp": "Trup",
-                  "plan": "-"
-                },
-                {
-                  "ex": "a866cd",
-                  "real": "",
-                  "grp": "Finisher",
-                  "plan": 6
-                }
-              ]
+              "text": "Nový rok – bez sportu"
             },
             {
               "id": "1e126cd2",
-              "name": "Z2 vytrvalost",
-              "type": "bike",
+              "name": "Rest day",
+              "type": "rest",
               "date": "2027-01-02",
               "done": false,
-              "text": "@ ~170 W · 65 min\nRozjetí 10 min: 45→65 % FTP (113→163 W)\n50 min @ 68 % FTP (170 W)\nVyjetí 5 min: 65→40 %",
-              "duration": 65,
-              "target": "~170 W (68 % FTP)",
-              "icu": "Warmup\n- 10m 45-65%\n\n- 50m 68%\n\nCooldown\n- 5m 65-40%"
+              "text": "Bez sportu"
             },
             {
               "id": "afa1a0d0",
-              "name": "Posilovna C",
-              "type": "gym",
+              "name": "Z2 vytrvalost",
+              "type": "bike",
               "date": "2027-01-03",
               "done": false,
-              "exercises": [
-                {
-                  "ex": "45868c",
-                  "real": "",
-                  "plan": 10
-                },
-                {
-                  "ex": "b69958",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "a1c893",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "a40389",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": "-"
-                },
-                {
-                  "ex": "e108ea",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": "-"
-                },
-                {
-                  "ex": "a973aa",
-                  "real": "",
-                  "grp": "Okruh (5 kol)",
-                  "plan": 16
-                },
-                {
-                  "ex": "18716d",
-                  "real": "",
-                  "plan": 10
-                },
-                {
-                  "ex": "fp8tie",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "27348e",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "ilnqt5",
-                  "real": "",
-                  "plan": "-"
-                },
-                {
-                  "ex": "cc0388",
-                  "real": "",
-                  "plan": 10
-                }
-              ]
+              "text": "~163 W, pohoda před návratem fitka · 60 min\nRozjetí 10 min: 45→62 % FTP (113→155 W)\n45 min @ 65 % FTP (163 W)\nVyjetí 5 min: 62→40 %",
+              "duration": 60,
+              "target": "~163 W (65 % FTP)",
+              "icu": "Warmup\n- 10m 45-62%\n\n- 45m 65%\n\nCooldown\n- 5m 62-40%"
             }
           ]
         },
@@ -3253,7 +2912,7 @@
       ]
     }
   ],
-  "rev": 1797775181149,
+  "rev": 1797888487493,
   "exercises": [
     {
       "id": "pxyuwc",
