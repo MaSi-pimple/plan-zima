@@ -1827,24 +1827,27 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-24",
-              "done": false,
-              "text": "Vánoce – bez sportu"
+              "done": true,
+              "text": "Vánoce – bez sportu",
+              "failed": false
             },
             {
               "id": "5a9f8fd7",
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-25",
-              "done": false,
-              "text": "Vánoce – bez sportu"
+              "done": true,
+              "text": "Vánoce – bez sportu",
+              "failed": false
             },
             {
               "id": "94c75df6",
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-26",
-              "done": false,
-              "text": "Vánoce – bez sportu"
+              "done": true,
+              "text": "Vánoce – bez sportu",
+              "failed": false
             },
             {
               "id": "e3f98b69",
@@ -1902,24 +1905,27 @@
               "name": "Rest day",
               "type": "rest",
               "date": "2026-12-31",
-              "done": false,
-              "text": "Silvestr – bez sportu"
+              "done": true,
+              "text": "Silvestr – bez sportu",
+              "failed": false
             },
             {
               "id": "74e563a9",
               "name": "Rest day",
               "type": "rest",
               "date": "2027-01-01",
-              "done": false,
-              "text": "Nový rok – bez sportu"
+              "done": true,
+              "text": "Nový rok – bez sportu",
+              "failed": false
             },
             {
               "id": "1e126cd2",
               "name": "Rest day",
               "type": "rest",
               "date": "2027-01-02",
-              "done": false,
-              "text": "Bez sportu"
+              "done": true,
+              "text": "Bez sportu",
+              "failed": false
             },
             {
               "id": "afa1a0d0",
@@ -2913,7 +2919,7 @@
       ]
     }
   ],
-  "rev": 1797888653018,
+  "rev": 1797888658022,
   "exercises": [
     {
       "id": "pxyuwc",
