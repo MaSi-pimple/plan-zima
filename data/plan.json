@@ -1809,7 +1809,9 @@
               "text": "~138 W, jen zvyknout na kolo, bez intervalů · 40 min\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n30 min @ 55 % FTP (138 W)\nVyjetí 5 min: 52→40 %",
               "duration": 40,
               "target": "~138 W (55 % FTP)",
-              "icu": "Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%"
+              "icu": "Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%",
+              "icuId": 172121016,
+              "icuSig": "Lehké vyjetí|2026-12-22|Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%"
             },
             {
               "id": "172d7f75",
@@ -1820,7 +1822,9 @@
               "text": "~155 W, pohoda, kadence 85–95 · 45 min\nRozjetí 8 min: 45→60 % FTP (113→150 W)\n30 min @ 62 % FTP (155 W)\nVyjetí 7 min: 60→40 %",
               "duration": 45,
               "target": "~155 W (62 % FTP)",
-              "icu": "Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%"
+              "icu": "Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%",
+              "icuId": 172121017,
+              "icuSig": "Z2 vytrvalost|2026-12-23|Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%"
             },
             {
               "id": "a993a8c2",
@@ -1858,7 +1862,9 @@
               "text": "~160 W, pohoda · 60 min\nRozjetí 10 min: 45→62 % FTP (113→155 W)\n45 min @ 64 % FTP (160 W)\nVyjetí 5 min: 62→40 %",
               "duration": 60,
               "target": "~160 W (64 % FTP)",
-              "icu": "Warmup\n- 10m 45-62%\n\n- 45m 64%\n\nCooldown\n- 5m 62-40%"
+              "icu": "Warmup\n- 10m 45-62%\n\n- 45m 64%\n\nCooldown\n- 5m 62-40%",
+              "icuId": 172121018,
+              "icuSig": "Z2 vytrvalost|2026-12-27|Warmup\n- 10m 45-62%\n\n- 45m 64%\n\nCooldown\n- 5m 62-40%"
             }
           ]
         },
@@ -2919,7 +2925,7 @@
       ]
     }
   ],
-  "rev": 1797888662841,
+  "rev": 1797888668030,
   "exercises": [
     {
       "id": "pxyuwc",
