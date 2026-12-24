@@ -1760,7 +1760,18 @@
               "icu": "Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
               "icuId": 170953693,
               "icuSig": "Lehké vyjetí|2026-12-19|Warmup\n- 5m 40-52%\n\n- 25m 52%\n\nCooldown\n- 5m 50-40%",
-              "failed": false
+              "failed": false,
+              "strava": {
+                "id": 21401467193,
+                "name": "Večerní jízda",
+                "type": "VirtualRide",
+                "distance": 16606.7,
+                "moving_time": 2012,
+                "average_watts": 121.9,
+                "average_heartrate": 123.6,
+                "total_elevation_gain": 0,
+                "start_date": "2026-12-19T17:09:35Z"
+              }
             },
             {
               "id": "iq6h75",
@@ -2936,7 +2947,7 @@
       ]
     }
   ],
-  "rev": 1798122635352,
+  "rev": 1798122645348,
   "exercises": [
     {
       "id": "pxyuwc",
