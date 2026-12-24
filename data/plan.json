@@ -1767,7 +1767,7 @@
               "name": "Vyjetí",
               "type": "bike",
               "date": "2026-12-20",
-              "done": false,
+              "done": true,
               "exercises": [],
               "icu": "Warmup\n- 5m 40-52%\n\n- 25m 62%\n\nCooldown\n- 5m 50-40%",
               "target": "~130 W (52 % FTP)",
@@ -2925,7 +2925,7 @@
       ]
     }
   ],
-  "rev": 1798122620355,
+  "rev": 1798122625344,
   "exercises": [
     {
       "id": "pxyuwc",
