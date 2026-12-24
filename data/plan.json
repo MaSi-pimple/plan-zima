@@ -1858,7 +1858,8 @@
               "target": "~155 W (62 % FTP)",
               "icu": "Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%",
               "icuId": 172121017,
-              "icuSig": "Z2 vytrvalost|2026-12-23|Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%"
+              "icuSig": "Z2 vytrvalost|2026-12-23|Warmup\n- 8m 45-60%\n\n- 30m 62%\n\nCooldown\n- 7m 60-40%",
+              "failed": true
             },
             {
               "id": "a993a8c2",
@@ -2959,7 +2960,7 @@
       ]
     }
   ],
-  "rev": 1798122660348,
+  "rev": 1798122670348,
   "exercises": [
     {
       "id": "pxyuwc",
