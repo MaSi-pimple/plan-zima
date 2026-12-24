@@ -1827,13 +1827,25 @@
               "name": "Lehké vyjetí",
               "type": "bike",
               "date": "2026-12-22",
-              "done": false,
+              "done": true,
               "text": "~138 W, jen zvyknout na kolo, bez intervalů · 40 min\nRozjetí 5 min: 40→52 % FTP (100→130 W)\n30 min @ 55 % FTP (138 W)\nVyjetí 5 min: 52→40 %",
               "duration": 40,
               "target": "~138 W (55 % FTP)",
               "icu": "Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%",
               "icuId": 172121016,
-              "icuSig": "Lehké vyjetí|2026-12-22|Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%"
+              "icuSig": "Lehké vyjetí|2026-12-22|Warmup\n- 5m 40-52%\n\n- 30m 55%\n\nCooldown\n- 5m 52-40%",
+              "strava": {
+                "id": 21433771631,
+                "name": "Odpolední jízda",
+                "type": "VirtualRide",
+                "distance": 13794.4,
+                "moving_time": 1698,
+                "average_watts": 124.2,
+                "average_heartrate": 120.7,
+                "total_elevation_gain": 0,
+                "start_date": "2026-12-22T16:11:44Z"
+              },
+              "failed": false
             },
             {
               "id": "172d7f75",
@@ -2947,7 +2959,7 @@
       ]
     }
   ],
-  "rev": 1798122655345,
+  "rev": 1798122660348,
   "exercises": [
     {
       "id": "pxyuwc",
